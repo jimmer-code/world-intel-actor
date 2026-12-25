@@ -1,0 +1,32 @@
+{
+  "apify-actor-start": {
+    "eventTitle": "Actor Run Start",
+    "eventDescription": "Platform-billed synthetic startup event charged once per batch Actor run.",
+    "eventPriceUsd": 0.00005
+  },
+  "global-brief-fetch": {
+    "eventTitle": "Global Macro Brief Fetch",
+    "eventDescription": "Fetches the latest or specified world.acity.me edition with executive summary (five big things), cross-edition deltas, geo-tagged stories, source URLs, active threads, and maritime chokepoints.",
+    "eventPriceUsd": 0.003
+  },
+  "macro-calendar-fetch": {
+    "eventTitle": "Macro Economic Calendar Fetch",
+    "eventDescription": "Fetches live economic data releases from calendar-live.json filtered by country, impact level, and upcoming status.",
+    "eventPriceUsd": 0.002
+  },
+  "earnings-calendar-fetch": {
+    "eventTitle": "Earnings Calendar Fetch",
+    "eventDescription": "Fetches live corporate earnings schedules and EPS estimates/actuals from calendar-live.json filtered by ticker and upcoming status.",
+    "eventPriceUsd": 0.002
+  },
+  "market-pulse-fetch": {
+    "eventTitle": "Global Market Pulse Fetch",
+    "eventDescription": "Fetches live CN/US equity session status and indices plus global indices, FX pairs, commodities/futures, and crypto snapshot.",
+    "eventPriceUsd": 0.002
+  },
+  "world-events-search": {
+    "eventTitle": "Multi-Edition World Events Search",
+    "eventDescription": "Searches across the last N archived world.acity.me editions (default 4, max 20) for keywords, tickers, regions, or chokepoints with deduplicated provenance.",
+    "eventPriceUsd": 0.004
+  }
+}

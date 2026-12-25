@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "asof": "2026-12-25T19:51:15Z",
+  "asof_bj": "2026-12-26 03:51",
+  "cn": {
+    "session": "closed",
+    "trade_date": "2026-12-25",
+    "quote_time_bj": "2026-12-25 16:14",
+    "span": 240,
+    "hours_bj": ["09:30", "15:00"],
+    "close_bj": "2026-12-25 15:00",
+    "turnover_bn": 12265.0,
+    "indices": [
+      {
+        "id": "sse",
+        "name": "上证指数",
+        "price": 3557.74,
+        "prev_close": 3583.72,
+        "change": -25.98,
+        "change_pct": -0.72,
+        "high": 3600.39,
+        "low": 3555.59,
+        "time_bj": "2026-12-25 16:14",
+        "spark": [[0, 3577.83], [5, 3591.73]]
+      }
+    ]
+  },
+  "us": {
+    "session": "closed",
+    "trade_date": "2026-12-24",
+    "quote_time_bj": "2026-12-25 03:15",
+    "span": 390,
+    "hours_bj": ["22:30", "05:00"],
+    "close_bj": "2026-12-25 05:00",
+    "indices": [
+      {
+        "id": "spx",
+        "name": "标普500",
+        "price": 7430.93,
+        "prev_close": 7378.44,
+        "change": 52.49,
+        "change_pct": 0.71,
+        "high": 7436.59,
+        "low": 7393.87,
+        "time_bj": "2026-12-25 02:41",
+        "spark": [[0, 7398.74], [5, 7404.73]]
+      }
+    ]
+  },
+  "nt": {
+    "date": "2026-12-25",
+    "time": "16:15",
+    "session": "closed",
+    "level": "maybe",
+    "title": "有点动静",
+    "p": 0.364,
+    "mkt": 12265.0,
+    "series": [{ "t": "09:35", "amt": 20.07 }],
+    "source": "panel.kangupiao.cn"
+  }
+}

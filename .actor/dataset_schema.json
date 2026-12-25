@@ -1,0 +1,34 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Global Macro Brief Overview",
+      "transformation": {
+        "fields": [
+          "operation",
+          "asof",
+          "edition.id",
+          "summary",
+          "resultCount",
+          "ppeBilling.eventName",
+          "ppeBilling.listPriceUsd",
+          "ppeBilling.chargedUsd"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "operation": { "label": "Operation", "format": "text" },
+          "asof": { "label": "As Of (UTC)", "format": "text" },
+          "edition.id": { "label": "Edition", "format": "text" },
+          "summary": { "label": "Summary", "format": "text" },
+          "resultCount": { "label": "Items", "format": "number" },
+          "ppeBilling.eventName": { "label": "PPE Event", "format": "text" },
+          "ppeBilling.listPriceUsd": { "label": "List Price (USD)", "format": "number" },
+          "ppeBilling.chargedUsd": { "label": "Charged (USD)", "format": "number" }
+        }
+      }
+    }
+  }
+}

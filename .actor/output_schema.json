@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Global Macro Brief Intel Output",
+  "description": "Structured global macro intelligence, calendars, market pulse, or multi-edition search results stored in the default dataset.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Intelligence Result Records",
+      "description": "Default dataset containing the normalized JSON response for the executed operation along with source metadata and PPE billing details.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

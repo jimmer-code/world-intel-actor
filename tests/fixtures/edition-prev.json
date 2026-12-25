@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "2026-12-25-16",
+  "edition_type": "afternoon",
+  "generated": "2026-12-25T08:00:44Z",
+  "stats": {
+    "headlines": 3800,
+    "feeds": 82,
+    "stories": 2,
+    "links": 1,
+    "deep_stories": 1,
+    "delta": { "new": 1, "developing": 0, "ongoing": 1 }
+  },
+  "headline": "特朗普称将签对华人工智能芯片管制法案；台湾海峡周通航微升",
+  "top": [0, 1],
+  "stories": [
+    {
+      "id": 0,
+      "event_key": "2026-12-25T08:00:44Z#chips",
+      "title": "特朗普称将签署对华人工智能芯片管制法案",
+      "brief": "国会本周通过芯片管制法案，市场关注后续关税与半导体供应链影响。",
+      "why": "半导体设备出口管制升级。",
+      "cat": "tech",
+      "imp": 9,
+      "place": "华盛顿，美国",
+      "country": "美国",
+      "iso3": "USA",
+      "lat": 38.9,
+      "lng": -77.04,
+      "region": "americas",
+      "thread": "us-china-trade-truce",
+      "is_china": true,
+      "status": "new",
+      "first_seen": "2026-12-25T06:00:00Z",
+      "published_at": "2026-12-25T07:50:00Z",
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "title": "Trump says he will sign AI chips export control bill",
+          "url": "https://www.bloomberg.com/news/articles/chips-prev",
+          "zh": false,
+          "published_at": "2026-12-25T07:50:00Z"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "event_key": "2026-12-25T08:00:44Z#taiwan",
+      "title": "台湾海峡商船周通航较基准小幅上升",
+      "brief": "航运追踪数据显示本周台湾海峡通行量保持稳健。",
+      "why": "半导体与电子零组件出口关键水道。",
+      "cat": "economy",
+      "imp": 6,
+      "place": "台湾海峡",
+      "country": "中国",
+      "iso3": "CHN",
+      "lat": 24.5,
+      "lng": 119.5,
+      "region": "asia",
+      "thread": null,
+      "is_china": true,
+      "status": "ongoing",
+      "first_seen": "2026-12-25T08:00:44Z",
+      "published_at": "2026-12-25T07:10:00Z",
+      "sources": []
+    }
+  ],
+  "threads": [],
+  "data": { "chokepoints": [], "quakes": [] }
+}

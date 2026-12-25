@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "id": "2026-12-25-21",
+  "edition_type": "pm",
+  "generated": "2026-12-25T13:00:15Z",
+  "stats": {
+    "headlines": 3997,
+    "feeds": 84,
+    "stories": 3,
+    "links": 2,
+    "deep_stories": 2,
+    "delta": { "new": 1, "developing": 1, "ongoing": 1 }
+  },
+  "model": "deepseek-v4.1-flash",
+  "headline": "中方促美勿使芯片管制法案生效；曼德海峡船舶通行较基准下降；美联储维持观望",
+  "headline_china": "中方敦促美方勿使芯片管制法案生效；上证跌0.73%。",
+  "top": [0, 1, 2],
+  "top_world": [0, 1, 2],
+  "top_china": [0, 2, 1],
+  "stories": [
+    {
+      "id": 0,
+      "event_key": "2026-12-25T08:00:44Z#chips",
+      "title": "中方敦促美方勿使芯片管制法案生效",
+      "brief": "中国外交部就美方AI芯片出口管制法案表态，若生效将采取反制措施。",
+      "why": "芯片供应链与关税磋商进入新一轮博弈。",
+      "cat": "tech",
+      "imp": 9,
+      "place": "北京，中国",
+      "country": "中国",
+      "iso3": "CHN",
+      "lat": 39.9,
+      "lng": 116.41,
+      "region": "asia",
+      "thread": "us-china-trade-truce",
+      "is_china": true,
+      "market_reaction": "上证指数跌0.73%，创业板指跌2.18%。",
+      "watch_next": "法案签署时点及中方反制清单。",
+      "n": 21,
+      "scores": { "importance": 89.8, "importance_china": 97.2, "heat": 100.0, "heat_trend": "rising" },
+      "tier": "deep",
+      "status": "developing",
+      "severity": "major",
+      "first_seen": "2026-12-25T08:00:44Z",
+      "first_published_at": "2026-12-25T07:19:29Z",
+      "published_at": "2026-12-25T12:30:34Z",
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+          "url": "https://www.reuters.com/world/china/ai-chips-bill-example",
+          "zh": false,
+          "published_at": "2026-12-25T12:30:34Z"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "event_key": "2026-12-25T13:00:15Z#redsea",
+      "title": "曼德海峡航运绕行推升布伦特原油波动",
+      "brief": "红海安全局势持续紧张，部分集装箱船继续绕行好望角。",
+      "why": "影响亚欧航线运费与能源价格预期。",
+      "cat": "economy",
+      "imp": 8,
+      "place": "亚丁湾",
+      "country": "也门",
+      "iso3": "YEM",
+      "lat": 12.6,
+      "lng": 43.3,
+      "region": "mideast",
+      "thread": "red-sea-shipping",
+      "is_china": false,
+      "market_reaction": "布伦特原油波动至87.91美元/桶。",
+      "watch_next": "主要航商恢复通行时间表。",
+      "n": 11,
+      "scores": { "importance": 82.0, "heat": 74.0 },
+      "tier": "deep",
+      "status": "new",
+      "severity": "major",
+      "first_seen": "2026-12-25T13:00:15Z",
+      "first_published_at": "2026-12-25T09:10:00Z",
+      "published_at": "2026-12-25T11:40:00Z",
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "title": "Red Sea diversions keep container freight elevated",
+          "url": "https://www.bloomberg.com/news/articles/red-sea-example",
+          "zh": false,
+          "published_at": "2026-12-25T11:40:00Z"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "event_key": "2026-12-24T21:00:00Z#fed",
+      "title": "市场重新定价美联储利率路径",
+      "brief": "受通胀黏性影响，利率期货与预测市场下调明年降息幅度。",
+      "why": "影响美元指数与美债收益率。",
+      "cat": "economy",
+      "imp": 7,
+      "place": "华盛顿，美国",
+      "country": "美国",
+      "iso3": "USA",
+      "lat": 38.9,
+      "lng": -77.04,
+      "region": "americas",
+      "thread": null,
+      "is_china": false,
+      "market_reaction": "DXY维持在106.12附近。",
+      "watch_next": "1月FOMC议息会议。",
+      "n": 9,
+      "scores": { "importance": 75.5, "heat": 62.0 },
+      "tier": "brief",
+      "status": "ongoing",
+      "severity": "notable",
+      "first_seen": "2026-12-24T21:00:00Z",
+      "first_published_at": "2026-12-24T20:00:00Z",
+      "published_at": "2026-12-25T10:00:00Z",
+      "sources": [
+        {
+          "name": "FT",
+          "title": "Markets trim Fed rate cut bets ahead of January meeting",
+          "url": "https://www.ft.com/content/fed-example",
+          "zh": false,
+          "published_at": "2026-12-25T10:00:00Z"
+        }
+      ]
+    }
+  ],
+  "threads": [
+    {
+      "id": "us-china-trade-truce",
+      "name": "中美休战与芯片",
+      "note": "中美贸易休战延期与芯片管制立法并行。",
+      "story_ids": [0],
+      "history": [
+        { "edition": "2026-12-25-16", "note": "特朗普称将签署芯片管制法案。" }
+      ]
+    }
+  ],
+  "data": {
+    "chokepoints": [
+      {
+        "name": "Bab el-Mandeb Strait",
+        "name_zh": "曼德海峡",
+        "lat": 12.58,
+        "lng": 43.33,
+        "week": 30.0,
+        "base": 50.0,
+        "tanker": 10.2,
+        "container": 9.8,
+        "asof": "2026-12-20",
+        "lag_days": 5,
+        "spark": [50, 40, 30]
+      },
+      {
+        "name": "Taiwan Strait",
+        "name_zh": "台湾海峡",
+        "lat": 24.5,
+        "lng": 119.5,
+        "week": 165.0,
+        "base": 150.0,
+        "tanker": 22.0,
+        "container": 98.0,
+        "asof": "2026-12-20",
+        "lag_days": 5,
+        "spark": [148, 155, 165]
+      }
+    ],
+    "quakes": [
+      {
+        "lat": 5.6923,
+        "lng": 126.344,
+        "mag": 5.3,
+        "place": "76 km SSE of Pondaguitan, Philippines",
+        "place_zh": "菲律宾蓬达吉坦东南偏南76公里",
+        "time": "2026-12-24T14:37:12Z",
+        "depth": 114.9
+      }
+    ],
+    "fed_rates": {
+      "asof": "2026-12-25T13:00:27Z",
+      "source": "polymarket",
+      "current": { "low": 4.0, "high": 4.25, "effr": 4.14 }
+    },
+    "markets": {
+      "asof": "2026-12-25T13:00:17Z",
+      "indices": [
+        { "id": "spx", "name": "标普500", "region": "americas", "iso": "USA", "price": 7430.93, "change_pct": 0.71, "trade_date": "2026-12-24", "session": "close", "bj_time": "2026-12-25 05:00" },
+        { "id": "hsi", "name": "恒生指数", "region": "asia", "iso": "HKG", "price": 22697.41, "change_pct": 0.46, "trade_date": "2026-12-25", "session": "close", "bj_time": "2026-12-25 16:00" }
+      ],
+      "world": [
+        { "iso": "CHN", "label": "中", "name": "上证指数", "price": 3557.74, "change_pct": -0.73, "trade_date": "2026-12-25", "session": "close", "bj_time": "2026-12-25 15:00" }
+      ],
+      "commodities": [
+        { "id": "brent", "name": "布伦特原油", "price": 87.908, "unit": "美元/桶", "change_pct": -0.61, "trade_date": "2026-12-25", "bj_time": "2026-12-25 03:00", "session": "close", "prev_close": 88.45, "instrument": "期货", "venue": "ICE" },
+        { "id": "gold", "name": "黄金", "price": 3653.849, "unit": "美元/盎司", "change_pct": 0.97, "trade_date": "2026-12-25", "bj_time": "2026-12-25 02:44", "session": "close", "prev_close": 3618.6, "instrument": "期货", "venue": "COMEX" }
+      ],
+      "crypto": [
+        { "id": "btc", "name": "比特币", "price": 50265.0, "change_pct": 3.72, "unit": "美元" }
+      ],
+      "dxy": { "name": "美元指数", "price": 106.12, "change_pct": 0.0, "bj_time": "2026-12-25 21:00", "prev_close": 106.1171, "source": "新浪 DINIW" }
+    },
+    "fx": {
+      "to": "2026-12-24",
+      "asof": "2026-12-25T13:00:17Z",
+      "cny_rates": { "USD": 6.6791, "EUR": 7.1433, "JPY100": 4.1242 },
+      "pairs": [
+        { "pair": "EUR/USD", "name": "欧元兑美元", "rate": 1.0696, "change_pct": -0.07 },
+        { "pair": "USD/CNY", "name": "美元兑人民币", "rate": 6.681, "change_pct": 0.04 }
+      ]
+    }
+  }
+}

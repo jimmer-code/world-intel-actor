@@ -1,0 +1,26 @@
+{
+  "name": "world-intel-actor",
+  "version": "0.1.0",
+  "description": "Apify Pay-Per-Event Actor and Standby Streamable HTTP MCP server exposing structured global macro briefs, geopolitics, chokepoints, live economic/earnings calendars, and market pulse data from world.acity.me.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "exports": {
+    ".": "./src/service.ts",
+    "./client": "./src/client.ts",
+    "./types": "./src/types.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "start": "node src/apify-main.ts",
+    "smoke:live": "node scripts/live-smoke.ts",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}

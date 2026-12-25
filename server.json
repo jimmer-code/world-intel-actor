@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jimmer-code/world-intel-actor",
+  "title": "Global Macro Brief Intel",
+  "description": "4x/day global macro, geopolitics, maritime chokepoints, live economic/earnings calendar, and CN/US/global market pulse MCP server powered by world.acity.me.",
+  "websiteUrl": "https://world.acity.me",
+  "repository": {
+    "url": "https://github.com/jimmer-code/world-intel-actor",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jimmer-intel--global-macro-brief-intel.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer Apify API token (Pay-Per-Event via https://apify.com/jimmer_intel/global-macro-brief-intel)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

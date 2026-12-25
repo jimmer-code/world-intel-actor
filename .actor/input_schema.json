@@ -1,0 +1,114 @@
+{
+  "title": "Global Macro Brief Intel Input",
+  "description": "Select one of five structured global intelligence operations powered by world.acity.me. Leave optional filters blank for a 1-click latest global brief test run. Each successful operation is billed via Apify Pay-Per-Event.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "operation": {
+      "title": "Operation",
+      "type": "string",
+      "description": "Intelligence endpoint to execute.",
+      "editor": "select",
+      "enum": [
+        "get_global_brief",
+        "get_macro_calendar",
+        "get_earnings_calendar",
+        "get_market_pulse",
+        "search_world_events"
+      ],
+      "enumTitles": [
+        "Get Global Brief ($0.003)",
+        "Get Macro Calendar ($0.002)",
+        "Get Earnings Calendar ($0.002)",
+        "Get Market Pulse ($0.002)",
+        "Search World Events ($0.004)"
+      ],
+      "default": "get_global_brief",
+      "prefill": "get_global_brief"
+    },
+    "editionId": {
+      "title": "Edition ID (get_global_brief)",
+      "type": "string",
+      "description": "Optional archived edition ID such as '2026-12-25-21'. Omit for the latest edition.",
+      "editor": "textfield",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}-\\d{2}$"
+    },
+    "category": {
+      "title": "Category Filter (get_global_brief)",
+      "type": "string",
+      "description": "Optional story category filter.",
+      "editor": "select",
+      "enum": ["economy", "tech", "politics", "conflict", "disaster"]
+    },
+    "region": {
+      "title": "Region / Country Filter (get_global_brief, search_world_events)",
+      "type": "string",
+      "description": "Optional region (asia, americas, europe, mideast, africa), ISO-3 code (e.g. CHN, USA), or country name.",
+      "editor": "textfield",
+      "maxLength": 64
+    },
+    "limit": {
+      "title": "Max Items (get_global_brief, search_world_events)",
+      "type": "integer",
+      "description": "Maximum number of stories or search hits to return (1-100).",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 28
+    },
+    "country": {
+      "title": "Country Code (get_macro_calendar)",
+      "type": "string",
+      "description": "Optional ISO-2 country filter for economic releases (e.g. US, CN, EU, JP, UK, DE).",
+      "editor": "textfield",
+      "maxLength": 16
+    },
+    "impact": {
+      "title": "Impact Level (get_macro_calendar)",
+      "type": "string",
+      "description": "Optional impact filter for economic releases.",
+      "editor": "select",
+      "enum": ["high", "medium", "low"]
+    },
+    "upcomingOnly": {
+      "title": "Upcoming Only (calendar operations)",
+      "type": "boolean",
+      "description": "If true, returns only unreleased upcoming events.",
+      "default": false
+    },
+    "ticker": {
+      "title": "Ticker / Symbol (get_earnings_calendar)",
+      "type": "string",
+      "description": "Optional stock ticker filter (e.g. NVDA, AAPL, MSFT).",
+      "editor": "textfield",
+      "maxLength": 24
+    },
+    "query": {
+      "title": "Search Query (search_world_events)",
+      "type": "string",
+      "description": "Keyword, ticker, region, or chokepoint to search across recent editions (e.g. 'chips', 'Taiwan', 'tariff', 'Fed', 'oil', 'Red Sea').",
+      "editor": "textfield",
+      "maxLength": 160
+    },
+    "lookbackEditions": {
+      "title": "Lookback Editions (search_world_events)",
+      "type": "integer",
+      "description": "Number of recent editions to scan (default 4, max 20).",
+      "minimum": 1,
+      "maximum": 20,
+      "default": 4
+    },
+    "includeSpark": {
+      "title": "Include Intraday Sparklines (get_market_pulse)",
+      "type": "boolean",
+      "description": "Include minute/5-minute intraday sparkline arrays for CN/US indices (larger payload).",
+      "default": false
+    },
+    "includeSeries": {
+      "title": "Include Flow Series (get_market_pulse)",
+      "type": "boolean",
+      "description": "Include A-share unusual-flow time series from panel.kangupiao.cn.",
+      "default": false
+    }
+  },
+  "required": []
+}
