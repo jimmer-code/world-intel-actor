@@ -2,7 +2,7 @@
   "actorSpecification": 1,
   "name": "global-macro-brief-intel",
   "title": "Global Macro Brief Intel — Geopolitics, Calendars & MCP",
-  "description": "Structured 4x/day global macro & geopolitics briefs (five big things, cross-edition deltas, 28 maritime chokepoints, geo-tagged stories), live economic & earnings calendars, CN/US/global market pulse, and multi-edition event search powered by world.acity.me. Supports batch PPE runs and Standby Streamable HTTP MCP.",
+  "description": "4x/day structured global macro & geopolitics briefs, 28 maritime chokepoints, live economic & earnings calendars, CN/US/global market pulse, and multi-edition search for quant & AI Agents. Supports Apify PPE and Standby Streamable HTTP MCP.",
   "version": "0.1",
   "buildTag": "latest",
   "usesStandbyMode": true,
