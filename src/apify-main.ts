@@ -109,7 +109,7 @@ const MCP_TOOLS = [
   {
     name: 'get_global_brief',
     description:
-      'Fetch the latest or archived world.acity.me global macro & geopolitics edition (4x/day: 08:00/12:00/16:00/21:00 BJT). Returns executive summary ("five big things"), cross-edition deltas, geo-tagged stories with source URLs, active threads, 28 maritime chokepoints, and quakes. PPE: $0.003/call.',
+      'Fetch the latest or archived structured global macro & geopolitics edition (4x/day: 08:00/12:00/16:00/21:00 UTC+8). Returns executive summary ("five big things"), cross-edition deltas, geo-tagged stories with source URLs, active threads, all 28 IMF PortWatch maritime chokepoints, and quakes. PPE: $0.003/call.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -123,7 +123,7 @@ const MCP_TOOLS = [
   {
     name: 'get_macro_calendar',
     description:
-      'Fetch live economic data releases from calendar-live.json with forecast, previous, actual, revised, surprise, and UTC release timestamps. Filter by country (US, CN, EU, JP, etc.), impact (high/medium/low), and upcomingOnly. PPE: $0.002/call.',
+      'Fetch live normalized global economic data releases with forecast, previous, actual, revised, surprise, and UTC release timestamps. Filter by country (US, CN, EU, JP, etc.), impact (high/medium/low), and upcomingOnly. PPE: $0.002/call.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -136,7 +136,7 @@ const MCP_TOOLS = [
   {
     name: 'get_earnings_calendar',
     description:
-      'Fetch live corporate earnings releases from calendar-live.json with ticker, company, release time (UTC/BJT), EPS forecast/actual, and surprise. Filter by ticker/symbol and upcomingOnly. PPE: $0.002/call.',
+      'Fetch live normalized corporate earnings releases with ticker, company, release time (UTC/BJT), EPS forecast/actual, and surprise. Filter by ticker/symbol and upcomingOnly. PPE: $0.002/call.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -149,7 +149,7 @@ const MCP_TOOLS = [
   {
     name: 'get_market_pulse',
     description:
-      'Fetch live CN/US equity session status and indices (market-live.json) combined with global indices, FX pairs (EUR/USD, USD/JPY, USD/CNY, DXY), commodities/futures (Brent, WTI, gold, silver), and crypto from latest.json. PPE: $0.002/call.',
+      'Fetch live CN/US equity session status and indices merged with global indices, FX pairs (EUR/USD, USD/JPY, USD/CNY, DXY), commodities/futures (Brent, WTI, gold, silver), and crypto. PPE: $0.002/call.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -161,7 +161,7 @@ const MCP_TOOLS = [
   {
     name: 'search_world_events',
     description:
-      'Search across the last N archived world.acity.me editions (default 4, max 20) for keywords, tickers, regions, or chokepoints (supports English/Chinese aliases for common terms like chips, Taiwan, tariff, Fed, oil, Red Sea). Returns deduplicated chronologically ordered hits with edition provenance. PPE: $0.004/call.',
+      'Search across the last N archived editions (default 4, max 20) for keywords, tickers, regions, or maritime chokepoints (supports English/Chinese aliases for common terms like chips, Taiwan, tariff, Fed, oil, Red Sea). Returns deduplicated chronologically ordered hits with edition provenance and matchedChokepoints. PPE: $0.004/call.',
     inputSchema: {
       type: 'object',
       required: ['query'],
@@ -177,7 +177,7 @@ const MCP_TOOLS = [
 
 const LLMS_TXT = `# Global Macro Brief Intel (${SERVICE_NAME})
 
-> Structured 4x/day global macro, geopolitics, 28 IMF PortWatch maritime chokepoints, live economic/earnings calendars, and CN/US/global market pulse API & MCP server powered by world.acity.me.
+> Structured 4x/day global macro, geopolitics, 28 IMF PortWatch maritime chokepoints, live economic/earnings calendars, and CN/US/global market pulse API & MCP server.
 
 ## Endpoints
 
@@ -185,24 +185,24 @@ const LLMS_TXT = `# Global Macro Brief Intel (${SERVICE_NAME})
 - \`GET /healthz\` — Health status
 - \`GET /llms.txt\` — Agent discovery document (this file)
 - \`POST /mcp\` — Streamable HTTP MCP JSON-RPC 2.0 (\`initialize\`, \`tools/list\`, \`tools/call\`)
-- \`GET|POST /v1/get_global_brief\` — Latest/archived edition brief ($0.003)
-- \`GET|POST /v1/get_macro_calendar\` — Live economic calendar ($0.002)
-- \`GET|POST /v1/get_earnings_calendar\` — Live earnings calendar ($0.002)
-- \`GET|POST /v1/get_market_pulse\` — Live CN/US/global market pulse ($0.002)
-- \`GET|POST /v1/search_world_events\` — Multi-edition deduplicated search ($0.004)
+- \`GET|POST /v1/get_global_brief\` — Latest/archived edition brief + 28 chokepoints ($0.003 list / $0.0021 Gold)
+- \`GET|POST /v1/get_macro_calendar\` — Live economic calendar ($0.002 list / $0.0014 Gold)
+- \`GET|POST /v1/get_earnings_calendar\` — Live earnings calendar ($0.002 list / $0.0014 Gold)
+- \`GET|POST /v1/get_market_pulse\` — Live CN/US/global market pulse ($0.002 list / $0.0014 Gold)
+- \`GET|POST /v1/search_world_events\` — Multi-edition deduplicated search ($0.004 list / $0.0028 Gold)
 
 ## Pay-Per-Event Pricing (Apify)
 
-- \`apify-actor-start\`: $0.00005 (platform startup event)
-- \`global-brief-fetch\`: $0.003
-- \`macro-calendar-fetch\`: $0.002
-- \`earnings-calendar-fetch\`: $0.002
-- \`market-pulse-fetch\`: $0.002
-- \`world-events-search\`: $0.004
+- \`apify-actor-start\`: $0.00005/GB (platform startup event)
+- \`global-brief-fetch\`: $0.003 (Gold tier -30%: $0.0021)
+- \`macro-calendar-fetch\`: $0.002 (Gold tier -30%: $0.0014)
+- \`earnings-calendar-fetch\`: $0.002 (Gold tier -30%: $0.0014)
+- \`market-pulse-fetch\`: $0.002 (Gold tier -30%: $0.0014)
+- \`world-events-search\`: $0.004 (Gold tier -30%: $0.0028)
 
-## Source Attribution
+## Freshness
 
-Upstream public feeds from https://world.acity.me/data/ (updated 4x daily at 08:00/12:00/16:00/21:00 BJT, plus live market & calendar tracks).
+4x daily editions (08:00/12:00/16:00/21:00 UTC+8) plus live-refreshed economic/earnings calendars and market pulse; IMF PortWatch chokepoints include per-chokepoint asof and lagDays.
 `;
 
 function sendJson(

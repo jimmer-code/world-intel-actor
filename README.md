@@ -1,44 +1,179 @@
-# Global Macro Brief Intel (`world-intel-actor`)
+# Global Macro Brief Intel — Geopolitics, Calendars & MCP
 
-> **Structured 4×/day global macro, geopolitics, 28 maritime chokepoints, live economic/earnings calendars, and CN/US/global market pulse API & MCP Server** powered by [world.acity.me](https://world.acity.me).
+> **Structured 4×/day global macro & geopolitics briefs, 28 IMF PortWatch maritime chokepoints, live economic & corporate earnings calendars, CN/US/global market pulse, and bilingual multi-edition event search — ready for AI agents, quant research, and automated workflows.**
 
-Built for **quant researchers, macro traders, risk teams, and AI agent builders** who need clean, timestamped, source-attributed global event intelligence over **Apify Pay-Per-Event (PPE)** batch runs, **Streamable HTTP MCP**, or **REST JSON**.
+Built for **macro traders, quant researchers, geopolitical risk desks, and AI agent builders** who want typed, timestamped, source-attributed intelligence over **Apify Batch PPE**, **Standby Streamable HTTP MCP**, or **REST JSON** — with zero scraping or brittle HTML parsers.
 
-- **Apify Actor Slug:** `global-macro-brief-intel` (`usesStandbyMode: true`)
-- **MCP Registry ID:** `io.github.jimmer-code/world-intel-actor`
 - **Standby MCP Endpoint:** `https://jimmer-intel--global-macro-brief-intel.apify.actor/mcp`
-- **Runtime:** Node.js `>= 24.0.0`, native TypeScript stripping, **zero third-party runtime dependencies** (`apify@^3.4.0` is installed at Docker build time).
 
-## Why Use Global Macro Brief Intel?
+---
 
-- **4× Daily Global Briefs (08:00 / 12:00 / 16:00 / 21:00 BJT):** Structured headline, executive summary ("five big things"), cross-edition delta counts (`new`, `developing`, `ongoing`), active multi-edition story threads, geo-coordinates (`lat`, `lng`, `iso3`), `marketReaction`, `watchNext`, and primary source URLs (Reuters, Bloomberg, FT, Wallstreetcn, Yicai, etc.).
-- **28 Maritime Chokepoints (IMF PortWatch):** Suez Canal, Strait of Hormuz, Bab el-Mandeb Strait, Taiwan Strait, Malacca Strait, Panama Canal, Kerch Strait, Bosporus Strait, and more with weekly vs. baseline vessel traffic and deviation percentage.
-- **Live Macro & Earnings Calendar:** High/medium/low-impact economic releases (`forecast`, `previous`, `actual`, `revised`, `surprise`, UTC `releaseAt`) and corporate earnings schedules (`symbol`, `company`, `session`, `epsForecast`, `epsActual`, `surprisePct`).
-- **Live Market Pulse:** Real-time China A-share (`sse`, `szse`, `chinext`, `star50`, `csi300`) and US equity (`spx`, `ndx`, `dji`) session status and indices from `market-live.json`, merged with global indices, FX pairs (`EUR/USD`, `GBP/USD`, `USD/JPY`, `USD/CNY`, `DXY`), commodities/futures (Brent, WTI, gold, silver), and crypto.
-- **Bilingual Multi-Edition Search:** Scan up to 20 archived editions with transparent English/Chinese alias expansion (e.g. `chips`, `Taiwan`, `tariff`, `Fed`, `oil`, `Red Sea`), deduplicated across editions with full `seenInEditions` provenance.
+## Why Pay for This Actor?
 
-## Operations & Pay-Per-Event Pricing
+Instead of maintaining scrapers, normalizing multilingual news feeds, merging disparate macro/earnings calendars, and stitching together maritime traffic monitors, every call returns a **single clean, schema-validated JSON payload** with:
 
-| Operation | MCP Tool / REST Route | PPE Event | Price (USD) |
-| --- | --- | --- | --- |
-| Batch Actor Startup | *(platform synthetic event)* | `apify-actor-start` | `$0.00005` |
-| Latest / Archived Brief | `get_global_brief` / `/v1/get_global_brief` | `global-brief-fetch` | `$0.003` |
-| Live Economic Calendar | `get_macro_calendar` / `/v1/get_macro_calendar` | `macro-calendar-fetch` | `$0.002` |
-| Live Earnings Calendar | `get_earnings_calendar` / `/v1/get_earnings_calendar` | `earnings-calendar-fetch` | `$0.002` |
-| Live Market Pulse | `get_market_pulse` / `/v1/get_market_pulse` | `market-pulse-fetch` | `$0.002` |
-| Multi-Edition Search | `search_world_events` / `/v1/search_world_events` | `world-events-search` | `$0.004` |
+1. **Normalized Multi-Domain Intelligence:** Headline, executive *"five big things"*, cross-edition delta counts (`new`, `developing`, `ongoing`), multi-edition story threads, geo-coordinates (`lat`, `lng`, `iso3`), `marketReaction`, `watchNext`, and attributed primary source links (Reuters, Bloomberg, AP, FT, Wallstreetcn, Yicai, etc.).
+2. **Filterable Live Calendars:** Query high/medium/low-impact economic data releases by country and `upcomingOnly`, or filter corporate earnings by stock ticker (`NVDA`, `AAPL`, `MSFT`, etc.) with UTC release timestamps, consensus forecasts, actuals, and surprises.
+3. **Bilingual Multi-Edition Search:** Search across up to 20 archived editions with automatic English/Chinese alias expansion (e.g. `chips`, `Taiwan`, `tariff`, `Fed`, `oil`, `Red Sea`), cross-edition deduplication, and `seenInEditions` provenance.
+4. **Native MCP & Apify Dataset Delivery:** Plug directly into Claude, Cursor, LangGraph, n8n, or Apify schedules via Streamable HTTP MCP (`POST /mcp`) or REST (`GET|POST /v1/<operation>`).
 
-> `apify-actor-start` is billed automatically by Apify per batch run and is **never** double-charged in Actor code. During unpriced or test runs where Apify returns `{ chargedCount: 0, eventChargeLimitReached: false }`, execution continues normally and returns full results. Only `eventChargeLimitReached === true` stops execution.
+---
 
-## Standby HTTP Endpoints
+## Tools, Capabilities & Where Chokepoints Are Returned
 
-- `GET /` — JSON API discovery metadata (serves Apify Standby readiness probe)
-- `GET /healthz` — Health check
-- `GET /llms.txt` — Plain-text agent discovery guide
-- `POST /mcp` — Stateless Streamable HTTP MCP JSON-RPC 2.0 (`initialize`, `notifications/initialized`, `ping`, `tools/list`, `tools/call`)
-- `GET|POST /v1/<operation>` — Direct REST JSON access to all 5 operations
+| MCP Tool / Operation | REST Route | What It Returns |
+| :--- | :--- | :--- |
+| **`get_global_brief`** | `/v1/get_global_brief` | Latest or archived 4×/day edition: `fiveBigThings`, `editionDelta`, filtered `stories[]`, active `threads[]`, **all 28 IMF PortWatch maritime chokepoints (`chokepoints[]`)**, `quakes[]`, and `fedRates`. |
+| **`get_macro_calendar`** | `/v1/get_macro_calendar` | Live global economic releases filtered by `country`, `impact` (`high`/`medium`/`low`), and `upcomingOnly` (`forecast`, `previous`, `actual`, `revised`, `surprise`, UTC `releaseAt`). |
+| **`get_earnings_calendar`** | `/v1/get_earnings_calendar` | Live corporate earnings calendar filtered by `ticker`/`symbol` and `upcomingOnly` (`company`, `session`, `epsForecast`, `epsActual`, `surprisePct`, UTC/BJT timestamps). |
+| **`get_market_pulse`** | `/v1/get_market_pulse` | Live China A-share (`sse`, `szse`, `chinext`, `star50`, `csi300`) and US equity (`spx`, `ndx`, `dji`) session status & indices merged with global indices, FX (`EUR/USD`, `USD/JPY`, `USD/CNY`, `DXY`), commodities (Brent, WTI, gold, silver), and crypto. |
+| **`search_world_events`** | `/v1/search_world_events` | Deduplicated keyword/region/ticker search across up to 20 archived editions with EN/ZH alias expansion, `seenInEditions` history, and **matching maritime chokepoints from the latest edition (`matchedChokepoints[]`)**. |
 
-## MCP Client Configuration
+> **Where are the 28 maritime chokepoints?** Every call to **`get_global_brief`** includes the complete **28-item `chokepoints[]` array** (Suez Canal, Panama Canal, Strait of Hormuz, Bab el-Mandeb, Taiwan Strait, Malacca Strait, Bosporus, Kerch Strait, etc.) with weekly vs. baseline vessel transits, `deviationPct`, tanker/container breakdown, `asof`, and `lagDays`. Searching a chokepoint name in **`search_world_events`** also returns matches in `matchedChokepoints[]`.
+
+---
+
+## Pay-Per-Event Pricing
+
+Apify Store automatically applies plan-level discounts (**Bronze -10%**, **Silver -20%**, **Gold -30%**). The Store sidebar *"from $2.10 / 1,000"* reflects the **Gold-tier (-30%)** rate for the primary event (`global-brief-fetch`); standard Free/Starter accounts are billed at the 100% list price below.
+
+| Operation / MCP Tool | PPE Event | Free / Starter (100%) | Per 1,000 (List) | Gold Tier (-30% / 1,000) |
+| :--- | :--- | ---: | ---: | ---: |
+| `get_global_brief` *(primary)* | `global-brief-fetch` | `$0.003` | `$3.00` | `$2.10` |
+| `get_macro_calendar` | `macro-calendar-fetch` | `$0.002` | `$2.00` | `$1.40` |
+| `get_earnings_calendar` | `earnings-calendar-fetch` | `$0.002` | `$2.00` | `$1.40` |
+| `get_market_pulse` | `market-pulse-fetch` | `$0.002` | `$2.00` | `$1.40` |
+| `search_world_events` | `world-events-search` | `$0.004` | `$4.00` | `$2.80` |
+| Batch Actor Startup *(platform)* | `apify-actor-start` | `$0.00005` / GB | — | `$0.00005` / GB |
+
+---
+
+## Data Freshness & Update Timestamps
+
+Every response carries explicit ISO-8601 UTC timestamps so downstream agents can verify freshness programmatically:
+
+- **Global Brief Editions (`get_global_brief`, `search_world_events`):** Published **4× daily** (`08:00`, `12:00`, `16:00`, `21:00` UTC+8). Check top-level `asof`, `edition.id` (`YYYY-MM-DD-HH`), `edition.generated`, and per-story `firstSeen` / `publishedAt`.
+- **Maritime Chokepoints (`chokepoints[]` in `get_global_brief`):** Derived from IMF PortWatch daily vessel counts; each chokepoint object reports its exact `asof` date and `lagDays` (typically ~5–6 days official reporting lag).
+- **Economic & Earnings Calendars (`get_macro_calendar`, `get_earnings_calendar`):** Live-refreshed track with per-event UTC `releaseAt` and response-level `asof`.
+- **Market Pulse (`get_market_pulse`):** Live-refreshed CN/US equity session status & quotes merged with latest global cross-asset snapshots; check response-level `asof`.
+
+---
+
+## Complete Example Input & Real Output
+
+### Example Input (`get_global_brief`)
+
+```json
+{
+  "operation": "get_global_brief",
+  "category": "tech",
+  "region": "asia",
+  "limit": 1
+}
+```
+
+### Example Output (Verified Live Response — Trimmed for Readability)
+
+```json
+{
+  "operation": "get_global_brief",
+  "asof": "2026-12-26T00:00:14Z",
+  "edition": {
+    "id": "2026-12-26-08",
+    "editionType": "am",
+    "generated": "2026-12-26T00:00:14Z",
+    "stats": {
+      "headlines": 3416,
+      "feeds": 86,
+      "stories": 30,
+      "deepStories": 12
+    }
+  },
+  "filters": {
+    "editionId": null,
+    "category": "tech",
+    "region": "asia",
+    "limit": 1
+  },
+  "stories": [
+    {
+      "eventKey": "2026-12-25T13:00:15Z#12",
+      "category": "tech",
+      "region": "asia",
+      "iso3": "CHN",
+      "coordinates": { "lat": 39.9, "lng": 116.41 },
+      "status": "developing",
+      "severity": "major",
+      "scores": { "importance": 91.6, "impact": 3.91, "heat": 91.6 },
+      "marketReaction": "A-shares closed lower (SSE -0.73%, ChiNext -2.18%, STAR50 -2.25%); turnover RMB 1.23T.",
+      "sourceCount": 15,
+      "sources": [
+        { "name": "Reuters", "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation", "publishedAt": "2026-12-25T20:56:06Z" }
+      ],
+      "firstSeen": "2026-12-25T13:00:15Z",
+      "publishedAt": "2026-12-25T20:56:06Z"
+    }
+  ],
+  "chokepoints": [
+    {
+      "name": "Suez Canal",
+      "nameZh": "苏伊士运河",
+      "coordinates": { "lat": 30.59334599, "lng": 32.43688221 },
+      "week": 43,
+      "base": 44.5,
+      "deviationPct": -3.37,
+      "tanker": 14.3,
+      "container": 14.9,
+      "asof": "2026-12-20",
+      "lagDays": 6
+    },
+    {
+      "name": "Panama Canal",
+      "nameZh": "巴拿马运河",
+      "coordinates": { "lat": 9.120512367, "lng": -79.76723825 },
+      "week": 27.6,
+      "base": 27.7,
+      "deviationPct": -0.36,
+      "tanker": 12.6,
+      "container": 8,
+      "asof": "2026-12-20",
+      "lagDays": 6
+    }
+  ]
+}
+```
+
+*(Full `get_global_brief` output returns all 28 objects in `chokepoints[]`, plus `fiveBigThings`, `editionDelta`, `threads`, `quakes`, and `fedRates`.)*
+
+---
+
+## More Example Inputs
+
+### Search Semiconductor / Tariff Events Across 8 Editions
+
+```json
+{
+  "operation": "search_world_events",
+  "query": "chips",
+  "lookbackEditions": 8,
+  "limit": 15
+}
+```
+
+### Filter High-Impact Macro Releases
+
+```json
+{
+  "operation": "get_macro_calendar",
+  "country": "US",
+  "impact": "high",
+  "upcomingOnly": true
+}
+```
+
+---
+
+## Connecting via MCP (Streamable HTTP)
 
 ```json
 {
@@ -53,58 +188,13 @@ Built for **quant researchers, macro traders, risk teams, and AI agent builders*
 }
 ```
 
-## Example Inputs
+**Standby HTTP Routes:**
+- `POST /mcp` — Stateless Streamable HTTP MCP JSON-RPC 2.0 (`initialize`, `tools/list`, `tools/call`)
+- `GET|POST /v1/<operation>` — Direct REST JSON access to all 5 operations
+- `GET /healthz` & `GET /llms.txt` — Liveness probe and machine-readable agent discovery
 
-### 1-Click Default Batch Run (`get_global_brief`)
+---
 
-```json
-{
-  "operation": "get_global_brief",
-  "category": "tech",
-  "region": "asia",
-  "limit": 10
-}
-```
+## Disclaimer
 
-### Search Semiconductor / Tariff Events Across 8 Editions
-
-```json
-{
-  "operation": "search_world_events",
-  "query": "chips",
-  "lookbackEditions": 8,
-  "limit": 15
-}
-```
-
-### Filter High-Impact US / CN Macro Releases
-
-```json
-{
-  "operation": "get_macro_calendar",
-  "country": "CN",
-  "impact": "high",
-  "upcomingOnly": true
-}
-```
-
-## Upstream Data Schema Notes
-
-- Edition archive index: `https://world.acity.me/data/index.json` (array newest-first)
-- Latest edition: `https://world.acity.me/data/latest.json`
-- Archived editions: `https://world.acity.me/data/editions/<YYYY-MM-DD-HH>.json`
-- Live economic & earnings calendar: `https://world.acity.me/data/calendar-live.json`
-- Live CN/US market pulse: `https://world.acity.me/data/market-live.json`
-- Earnings revenue estimates are returned as `null` when omitted by the upstream TradingView feed.
-
-## Local Verification
-
-```bash
-npm run typecheck    # tsc --noEmit
-npm test             # node --test tests/*.test.ts (unit, PPE edge cases, Standby MCP + REST)
-npm run smoke:live   # live smoke test against https://world.acity.me/data/
-```
-
-## License
-
-MIT
+For informational and research purposes only. Does not constitute investment, trading, or financial advice.
