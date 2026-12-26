@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.jimmer-code/world-intel-actor",
   "title": "Global Macro Brief Intel",
-  "description": "4x/day global macro, geopolitics, maritime chokepoints, calendars & market pulse MCP.",
-  "websiteUrl": "https://world.acity.me",
+  "description": "4x/day global macro, geopolitics, 28 maritime chokepoints, calendars & market pulse MCP.",
+  "websiteUrl": "https://apify.com/jimmer_intel/global-macro-brief-intel",
   "repository": {
     "url": "https://github.com/jimmer-code/world-intel-actor",
     "source": "github"
   },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "remotes": [
     {
       "type": "streamable-http",

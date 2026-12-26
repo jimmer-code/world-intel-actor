@@ -195,6 +195,16 @@ Every response carries explicit ISO-8601 UTC timestamps so downstream agents can
 
 ---
 
+## Related AI Agent & MCP Tools
+
+| Product | What It Solves | Live Links |
+| :--- | :--- | :--- |
+| **Brazil Trade Intel** | 2026 Brazil cross-border landed cost (Lei 15.502 Remessa Conforme vs. formal import), 27-UF ICMS/DIFAL, marketplace fee cliffs, CEP routing, MDIC Comex Stat & ANVISA checks | [Web & Docs](https://br.acity.me) · [Glama Router](https://glama.ai/router/sellers/brazil-trade-intel) · [Apify](https://apify.com/jimmer_intel/brazil-trade-intel) · [GitHub](https://github.com/jimmer-code/brazil-trade-intel) |
+| **Global Macro Brief Intel** *(this project)* | 4×/day structured global macro & geopolitics briefs, 28 IMF PortWatch maritime chokepoints, live economic/earnings calendars & market pulse | [Apify](https://apify.com/jimmer_intel/global-macro-brief-intel) · [Glama Connector](https://glama.ai/mcp/connectors/io.github.jimmer-code/world-intel-actor) · [GitHub](https://github.com/jimmer-code/world-intel-actor) |
+| **OR-Tools Optimizer** | Deterministic Google OR-Tools solvers (CP-SAT & RoutingModel) for 3D Bin Packing, multi-supplier PO split, shift rostering & CVRPTW vehicle routing | [Apify](https://apify.com/jimmer_intel/or-tools-optimizer) · [Glama MCP](https://glama.ai/mcp/servers/jimmer-code/or-tools-optimizer) · [GitHub](https://github.com/jimmer-code/or-tools-optimizer) |
+
+---
+
 ## Disclaimer
 
 For informational and research purposes only. Does not constitute investment, trading, or financial advice.
