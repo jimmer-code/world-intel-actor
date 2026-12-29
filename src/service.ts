@@ -1,9 +1,11 @@
-import { validateEditionId, type WorldDataClient } from './client.ts';
+import { asNum, asStr, isObj, normalizeChokepoint, normalizeStory, toCoordinates } from './normalize.ts';
+import { auditOperation, type AuditSources } from './audit.ts';
+import { compareEditions, maritimeRisk } from './comparison.ts';
+import { EDITION_ID_RE, validateEditionId, type WorldDataClient } from './client.ts';
 import {
   UpstreamError,
   ValidationError,
   type CommodityQuote,
-  type Coordinates,
   type EarningsCalendarResult,
   type EarningsRelease,
   type EditionDelta,
@@ -22,8 +24,9 @@ import {
   type OperationResult,
   type SearchEventHit,
   type SearchWorldEventsResult,
-  type StorySource,
 } from './types.ts';
+
+export { normalizeStory } from './normalize.ts';
 
 const VALID_CATEGORIES = new Set(['economy', 'tech', 'politics', 'conflict', 'disaster']);
 const VALID_IMPACTS = new Set(['high', 'medium', 'low']);
@@ -84,20 +87,6 @@ const BILINGUAL_QUERY_ALIASES: Record<string, string[]> = {
   banks: ['银行', '央行'],
 };
 
-function isObj(value: unknown): value is Record<string, unknown> {
-  return typeof value === 'object' && value !== null && !Array.isArray(value);
-}
-
-function asStr(value: unknown): string | null {
-  if (typeof value !== 'string') return null;
-  const trimmed = value.trim();
-  return trimmed.length > 0 ? trimmed : null;
-}
-
-function asNum(value: unknown): number | null {
-  return typeof value === 'number' && Number.isFinite(value) ? value : null;
-}
-
 function asBool(value: unknown, fallback = false): boolean {
   if (typeof value === 'boolean') return value;
   if (typeof value === 'string') {
@@ -122,104 +111,6 @@ function parseIntClamped(
     );
   }
   return num;
-}
-
-function toCoordinates(latVal: unknown, lngVal: unknown): Coordinates | null {
-  const lat = asNum(latVal);
-  const lng = asNum(lngVal);
-  if (lat === null || lng === null) return null;
-  if (lat < -90 || lat > 90 || lng < -180 || lng > 180) return null;
-  return { lat, lng };
-}
-
-function round2(n: number): number {
-  return Math.round(n * 100) / 100;
-}
-
-function normalizeSource(raw: unknown): StorySource | null {
-  if (!isObj(raw)) return null;
-  const name = asStr(raw['name']) ?? 'Unknown';
-  const title = asStr(raw['title']) ?? '';
-  const url = asStr(raw['url']);
-  if (!title && !url) return null;
-  return {
-    name,
-    title,
-    url: url && /^https?:\/\//i.test(url) ? url : null,
-    zh: raw['zh'] === true,
-    publishedAt: asStr(raw['published_at']) ?? asStr(raw['publishedAt']),
-  };
-}
-
-function normalizeScores(raw: unknown): Record<string, number | string | null> | null {
-  if (!isObj(raw)) return null;
-  const out: Record<string, number | string | null> = {};
-  for (const [k, v] of Object.entries(raw)) {
-    if (typeof v === 'number' && Number.isFinite(v)) out[k] = v;
-    else if (typeof v === 'string') out[k] = v;
-    else if (v === null) out[k] = null;
-  }
-  return Object.keys(out).length > 0 ? out : null;
-}
-
-export function normalizeStory(raw: unknown, fallbackIndex: number): NormalizedStory {
-  const rec = isObj(raw) ? raw : {};
-  const sourcesRaw = Array.isArray(rec['sources']) ? rec['sources'] : [];
-  const sources: StorySource[] = [];
-  for (const s of sourcesRaw) {
-    const norm = normalizeSource(s);
-    if (norm) sources.push(norm);
-  }
-  const scores = normalizeScores(rec['scores']);
-  const importance = asNum(rec['imp']) ?? (scores ? asNum(scores['importance']) : null);
-  return {
-    id: asNum(rec['id']) ?? fallbackIndex,
-    eventKey: asStr(rec['event_key']) ?? asStr(rec['eventKey']),
-    title: asStr(rec['title']) ?? '',
-    brief: asStr(rec['brief']) ?? '',
-    why: asStr(rec['why']) ?? '',
-    category: asStr(rec['cat']) ?? asStr(rec['category']),
-    region: asStr(rec['region']),
-    importance,
-    scores,
-    tier: asStr(rec['tier']),
-    status: asStr(rec['status']),
-    severity: asStr(rec['severity']),
-    isChina: rec['is_china'] === true,
-    place: asStr(rec['place']),
-    country: asStr(rec['country']),
-    iso3: asStr(rec['iso3']),
-    coordinates: toCoordinates(rec['lat'], rec['lng']),
-    thread: asStr(rec['thread']),
-    marketReaction: asStr(rec['market_reaction']) ?? asStr(rec['marketReaction']),
-    watchNext: asStr(rec['watch_next']) ?? asStr(rec['watchNext']),
-    sourceCount: asNum(rec['n']) ?? sources.length,
-    sources,
-    firstSeen: asStr(rec['first_seen']) ?? asStr(rec['firstSeen']),
-    firstPublishedAt: asStr(rec['first_published_at']) ?? asStr(rec['firstPublishedAt']),
-    publishedAt: asStr(rec['published_at']) ?? asStr(rec['publishedAt']),
-  };
-}
-
-function normalizeChokepoint(raw: unknown): NormalizedChokepoint | null {
-  if (!isObj(raw)) return null;
-  const name = asStr(raw['name']);
-  if (!name) return null;
-  const week = asNum(raw['week']);
-  const base = asNum(raw['base']);
-  const deviationPct = week !== null && base !== null && base > 0 ? round2(((week - base) / base) * 100) : null;
-  return {
-    name,
-    nameZh: asStr(raw['name_zh']),
-    coordinates: toCoordinates(raw['lat'], raw['lng']),
-    week,
-    base,
-    deviationPct,
-    tanker: asNum(raw['tanker']),
-    container: asNum(raw['container']),
-    asof: asStr(raw['asof']),
-    lagDays: asNum(raw['lag_days']),
-  };
 }
 
 function normalizeQuake(raw: unknown): NormalizedQuake | null {
@@ -448,12 +339,48 @@ function matchesSearchPlan(haystack: string, rawLower: string, plan: SearchTermP
   return plan.groups.every(group => group.some(term => termMatchesHaystack(haystack, term)));
 }
 
+function withAudit<T extends OperationResult>(
+  result: T,
+  params: Record<string, unknown>,
+  now: () => Date,
+  sources: AuditSources,
+): T {
+  if (!asBool(params['includeAudit'])) return result;
+  result.audit = auditOperation(result, now(), sources);
+  const points = result.operation === 'get_global_brief' ? result.chokepoints
+    : result.operation === 'search_world_events' ? result.matchedChokepoints : [];
+  for (const point of points) {
+    point.risk = maritimeRisk(point.week !== null && point.week < 0 ? null : point.deviationPct);
+  }
+  return result;
+}
+
+async function comparisonBase(client: WorldDataClient, current: string | null, target: string) {
+  if (!current || !EDITION_ID_RE.test(current)) throw new UpstreamError('Cannot compare an edition without a valid ID.');
+  const id = target === 'previous'
+    ? (await client.getIndex()).map(e => e.id).filter(id => id < current).sort().at(-1)
+    : target;
+  if (!id || id >= current) {
+    throw new ValidationError('Select an earlier edition available in the archive.', 'compareTo');
+  }
+  const previous = await client.getEdition(id);
+  if (previous['id'] !== id) throw new UpstreamError('Archived edition ID does not match the request.');
+  return previous;
+}
+
 export async function getGlobalBrief(
   client: WorldDataClient,
   rawParams: Record<string, unknown> = {},
+  now: () => Date = () => new Date(),
 ): Promise<GlobalBriefResult> {
   const rawEditionId = asStr(rawParams['editionId']);
   const editionId = rawEditionId ? validateEditionId(rawEditionId) : null;
+
+  const compareTo = asStr(rawParams['compareTo']);
+  if (rawParams['compareTo'] !== undefined && compareTo !== 'previous' &&
+      (!compareTo || !EDITION_ID_RE.test(compareTo))) {
+    throw new ValidationError('Expected "previous" or an edition ID (YYYY-MM-DD-HH).', 'compareTo');
+  }
 
   const rawCategory = asStr(rawParams['category']);
   const category = rawCategory ? rawCategory.toLowerCase() : null;
@@ -476,6 +403,10 @@ export async function getGlobalBrief(
     ? client.urlFor(`editions/${encodeURIComponent(editionId)}.json`)
     : client.urlFor('latest.json');
 
+  if (compareTo && editionId && edition['id'] !== editionId) {
+    throw new UpstreamError('Target edition ID does not match the request.');
+  }
+  const previous = compareTo ? await comparisonBase(client, asStr(edition['id']), compareTo) : undefined;
   const storiesRaw = Array.isArray(edition['stories']) ? edition['stories'] : [];
   const allStories = storiesRaw.map((s, idx) => normalizeStory(s, idx));
   const byId = new Map<number, NormalizedStory>();
@@ -520,7 +451,7 @@ export async function getGlobalBrief(
   const headline = asStr(edition['headline']) ?? '';
   const editionDelta = extractEditionDelta(edition, allStories);
 
-  return {
+  return withAudit({
     operation: 'get_global_brief',
     asof: generated,
     summary: headline || `Global brief with ${stories.length} stories.`,
@@ -541,6 +472,7 @@ export async function getGlobalBrief(
         deepStories: asNum(stats['deep_stories']),
       },
     },
+    ...(previous && { comparison: compareEditions(edition, previous) }),
     editionDelta,
     fiveBigThings,
     topWorldIds: toIntArray(edition['top_world']),
@@ -552,7 +484,7 @@ export async function getGlobalBrief(
     quakes,
     fedRates,
     sourceUrl,
-  };
+  }, rawParams, now, { edition, previous });
 }
 
 export async function getMacroCalendar(
@@ -626,7 +558,7 @@ export async function getMacroCalendar(
   }
 
   const asof = asStr(cal['asof']);
-  return {
+  return withAudit({
     operation: 'get_macro_calendar',
     asof,
     summary: `${filtered.length} economic release(s) in calendar window${country ? ` for ${country.toUpperCase()}` : ''}.`,
@@ -638,7 +570,7 @@ export async function getMacroCalendar(
     filters: { country: country ? country.toUpperCase() : null, impact, upcomingOnly },
     releases: filtered,
     sourceUrl: client.urlFor('calendar-live.json'),
-  };
+  }, rawParams, now, { calendar: cal });
 }
 
 export async function getEarningsCalendar(
@@ -706,7 +638,7 @@ export async function getEarningsCalendar(
 
   const hasAnyRevenue = filtered.some(e => e.revenueEstimate !== null || e.revenueActual !== null);
   const asof = asStr(cal['asof']);
-  return {
+  return withAudit({
     operation: 'get_earnings_calendar',
     asof,
     summary: filtered.length > 0
@@ -723,12 +655,13 @@ export async function getEarningsCalendar(
       ? 'Upstream TradingView calendar feed provides EPS estimates/actuals; revenueEstimate is null when omitted upstream.'
       : null,
     sourceUrl: client.urlFor('calendar-live.json'),
-  };
+  }, rawParams, now, { calendar: cal });
 }
 
 export async function getMarketPulse(
   client: WorldDataClient,
   rawParams: Record<string, unknown> = {},
+  now: () => Date = () => new Date(),
 ): Promise<MarketPulseResult> {
   const includeSpark = asBool(rawParams['includeSpark'], false);
   const includeSeries = asBool(rawParams['includeSeries'], false);
@@ -848,7 +781,7 @@ export async function getMarketPulse(
   const editionAsof = edition ? asStr(edition['generated']) : null;
   const summary = `CN session: ${cn?.session ?? 'unknown'}, US session: ${us?.session ?? 'unknown'}, ${commodities.length} commodities, ${pairs.length} FX pairs.`;
 
-  return {
+  return withAudit({
     operation: 'get_market_pulse',
     asof: liveAsof ?? editionAsof,
     summary,
@@ -874,12 +807,13 @@ export async function getMarketPulse(
     nationalTeamPulse,
     warnings,
     sourceUrls,
-  };
+  }, rawParams, now, { live: live ?? undefined, edition: edition ?? undefined });
 }
 
 export async function searchWorldEvents(
   client: WorldDataClient,
   rawParams: Record<string, unknown> = {},
+  now: () => Date = () => new Date(),
 ): Promise<SearchWorldEventsResult> {
   const query = asStr(rawParams['query']);
   if (!query || query.length > 160) {
@@ -991,7 +925,7 @@ export async function searchWorldEvents(
     .slice(0, limit);
 
   const asof = fetched[0]?.generated ?? null;
-  return {
+  return withAudit({
     operation: 'search_world_events',
     asof,
     summary: `Found ${hits.length} deduplicated event(s) matching '${query}' across ${fetched.length} edition(s).`,
@@ -1006,7 +940,7 @@ export async function searchWorldEvents(
     matchedChokepoints,
     warnings,
     sourceUrls,
-  };
+  }, rawParams, now, { index, archives: fetched });
 }
 
 export async function executeOperation(
@@ -1017,14 +951,14 @@ export async function executeOperation(
 ): Promise<OperationResult> {
   switch (operation) {
     case 'get_global_brief':
-      return getGlobalBrief(client, params);
+      return getGlobalBrief(client, params, now);
     case 'get_macro_calendar':
       return getMacroCalendar(client, params, now);
     case 'get_earnings_calendar':
       return getEarningsCalendar(client, params, now);
     case 'get_market_pulse':
-      return getMarketPulse(client, params);
+      return getMarketPulse(client, params, now);
     case 'search_world_events':
-      return searchWorldEvents(client, params);
+      return searchWorldEvents(client, params, now);
   }
 }

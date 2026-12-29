@@ -1,0 +1,3920 @@
+{
+  "version": 1,
+  "id": "2026-12-25-21",
+  "edition_type": "pm",
+  "generated": "2026-12-25T13:00:15Z",
+  "stats": {
+    "headlines": 3997,
+    "feeds": 84,
+    "stories": 28,
+    "links": 24,
+    "clusters": 2599,
+    "jev_calls": 580,
+    "deep_stories": 12,
+    "ok_feeds": [
+      "ABC Australia",
+      "ANSA",
+      "AP News",
+      "Africanews",
+      "Al Jazeera",
+      "Antara",
+      "Asia Times",
+      "Axios",
+      "BBC Africa",
+      "BBC Technology",
+      "BBC World",
+      "Bangkok Post",
+      "Bloomberg",
+      "CBS News",
+      "CGTN",
+      "CNA",
+      "CNBC",
+      "Crisis Group",
+      "DW News",
+      "Dawn",
+      "Euronews",
+      "Financial Times",
+      "Focus Taiwan",
+      "Foreign Policy",
+      "France 24 Africa",
+      "France 24 Americas",
+      "France 24 Asia Pacific",
+      "Guardian Americas",
+      "Guardian Science",
+      "Guardian World",
+      "Infobae",
+      "Japan Times",
+      "Jerusalem Post",
+      "MIT Technology Review",
+      "Malay Mail",
+      "NDTV",
+      "NPR World",
+      "NYT Business",
+      "NYT World",
+      "Nikkei Asia",
+      "PBS NewsHour",
+      "Politico",
+      "Premium Times",
+      "RNZ",
+      "RTHK",
+      "Reuters",
+      "SCMP",
+      "ScienceDaily",
+      "Semafor",
+      "Straits Times",
+      "Tagesschau",
+      "The Diplomat",
+      "The Guardian Asia",
+      "The Irrawaddy",
+      "The National",
+      "The Times of Central Asia",
+      "The Verge",
+      "USGS Earthquakes",
+      "VnExpress",
+      "VnExpress International",
+      "WSJ",
+      "Yonhap",
+      "东方财富·7x24",
+      "中国新闻网",
+      "华尔街见闻·A股快讯",
+      "华尔街见闻·全球快讯",
+      "央视新闻",
+      "新浪财经·7x24",
+      "朝日新闻",
+      "界面新闻",
+      "第一财经"
+    ],
+    "delta": {
+      "new": 10,
+      "developing": 5,
+      "ongoing": 13
+    },
+    "git_sha": "24bbb8b",
+    "gate_violations": 0,
+    "gate_fixed": 7,
+    "img_ok": 16,
+    "img_cache": 7,
+    "img_dropped": 0,
+    "img_rejected": 1
+  },
+  "model": "deepseek-v4.1-flash",
+  "headline": "中方促美勿使芯片管制法案生效；日本驻日美军经费五年增逾五成至1.66万亿日元；孟加拉国23亿美元购20架歼-10CE；乌欧提议延长停火，克宫称未收到",
+  "top": [
+    0,
+    1,
+    2,
+    4,
+    6
+  ],
+  "stories": [
+    {
+      "title": "中方敦促美方勿使芯片管制法案生效",
+      "brief": "中国外交部12月25日就美方芯片出口管制法案表态，已敦促美方不得推动该法案落地生效，否则中方必将坚决采取措施予以反制。此前，特朗普12月24日表示会签署国会本周一致通过的这版法案，并称“不会行使否决权”。本周中国商务部、外交部已先后回应美方滥用出口管制。",
+      "why": "法案一旦生效，出口管制将从行政措施升级为法律，总统后续调整空间收窄；在中美刚同意延长贸易休战之际，芯片、稀土与关键供应链料成为新一轮反制与磋商的筹码。",
+      "cat": "tech",
+      "imp": 9,
+      "place": "北京，中国",
+      "country": "中国",
+      "iso3": "CHN",
+      "lat": 39.9,
+      "lng": 116.41,
+      "region": "asia",
+      "thread": "us-china-trade-truce",
+      "is_china": true,
+      "market_reaction": "北京时间12月25日A股收盘，上证指数下跌0.73%至3557.74点，深证成指跌1.60%，创业板指跌2.18%，科创50跌2.25%；恒生指数（北京时间12月25日16:00收盘）涨0.46%至22697.41点。美元兑人民币上涨0.04%至6.681。",
+      "watch_next": "特朗普签署生效的具体时点（法案送达白宫后数日内）；中方反制措施的具体形式与落地时间，是否涉及稀土出口管制、关键供应链核查；中美贸易休战延长后的下一轮经贸磋商安排。",
+      "n": 21,
+      "sources": [
+        {
+          "name": "华尔街见闻·A股快讯",
+          "title": "外交部：中方已敦促美方不得推动芯片法案落地生效，否则中方必将坚决反制",
+          "url": "https://wallstreetcn.com/livenews/3220774",
+          "zh": true,
+          "published_at": "2026-12-25T07:19:29Z"
+        },
+        {
+          "name": "中国新闻网",
+          "title": "特朗普拟签署芯片出口管制相关法案 中方：不得推动法案落地实施，否则必将坚决反制",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754822.shtml",
+          "zh": true,
+          "published_at": "2026-12-25T08:22:35Z"
+        },
+        {
+          "name": "第一财经",
+          "title": "外交部：敦促美方不得推动芯片法案落地实施，否则中方必将坚决反制",
+          "url": "https://www.yicai.com/news/103507230.html",
+          "zh": true,
+          "published_at": "2026-12-25T07:43:51Z"
+        },
+        {
+          "name": "Reuters",
+          "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+          "zh": false,
+          "published_at": "2026-12-25T12:30:34Z"
+        },
+        {
+          "name": "Bloomberg",
+          "title": "Trump Says He Will Sign Chip Export Control Legislation",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-to-sign-new-export-controls-legislation-soon-nbc-reports",
+          "zh": false,
+          "published_at": "2026-12-24T17:55:15Z"
+        },
+        {
+          "name": "AP News",
+          "title": "Trump says he will sign a bill curbing China’s access to advanced US computing chips - AP News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZndmMFdiVGVpUm53R084UmxVenREaXNLZlQ3TDF4ODlIOVVhck5UNU95c2dRWUdNcmNNYTZLclU2aGxKSEtCVmhwczJoSDVjUENpekRwLXY3SWtRenRmbUcxSVpOWDRoSnFhQjJiYTFzVEFhdlY3ZnkzVzNnUVpXMUxKdWxOUnVyRUtTVnhQVHVIZw?oc=5",
+          "zh": false,
+          "published_at": "2026-12-24T21:19:57Z"
+        },
+        {
+          "name": "Financial Times",
+          "title": "Trump set to impose export controls on AI chips to China",
+          "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+          "zh": false,
+          "published_at": "2026-12-24T22:09:34Z"
+        },
+        {
+          "name": "Guardian World",
+          "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+          "zh": false,
+          "published_at": "2026-12-25T00:33:24Z"
+        }
+      ],
+      "first_published_at": "2026-12-24T17:55:15Z",
+      "published_at": "2026-12-25T12:30:34Z",
+      "sources_unique": 17,
+      "scores": {
+        "importance": 89.8,
+        "importance_china": 97.2,
+        "china_investor": 4,
+        "impact": 4.06,
+        "materiality": 2.69,
+        "durability": 4.24,
+        "market": 3.7,
+        "heat": 100,
+        "heat_trend": "new",
+        "heat_delta_pct": null
+      },
+      "tier": "deep",
+      "first_seen": "2026-12-25T13:00:15Z",
+      "id": 0,
+      "event_key": "2026-12-25T13:00:15Z#0",
+      "status": "new",
+      "severity": "major"
+    },
+    {
+      "title": "日本对驻日美军经费五年增逾五成",
+      "brief": "日本政府12月25日宣布，2027至2031财年将为驻日美军承担约1.66万亿日元（约102.5亿美元）经费，比上一个五年约1.1万亿日元的规模增加逾五成，创历史新高。外相茂木敏充称，在地区安全环境日益严峻的背景下，维持美军在日稳定存在、强化日美同盟威慑与应对能力是必要的。同日日本政府还批准了创纪录的2027财年防卫预算草案，较2026财年的9万亿日元增加近五成。",
+      "why": "在美方持续施压盟友分担防务成本之际，日本以创纪录的经费和防卫预算换取美国在印太的安全承诺，但财政空间进一步向防务倾斜，也加重了本已高企的债务与利率压力。",
+      "cat": "politics",
+      "imp": 9,
+      "place": "东京，日本",
+      "country": "日本",
+      "iso3": "JPN",
+      "lat": 35.68,
+      "lng": 139.65,
+      "region": "asia",
+      "thread": "japan-fiscal-defense",
+      "is_china": false,
+      "market_reaction": "北京时间12月25日14:30收盘，日经225下跌0.61%至60244.82点；美元兑日元下跌0.04%至161.87。日本国债收益率曲线上，10年期报2.774%、20年期3.69%、30年期4.023%（12月24日）。",
+      "watch_next": "2027财年预算案提交2027年年初通常国会审议，新五年经费自2027年4月起执行；美方是否继续要求盟国提高分摊比例；日本安保三文件修订讨论中防卫费与对美分摊的下一步安排。",
+      "n": 7,
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "title": "Japan Will Pay 50% More to Host American Troops Through 2032",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-will-pay-50-more-to-host-american-troops-through-2032",
+          "zh": false,
+          "published_at": "2026-12-25T04:53:20Z"
+        },
+        {
+          "name": "Reuters",
+          "title": "Japan agrees record $10 bln in US troop hosting payment - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFFvcXM4Y1ZrZC1Cc3hENkF2bktLNjl6amN3bTBZNktZODRUS2tkZjN1UVdGM3BCVDBRNGVkZDctcFNCUTZHX2o0Z0l1dENXTkZGa3M4bEhTMmttMUF6LTJtT1NadVhCMzE1RTBNS2g3WDJDOUNGSUxJN2pnRXZudFlpSW5ZbjNjQTUzQWNfcF9yWXdabzJ3dA?oc=5",
+          "zh": false,
+          "published_at": "2026-12-25T10:00:59Z"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Japan boosts five-year spending on US troops to record $10.25bn",
+          "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+          "zh": false,
+          "published_at": "2026-12-25T07:47:58Z"
+        },
+        {
+          "name": "Straits Times",
+          "title": "Japan approves a record $107.48 billion defence budget, ramping up drones and stealth strike",
+          "url": "https://www.straitstimes.com/asia/east-asia/japan-approves-a-record-107-48-billion-defence-budget-ramping-up-drones-and-stealth-strike",
+          "zh": false,
+          "published_at": "2026-12-25T09:11:00Z"
+        },
+        {
+          "name": "SCMP",
+          "title": "‘Deterrence’: Japan to pay record US$10 billion to host US forces",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3379310/deterrence-japan-pay-record-us10-billion-host-us-forces",
+          "zh": false,
+          "published_at": "2026-12-25T04:54:14Z"
+        },
+        {
+          "name": "Straits Times",
+          "title": "Japan agrees record $13 billion in US troop hosting payment",
+          "url": "https://www.straitstimes.com/asia/east-asia/japan-agrees-record-10-billion-in-us-troop-hosting-payment",
+          "zh": false,
+          "published_at": "2026-12-25T01:58:50Z"
+        },
+        {
+          "name": "VnExpress",
+          "title": "Nhật Bản chi số tiền kỷ lục để duy trì lực lượng Mỹ đồn trú",
+          "url": "https://vnexpress.net/nhat-ban-chi-so-tien-ky-luc-de-duy-tri-luc-luong-my-don-tru-5160123.html",
+          "zh": false,
+          "published_at": "2026-12-25T07:27:52Z"
+        }
+      ],
+      "first_published_at": "2026-12-25T01:58:50Z",
+      "published_at": "2026-12-25T10:00:59Z",
+      "sources_unique": 6,
+      "scores": {
+        "importance": 88,
+        "importance_china": 54.3,
+        "china_investor": 2.45,
+        "impact": 3.91,
+        "materiality": 3.33,
+        "durability": 4.68,
+        "market": 2.86,
+        "heat": 67.9,
+        "heat_delta_pct": -4.6,
+        "heat_trend": "flat"
+      },
+      "tier": "deep",
+      "first_seen": "2026-12-25T08:00:44Z",
+      "id": 1,
+      "event_key": "2026-12-25T08:00:44Z#1",
+      "status": "developing",
+      "severity": "major"
+    },
+    {
+      "title": "孟加拉国23亿美元采购20架J-10CE",
+      "brief": "12月24日，孟加拉国空军与中航技（中国航空技术进出口总公司）在达卡签署政府间协议，采购中国J-10CE多用途战斗机，当地媒体估计交易金额约23亿美元、数量约20架。这是孟加拉国数十年来最重要的军购之一，该国将成为继巴基斯坦、乌兹别克斯坦之后该机型的又一用户。",
+      "why": "这是中国军用飞机出口的又一次突破，也让孟加拉国在保持与印度关系的同时深化与中国的军事合作，可能牵动南亚空中力量平衡及地区外交走向。",
+      "cat": "politics",
+      "imp": 8,
+      "place": "达卡，孟加拉国",
+      "country": "孟加拉国",
+      "iso3": "BGD",
+      "lat": 23.81,
+      "lng": 90.41,
+      "region": "asia",
+      "thread": null,
+      "is_china": true,
+      "market_reaction": "",
+      "watch_next": "后续留意中航技与孟加拉国空军公布正式合同细节（交付时间表、融资与付款安排）及配套弹药、训练、维护合同是否追加，并关注印度外交与防务部门的公开回应。",
+      "n": 4,
+      "sources": [
+        {
+          "name": "SCMP",
+          "title": "Bangladesh orders J-10CE fighters in boost for Chinese military aircraft exports",
+          "url": "https://www.scmp.com/news/china/military/article/3379248/bangladesh-buy-j-10ce-fighters-boost-chinese-military-aircraft-exports",
+          "zh": false,
+          "published_at": "2026-12-24T08:02:33Z"
+        },
+        {
+          "name": "Dawn",
+          "title": "Bangladesh signs fighter jet deal with China to acquire J-10CEs",
+          "url": "https://www.dawn.com/news/2053520/bangladesh-signs-fighter-jet-deal-with-china-to-acquire-j-10ces",
+          "zh": false,
+          "published_at": "2026-12-24T18:51:48Z"
+        },
+        {
+          "name": "Asia Times",
+          "title": "Bangladesh’s China fighter deal a shot across India’s bow",
+          "url": "https://asiatimes.com/2026/12/bangladeshs-china-fighter-deal-a-shot-across-indias-bow/",
+          "zh": false,
+          "published_at": "2026-12-24T07:58:56Z"
+        },
+        {
+          "name": "NDTV",
+          "title": "Bangladesh Signs $2.3 Billion Deal To Acquire 20 Chinese J-10CE Fighter Jets",
+          "url": "https://www.ndtv.com/world-news/bangladesh-signs-2-3-billion-deal-to-acquire-20-chinese-j-10ce-fighter-jets-12510486#publisher=newsstand",
+          "zh": false,
+          "published_at": "2026-12-24T20:41:37Z"
+        }
+      ],
+      "first_published_at": "2026-12-24T07:58:56Z",
+      "published_at": "2026-12-24T20:41:37Z",
+      "sources_unique": 4,
+      "scores": {
+        "importance": 78.9,
+        "importance_china": 58.9,
+        "china_investor": 2.37,
+        "impact": 3.76,
+        "materiality": 4.1,
+        "durability": 4.17,
+        "market": 1.91,
+        "heat": 28,
+        "heat_delta_pct": -22,
+        "heat_trend": "down"
+      },
+      "tier": "deep",
+      "first_seen": "2026-12-24T22:00:10Z",
+      "id": 2,
+      "event_key": "2026-12-24T22:00:10Z#1",
+      "status": "ongoing",
+      "severity": "major"
+    },
+    {
+      "title": "日本内阁批准2027财年创纪录预算",
+      "brief": "日本首相高市早苗的内阁12月25日批准2027财年预算案，总额151.7万亿日元（约9370亿美元），较本财年增长24%，规模创历史新高。该预算将于4月开启的新财年实施，得益于99.8万亿日元的创纪录税收及其他资金来源，新发国债规模控制在39.5万亿日元。",
+      "why": "预算规模明显扩张，反映日本社会保障、偿债成本和新增政策支出带来的财政压力；税收增长与发债控制能否持续，将影响日本国债市场和财政可持续性。",
+      "cat": "economy",
+      "imp": 8,
+      "place": "东京，日本",
+      "country": "日本",
+      "iso3": "JPN",
+      "lat": 35.68,
+      "lng": 139.65,
+      "region": "asia",
+      "thread": "japan-fiscal-defense",
+      "is_china": false,
+      "market_reaction": "",
+      "watch_next": "",
+      "n": 6,
+      "sources": [
+        {
+          "name": "央视新闻",
+          "title": "日本政府敲定2027财年预算 规模创历史新高",
+          "url": "https://news.cctv.com/2026/12/25/ARTIWem4hNN1Q3KVB9QQyDD4261225.shtml",
+          "zh": true,
+          "published_at": "2026-12-25T01:13:20Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "日本内阁批准2027财年创纪录的9370亿美元预算",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhyfk7153125.d.html",
+          "zh": true,
+          "published_at": "2026-12-25T00:35:40Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "日本内阁批准2027财年创纪录的151.7万亿日元预算",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhyfr6642763.d.html",
+          "zh": true,
+          "published_at": "2026-12-25T00:18:35Z"
+        },
+        {
+          "name": "Bloomberg",
+          "title": "Japan’s Cabinet Approves Record $937 Billion Budget for FY27",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-cabinet-approves-record-937-billion-budget-for-fy2027",
+          "zh": false,
+          "published_at": "2026-12-25T00:29:18Z"
+        },
+        {
+          "name": "Japan Times",
+          "title": "Cabinet approves record ¥151.7 trillion budget",
+          "url": "https://www.japantimes.co.jp/business/2026/12/25/economy/fiscal-2027-draft-budget/",
+          "zh": false,
+          "published_at": "2026-12-25T04:19:00Z"
+        }
+      ],
+      "first_published_at": "2026-12-25T00:18:35Z",
+      "published_at": "2026-12-25T04:19:00Z",
+      "sources_unique": 4,
+      "scores": {
+        "importance": 78.8,
+        "importance_china": 37,
+        "china_investor": 1.58,
+        "impact": 3.69,
+        "materiality": 3.93,
+        "durability": 4.09,
+        "market": 2.69,
+        "heat": 38.9,
+        "heat_delta_pct": -46.3,
+        "heat_trend": "down"
+      },
+      "tier": "brief",
+      "first_seen": "2026-12-25T04:00:13Z",
+      "id": 3,
+      "event_key": "2026-12-25T04:00:13Z#8",
+      "status": "ongoing",
+      "severity": "major"
+    },
+    {
+      "title": "乌欧提议延长停火 克宫称未收到提案",
+      "brief": "在俄乌第二个、也是最后一个圣诞停火日，乌克兰与欧盟领导人呼吁把假日停火延长；泽连斯基提出为期两周的圣诞停火，德国总理默茨等欧盟国家领导人主张至少暂停战斗两周，并推动把短暂停火转为长期安排。泽连斯基称多数战线“平静”、没有导弹袭击，但指责俄军进行炮击并用无人机投放弹药；普京则表示停火只有“轻微违反”、未对敌方纵深实施打击，并称尚未收到延长假期停火的提议。乌方通报停火期间仍有死伤，俄国防部称记录3556起乌方违约行为，乌军总参谋部称过去一天爆发101次战斗，停火将于北京时间12月26日05:01到期。",
+      "why": "延长停火之争实质是争取时间与谈判框架：乌方与欧洲想把临时暂停固定为持续安排，并削弱战场压力；克宫以“未收到提议”和对基辅当局合法性的质疑作为回应，在领土问题没有安排前不愿接受长期停火。",
+      "cat": "conflict",
+      "imp": 8,
+      "place": "基辅，乌克兰",
+      "country": "乌克兰",
+      "iso3": "UKR",
+      "lat": 50.45,
+      "lng": 30.52,
+      "region": "europe",
+      "thread": "russia-ukraine",
+      "is_china": true,
+      "market_reaction": "12月25日收盘，布伦特原油（ICE期货，北京时间12月25日03:00收盘）下跌0.61%至87.908美元/桶，WTI原油（NYMEX期货，北京时间12月25日02:44收盘）下跌0.85%至80.599美元/桶，美国Henry Hub天然气（NYMEX期货，北京时间12月25日02:44收盘）下跌1.35%至2.338美元/百万英热；黄金（COMEX期货，北京时间12月25日02:44收盘）上涨0.97%至3653.849美元/盎司。",
+      "watch_next": "12月26日05:01停火到期后前线和基辅等地是否再遭空袭，是最近的观察节点；乌克兰与欧盟提出的两周延长方案是否会成为正式提案并递交俄方，仍需关注。随后要看元旦与东正教圣诞节（1月7日）两个48小时停火窗口是否照常执行，以及双方是否启动新一轮战俘和遗体交换；欧盟内部对停火延长和对乌安全保障的讨论也将决定后续谈判条件。",
+      "n": 30,
+      "sources": [
+        {
+          "name": "华尔街见闻·全球快讯",
+          "title": "俄罗斯总统普京：乌克兰总统任期仅为五年，且不存在延长任期的可能",
+          "url": "https://wallstreetcn.com/livenews/3220516",
+          "zh": true,
+          "published_at": "2026-12-24T16:03:19Z"
+        },
+        {
+          "name": "央视新闻",
+          "title": "闪评 | 俄乌开启节日停火 能否成为和平转机？",
+          "url": "https://news.cctv.com/2026/12/25/ARTIGUjp6oxH5GGAiLpPYfoU261225.shtml",
+          "zh": true,
+          "published_at": "2026-12-24T21:56:25Z"
+        },
+        {
+          "name": "华尔街见闻·全球快讯",
+          "title": "乌克兰提议“不间断”节日停火，俄方称未讨论该安排",
+          "url": "https://wallstreetcn.com/livenews/3220512",
+          "zh": true,
+          "published_at": "2026-12-24T15:45:57Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "俄称乌方违反停火规定 乌称双方爆发百余次战斗",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfkfyz6394929.d.html",
+          "zh": true,
+          "published_at": "2026-12-25T12:45:08Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "俄乌节日停火首日互指违规 监督机制与停火安排仍存分歧",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhtxn7202436.d.html",
+          "zh": true,
+          "published_at": "2026-12-24T22:40:05Z"
+        },
+        {
+          "name": "BBC World",
+          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "zh": false,
+          "published_at": "2026-12-24T17:14:35Z"
+        },
+        {
+          "name": "Reuters",
+          "title": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+          "zh": false,
+          "published_at": "2026-12-25T08:39:43Z"
+        },
+        {
+          "name": "AP News",
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire - AP News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
+          "zh": false,
+          "published_at": "2026-12-25T01:55:00Z"
+        }
+      ],
+      "first_published_at": "2026-12-24T12:47:15Z",
+      "published_at": "2026-12-25T12:45:08Z",
+      "sources_unique": 11,
+      "scores": {
+        "importance": 75.2,
+        "importance_china": 66.2,
+        "china_investor": 2.97,
+        "impact": 4.02,
+        "materiality": 3.48,
+        "durability": 3.07,
+        "market": 2.25,
+        "heat": 95.4,
+        "heat_delta_pct": 7.9,
+        "heat_trend": "flat"
+      },
+      "tier": "deep",
+      "first_seen": "2026-12-24T07:00:08Z",
+      "id": 4,
+      "event_key": "2026-12-24T07:00:08Z#5",
+      "status": "developing",
+      "severity": "urgent"
+    },
+    {
+      "title": "日本防卫预算13.3891万亿日元创新高",
+      "brief": "12月25日，日本内阁会议通过2027财年预算案，其中防卫费达13.3891万亿日元，较2026财年初始预算9.0353万亿日元增长近50%，连续第15年创新高。该金额包含驻日美军整编相关经费，预算重点包括远程打击能力、大型无人机，以及将人工智能融入作战系统。",
+      "why": "防卫费一年内扩张近五成，并与远程打击、无人机和AI作战能力挂钩，显示日本正从单件采购转向作战能力体系建设；该预算遭到批评，被认为加重国民负担并可能挤压民生支出。",
+      "cat": "politics",
+      "imp": 7,
+      "place": "东京，日本",
+      "country": "日本",
+      "iso3": "JPN",
+      "lat": 35.68,
+      "lng": 139.65,
+      "region": "asia",
+      "thread": "japan-fiscal-defense",
+      "is_china": false,
+      "market_reaction": "",
+      "watch_next": "",
+      "n": 5,
+      "sources": [
+        {
+          "name": "央视新闻",
+          "title": "日本防卫预算连续15年创新高 鼓吹“新型作战方式”",
+          "url": "https://news.cctv.com/2026/12/25/ARTIp1c91bm70pJmHK4bTuln261225.shtml",
+          "zh": true,
+          "published_at": "2026-12-25T04:46:17Z"
+        },
+        {
+          "name": "华尔街见闻·全球快讯",
+          "title": "日本2027财年防卫预算达13万亿日元创新高",
+          "url": "https://wallstreetcn.com/livenews/3220645",
+          "zh": true,
+          "published_at": "2026-12-25T01:09:02Z"
+        },
+        {
+          "name": "中国新闻网",
+          "title": "日本政府大幅增加防卫费遭批：加重国民负担 极不负责",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754699.shtml",
+          "zh": true,
+          "published_at": "2026-12-25T05:20:12Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "日本2027财年防卫预算创新高 意在强化跨区域主动进攻力量",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfikve7083092.d.html",
+          "zh": true,
+          "published_at": "2026-12-25T03:55:20Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "日本2027财年防卫预算涨幅近50%",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfieph7133115.d.html",
+          "zh": true,
+          "published_at": "2026-12-25T02:27:28Z"
+        }
+      ],
+      "first_published_at": "2026-12-25T01:09:02Z",
+      "published_at": "2026-12-25T05:20:12Z",
+      "sources_unique": 4,
+      "scores": {
+        "importance": 74.1,
+        "importance_china": 59.3,
+        "china_investor": 2.59,
+        "impact": 3.87,
+        "materiality": 3.49,
+        "durability": 4.37,
+        "market": 2.11,
+        "heat": 46.7,
+        "heat_delta_pct": -21.9,
+        "heat_trend": "down"
+      },
+      "tier": "brief",
+      "first_seen": "2026-12-25T08:00:44Z",
+      "id": 5,
+      "event_key": "2026-12-25T08:00:44Z#10",
+      "status": "ongoing",
+      "severity": "major"
+    },
+    {
+      "title": "土耳其启动放弃俄制S-400进程",
+      "brief": "12月24日，土耳其国防部发言人阿克蒂尔克在例行记者会上表示，已启动放弃俄制S-400防空系统的进程，并称移交程序完成后，将为美国解除对土耳其相关制裁、消除其采购F-35战斗机的法律障碍创造有利条件。另据土耳其媒体报道，土方已开始向印度尼西亚移交该系统；俄方消息称，向第三国转让S-400还需获得俄方批准。",
+      "why": "S-400是土美关系的核心症结，移交若推进，可能换来美方解除制裁与重返F-35项目；同时这将牵动俄土关系与俄制装备的出口信用，是观察北约内部协调的窗口。",
+      "cat": "politics",
+      "imp": 7,
+      "place": "安卡拉，土耳其",
+      "country": "土耳其",
+      "iso3": "TUR",
+      "lat": 39.93,
+      "lng": 32.86,
+      "region": "mideast",
+      "thread": "turkey-s400",
+      "is_china": false,
+      "market_reaction": "",
+      "watch_next": "接下来关注土耳其向印尼实物移交S-400的完成时点，以及俄方是否批准该第三国转让；美方是否就解除对土制裁、放行其重返F-35项目给出正式表态，是最直接的验证信号。",
+      "n": 8,
+      "sources": [
+        {
+          "name": "央视新闻",
+          "title": "土耳其启动放弃俄制S-400防空系统进程",
+          "url": "https://news.cctv.com/2026/12/25/ARTIrLcqSX045CQCRcxVOk8U261225.shtml",
+          "zh": true,
+          "published_at": "2026-12-24T22:22:28Z"
+        },
+        {
+          "name": "华尔街见闻·全球快讯",
+          "title": "土耳其启动进程：放弃俄制S-400防空系统",
+          "url": "https://wallstreetcn.com/livenews/3220505",
+          "zh": true,
+          "published_at": "2026-12-24T15:17:17Z"
+        },
+        {
+          "name": "华尔街见闻·全球快讯",
+          "title": "消息人士：土耳其即将向印尼转让S-400防空系统",
+          "url": "https://wallstreetcn.com/livenews/3220766",
+          "zh": true,
+          "published_at": "2026-12-25T07:05:33Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "土耳其启动放弃俄制S400进程 ",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhyfa0968702.d.html",
+          "zh": true,
+          "published_at": "2026-12-25T00:29:35Z"
+        },
+        {
+          "name": "东方财富·7x24",
+          "title": "土耳其国防部发言人：已启动放弃俄制S-400防空系统的进程",
+          "url": "https://finance.eastmoney.com/a/202612243963683746.html",
+          "zh": true,
+          "published_at": "2026-12-24T15:16:40Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "知情人士称，土耳其将在未来几个小时内开始向印度尼西亚实物移交俄罗斯制造的S-400导弹防御系统",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhprv6776705.d.html",
+          "zh": true,
+          "published_at": "2026-12-24T20:01:53Z"
+        },
+        {
+          "name": "Reuters",
+          "title": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB?oc=5",
+          "zh": false,
+          "published_at": "2026-12-24T20:52:38Z"
+        },
+        {
+          "name": "The National",
+          "title": "Turkey begins process of relinquishing ownership of Russian air-defence systems",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/25/turkey-begins-process-of-relinquishing-ownership-of-russias-s-400-systems/",
+          "zh": false,
+          "published_at": "2026-12-25T05:13:40Z"
+        }
+      ],
+      "first_published_at": "2026-12-24T15:16:40Z",
+      "published_at": "2026-12-25T07:05:33Z",
+      "sources_unique": 6,
+      "scores": {
+        "importance": 73.3,
+        "importance_china": 30.1,
+        "china_investor": 1.69,
+        "impact": 3.92,
+        "materiality": 2.8,
+        "durability": 4.22,
+        "market": 1.5,
+        "heat": 65.9,
+        "heat_delta_pct": -0.8,
+        "heat_trend": "flat"
+      },
+      "tier": "deep",
+      "first_seen": "2026-12-25T08:00:44Z",
+      "id": 6,
+      "event_key": "2026-12-25T08:00:44Z#6",
+      "status": "developing",
+      "severity": "major"
+    },
+    {
+      "title": "中美贸易休战延长至2027年7月10日",
+      "brief": "美国财政部与贸易代表办公室宣布，美中同意将贸易休战再延长六个月至2027年7月10日；中国商务部12月24日确认，把吉隆坡经贸磋商达成的联合安排实施期限从2027年1月10日延至7月10日。美方称延期可避免对经济造成不必要的干扰，同时加大恢复关键产业的努力，但围绕美国半导体出口管制的分歧仍未解决。",
+      "why": "这为两国企业争取到约六个月的关税与出口限制可预期窗口，但芯片管制立法和北京的反制备选仍在推进，先进算力领域的博弈只是被推迟到7月10日的下一个期限。",
+      "cat": "economy",
+      "imp": 7,
+      "place": "华盛顿，美国",
+      "country": "美国",
+      "iso3": "USA",
+      "lat": 38.91,
+      "lng": -77.04,
+      "region": "americas",
+      "thread": "us-china-trade-truce",
+      "is_china": true,
+      "market_reaction": "",
+      "watch_next": "",
+      "n": 37,
+      "sources": [
+        {
+          "name": "AP News",
+          "title": "US, China extend trade truce but Trump says he'll let controls on computer chip exports become law - AP News",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
+          "zh": false,
+          "published_at": "2026-12-24T19:02:00Z"
+        },
+        {
+          "name": "BBC World",
+          "title": "US and China agree to extend trade truce by six months",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "zh": false,
+          "published_at": "2026-12-24T14:25:11Z"
+        },
+        {
+          "name": "Bloomberg",
+          "title": "US, China Extend Trade Truce as Chip Tensions Persist - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObmluTWJoOExPajEydk9QUVpKVnZQc19xcGpiZmU0NDNhN0dZZFYtSllkVjRTTlhvZ0RUQzdYcHZEaFl2Q0dKZkhvVGFwZVlOVzdJUHA0M0pRNGZDcDNmTzY0TXpZczlULW1CRGFSRDc3OXUwblZVQWpSVnZQU1pMVS10SGZXMWpnZkx0SWdPU3gwRmdoZnExLVJid1dWYlV4U0ZpVjUyNk1zdw?oc=5",
+          "zh": false,
+          "published_at": "2026-12-24T18:42:53Z"
+        },
+        {
+          "name": "NYT Business",
+          "title": "U.S. and China Extend Trade Truce to July",
+          "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+          "zh": false,
+          "published_at": "2026-12-24T19:32:55Z"
+        },
+        {
+          "name": "WSJ",
+          "title": "U.S., China Extend Trade Truce to July",
+          "url": "https://www.wsj.com/logistics-report/u-s-china-extend-trade-truce-to-july-a929870a?mod=rss_worldnews",
+          "zh": false,
+          "published_at": "2026-12-24T11:56:00Z"
+        },
+        {
+          "name": "CGTN",
+          "title": "China, US agree to extend Kuala Lumpur trade agreement to July 2027",
+          "url": "https://news.cgtn.com/news/2026-12-24/China-US-agree-to-extend-Kuala-Lumpur-trade-agreement-to-July-2027-1T8f6BssnHW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+          "zh": false,
+          "published_at": "2026-12-24T08:11:28Z"
+        },
+        {
+          "name": "Reuters",
+          "title": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+          "zh": false,
+          "published_at": "2026-12-24T18:42:23Z"
+        },
+        {
+          "name": "Financial Times",
+          "title": "US and China agree 6-month extension to trade truce",
+          "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+          "zh": false,
+          "published_at": "2026-12-24T05:28:15Z"
+        }
+      ],
+      "first_published_at": "2026-12-23T21:00:31Z",
+      "published_at": "2026-12-24T22:29:10Z",
+      "sources_unique": 19,
+      "scores": {
+        "importance": 73.3,
+        "importance_china": 77.4,
+        "china_investor": 3.98,
+        "impact": 4.01,
+        "materiality": 3.25,
+        "durability": 4.02,
+        "market": 3.71,
+        "heat": 48.8,
+        "heat_delta_pct": 114,
+        "heat_trend": "up"
+      },
+      "tier": "brief",
+      "first_seen": "2026-12-23T22:00:09Z",
+      "id": 7,
+      "event_key": "2026-12-23T22:00:09Z#12",
+      "status": "ongoing",
+      "severity": "major"
+    },
+    {
+      "title": "特朗普称将签署芯片出口管制法案",
+      "brief": "特朗普12月24日在佛罗里达州接受美国全国广播公司电话采访时表示，尽管认为这项法案“会引发很多问题”，他仍会签署国会通过的出口管制法案，并称“不会行使否决权”，法案送达后很快就会落笔。该法案限制中国获取先进人工智能芯片及芯片制造设备，同时赋予总统在决定可售芯片方面的裁量权。特朗普此前曾警告新规可能引发“大规模贸易战”。",
+      "why": "由国会立法固化出口管制，意味着对华芯片限制难以再靠行政令回撤；总统在具体芯片清单上的裁量权，又为后续执行留有博弈空间，科技产业链与中美经贸关系都将面临再定价。",
+      "cat": "tech",
+      "imp": 7,
+      "place": "棕榈滩，美国",
+      "country": "美国",
+      "iso3": "USA",
+      "lat": 26.71,
+      "lng": -80.04,
+      "region": "americas",
+      "thread": "us-china-trade-truce",
+      "is_china": true,
+      "market_reaction": "北京时间12月25日05:00收盘，美股标普500上涨0.71%至7430.93点，纳斯达克上涨0.63%至25187.15点，道琼斯上涨0.86%至50539.15点。当日A股收盘，上证指数（北京时间12月25日15:00收盘）下跌0.73%至3557.74点，创业板指跌2.18%，科创50跌2.25%。",
+      "watch_next": "白宫正式签署生效的时间；总统裁量权下出口许可清单与执行细则的公布；中方相应反制清单出台，以及中美延长贸易休战后的下一轮磋商时间。",
+      "n": 12,
+      "sources": [
+        {
+          "name": "华尔街见闻·全球快讯",
+          "title": "报道：特朗普将签署出口管制法案以使其生效",
+          "url": "https://wallstreetcn.com/livenews/3220533",
+          "zh": true,
+          "published_at": "2026-12-24T17:41:09Z"
+        },
+        {
+          "name": "第一财经",
+          "title": "一财主播说 | 特朗普确认会签芯片出口管制法案 稀土永磁板块异动",
+          "url": "https://www.yicai.com/video/103506858.html",
+          "zh": true,
+          "published_at": "2026-12-25T04:02:51Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "特朗普称将签署芯片管制法案：可能引发诸多问题，但我会签",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhyft7194747.d.html",
+          "zh": true,
+          "published_at": "2026-12-24T23:37:56Z"
+        },
+        {
+          "name": "东方财富·7x24",
+          "title": "特朗普称不会否决芯片管制法案 “可能引发诸多问题，但我会签”",
+          "url": "https://finance.eastmoney.com/a/202612253963722598.html",
+          "zh": true,
+          "published_at": "2026-12-24T23:38:06Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "报道：特朗普将签署芯片出口管制法案以使其生效",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhiis7311190.d.html",
+          "zh": true,
+          "published_at": "2026-12-24T17:42:38Z"
+        },
+        {
+          "name": "WSJ",
+          "title": "Trump Will Reluctantly Sign Chip-Export Bill",
+          "url": "https://www.wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews",
+          "zh": false,
+          "published_at": "2026-12-24T22:26:00Z"
+        },
+        {
+          "name": "Bloomberg",
+          "title": "Trump Tells NBC He Will Soon Sign Chip Export Control Measure - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcDRqOElzaFlLNl8xUFdlUGxJZ0JLWm12Rk9QeVdlX1diREd0OVdxbjJMNXZCNHFvSUhJeXBIVHlUX1VUT2pnOXRxd1BEamwtSGM4OGo3UURDYUVwV1cwVEw1VzlrMWJxUW5IN01iYkx1Z2hhMktDWHhxNEU0dFlOQ1B0YmwzR2o2V01UZXBiVlRJd2NSbmRNSmhCdXZoRVY4dGZ0Rmx2V3E0cEljZ21jTDlBNA?oc=5",
+          "zh": false,
+          "published_at": "2026-12-25T12:04:36Z"
+        },
+        {
+          "name": "BBC Technology",
+          "title": "China threatens reprisals as Trump says he'll sign chip controls law",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "zh": false,
+          "published_at": "2026-12-25T12:50:42Z"
+        }
+      ],
+      "first_published_at": "2026-12-24T17:40:30Z",
+      "published_at": "2026-12-25T12:50:42Z",
+      "sources_unique": 8,
+      "scores": {
+        "importance": 73.2,
+        "importance_china": 92.9,
+        "china_investor": 4.02,
+        "impact": 3.96,
+        "materiality": 2.7,
+        "durability": 3.99,
+        "market": 3.23,
+        "heat": 81.5,
+        "heat_delta_pct": -14.6,
+        "heat_trend": "flat"
+      },
+      "tier": "deep",
+      "first_seen": "2026-12-24T22:00:10Z",
+      "id": 8,
+      "event_key": "2026-12-24T22:00:10Z#7",
+      "status": "ongoing",
+      "severity": "major"
+    },
+    {
+      "title": "芬兰称击落的飞行物很可能是俄导弹",
+      "brief": "芬兰总统斯图布表示，芬兰空军12月23日在芬兰中部领空击落的一个无人飞行物极有可能是俄罗斯导弹，而且很可能装有炸药；该飞行物是从芬兰东部俄罗斯边界方向进入领空的。芬兰官方称被击落的导弹“极有可能”属于俄罗斯。",
+      "why": "北约成员国领空内出现跨境飞行物并被击落，若确认为俄制导弹，将加剧芬兰与俄罗斯边境的紧张态势，也会检验双方在导弹越境问题上的危机沟通与防空规则。",
+      "cat": "conflict",
+      "imp": 7,
+      "place": "赫尔辛基，芬兰",
+      "country": "芬兰",
+      "iso3": "FIN",
+      "lat": 60.17,
+      "lng": 24.94,
+      "region": "europe",
+      "thread": "russia-ukraine",
+      "is_china": false,
+      "market_reaction": "",
+      "watch_next": "",
+      "n": 4,
+      "sources": [
+        {
+          "name": "新浪财经·7x24",
+          "title": "芬兰总统斯图布表示，芬兰最有可能击落了俄罗斯导弹",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfiztc6450359.d.html",
+          "zh": true,
+          "published_at": "2026-12-25T10:45:53Z"
+        },
+        {
+          "name": "东方财富·7x24",
+          "title": "芬兰总统称该国本周击落了一枚可能来自俄罗斯的导弹",
+          "url": "https://finance.eastmoney.com/a/202612253964487547.html",
+          "zh": true,
+          "published_at": "2026-12-25T11:08:50Z"
+        },
+        {
+          "name": "Bloomberg",
+          "title": "Finland Says Missile It Shot Down Dec. 23 Was Likely Russian",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
+          "zh": false,
+          "published_at": "2026-12-25T10:58:42Z"
+        },
+        {
+          "name": "Euronews",
+          "title": "Finland says downed unmanned object likely Russian missile",
+          "url": "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile",
+          "zh": false,
+          "published_at": "2026-12-25T11:35:40Z"
+        }
+      ],
+      "first_published_at": "2026-12-25T10:45:53Z",
+      "published_at": "2026-12-25T11:35:40Z",
+      "sources_unique": 4,
+      "scores": {
+        "importance": 71.6,
+        "importance_china": 44.6,
+        "china_investor": 1.92,
+        "impact": 3.71,
+        "materiality": 3.79,
+        "durability": 3.87,
+        "market": 1.66,
+        "heat": 58.9,
+        "heat_trend": "new",
+        "heat_delta_pct": null
+      },
+      "tier": "brief",
+      "first_seen": "2026-12-25T13:00:15Z",
+      "id": 9,
+      "event_key": "2026-12-25T13:00:15Z#9",
+      "status": "new",
+      "severity": "major"
+    },
+    {
+      "title": "特朗普称经北约向乌提供爱国者拦截弹",
+      "brief": "美国总统特朗普12月24日表示，美国将通过北约向乌克兰提供一批“爱国者”防空系统的拦截弹，相关费用由北约承担。他在佛罗里达州对记者说，基辅迫切需要这些拦截弹。",
+      "why": "美国提供装备、北约承担费用的安排，把对乌军援成本进一步转向欧洲，同时为基辅补上防空拦截弹缺口。",
+      "cat": "conflict",
+      "imp": 7,
+      "place": "佛罗里达州，美国",
+      "country": "美国",
+      "iso3": "USA",
+      "lat": 26.71,
+      "lng": -80.05,
+      "region": "americas",
+      "thread": "russia-ukraine",
+      "is_china": false,
+      "market_reaction": "",
+      "watch_next": "",
+      "n": 6,
+      "sources": [
+        {
+          "name": "央视新闻",
+          "title": "特朗普称将通过北约向乌克兰提供“爱国者”拦截弹",
+          "url": "https://news.cctv.com/2026/12/25/ARTITOa1tEnx9DJqQuT9dPbA261225.shtml",
+          "zh": true,
+          "published_at": "2026-12-25T05:43:08Z"
+        },
+        {
+          "name": "华尔街见闻·全球快讯",
+          "title": "特朗普：将通过北约向乌克兰提供“爱国者”拦截弹",
+          "url": "https://wallstreetcn.com/livenews/3220797",
+          "zh": true,
+          "published_at": "2026-12-25T08:21:17Z"
+        },
+        {
+          "name": "第一财经",
+          "title": "特朗普说将通过北约向乌克兰提供“爱国者”拦截弹",
+          "url": "https://www.yicai.com/news/103506753.html",
+          "zh": true,
+          "published_at": "2026-12-25T03:17:13Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "特朗普称乌克兰将通过北约获得部分“爱国者”导弹",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhyft7204214.d.html",
+          "zh": true,
+          "published_at": "2026-12-24T23:51:43Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "美国总统特朗普：将帮助乌克兰获得一些爱国者导弹",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhyfa0929073.d.html",
+          "zh": true,
+          "published_at": "2026-12-24T23:40:43Z"
+        },
+        {
+          "name": "Bloomberg",
+          "title": "Trump Says Ukraine Will Get US Air Defense Interceptors Soon",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-25/trump-says-ukraine-will-get-us-air-defense-interceptors-soon",
+          "zh": false,
+          "published_at": "2026-12-25T00:23:55Z"
+        }
+      ],
+      "first_published_at": "2026-12-24T23:40:43Z",
+      "published_at": "2026-12-25T08:21:17Z",
+      "sources_unique": 5,
+      "scores": {
+        "importance": 67.4,
+        "importance_china": 47.2,
+        "china_investor": 2.54,
+        "impact": 3.95,
+        "materiality": 2.48,
+        "durability": 3.55,
+        "market": 2.03,
+        "heat": 52.6,
+        "heat_delta_pct": -17.2,
+        "heat_trend": "down"
+      },
+      "tier": "brief",
+      "first_seen": "2026-12-25T04:00:13Z",
+      "id": 10,
+      "event_key": "2026-12-25T04:00:13Z#10",
+      "status": "ongoing",
+      "severity": "major"
+    },
+    {
+      "title": "特朗普称几周内决定是否对古巴动武",
+      "brief": "当地时间12月24日，美国总统特朗普表示，将在“几周内”决定是否对古巴采取军事行动，美国将评估这类行动是否必要。古巴驻联合国代表同日表示，古巴已准备好应对美国在该国领土上任何可能的军事行动，但重心仍放在对话上。",
+      "why": "把军事选项公开摆上台面，同时表态把决定推迟数周，意味着对古巴施压进入观察期；这关系加勒比地区安全格局、美古关系走向，也影响外界对美国西半球政策节奏的判断。",
+      "cat": "politics",
+      "imp": 7,
+      "place": "华盛顿，美国",
+      "country": "美国",
+      "iso3": "USA",
+      "lat": 38.91,
+      "lng": -77.04,
+      "region": "americas",
+      "thread": null,
+      "is_china": false,
+      "market_reaction": "",
+      "watch_next": "",
+      "n": 14,
+      "sources": [
+        {
+          "name": "央视新闻",
+          "title": "特朗普称将在几周内决定是否对古巴采取军事行动",
+          "url": "https://news.cctv.com/2026/12/25/ARTI5DvkhIj9zJkDvXyWxZtE261225.shtml",
+          "zh": true,
+          "published_at": "2026-12-24T21:54:35Z"
+        },
+        {
+          "name": "华尔街见闻·全球快讯",
+          "title": "古巴称准备好应对美国任何可能的军事行动",
+          "url": "https://wallstreetcn.com/livenews/3220633",
+          "zh": true,
+          "published_at": "2026-12-25T00:15:17Z"
+        },
+        {
+          "name": "第一财经",
+          "title": "一财主播说 | 特朗普：几周内决定是否对古巴动武",
+          "url": "https://www.yicai.com/video/103506766.html",
+          "zh": true,
+          "published_at": "2026-12-25T03:26:07Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "古巴驻联合国代表表示，古巴已准备好应对美国在该国领土上任何可能的军事行动",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhyfr6638140.d.html",
+          "zh": true,
+          "published_at": "2026-12-25T00:12:01Z"
+        },
+        {
+          "name": "东方财富·7x24",
+          "title": "特朗普：将在几周内决定是否对古巴采取军事行动",
+          "url": "https://finance.eastmoney.com/a/202612253963855177.html",
+          "zh": true,
+          "published_at": "2026-12-24T23:50:34Z"
+        },
+        {
+          "name": "CNA",
+          "title": "Trump says weighing whether Cuba military action necessary: NBC",
+          "url": "https://www.channelnewsasia.com/world/donald-trump-weighing-cuba-military-action-necessary-nbc-6736626",
+          "zh": false,
+          "published_at": "2026-12-25T03:03:00Z"
+        },
+        {
+          "name": "France 24 Americas",
+          "title": "Trump says weighing whether Cuba military action necessary",
+          "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
+          "zh": false,
+          "published_at": "2026-12-24T21:29:40Z"
+        },
+        {
+          "name": "CBS News",
+          "title": "Cuba's U.N. ambassador says they're ready to face U.S. military threat",
+          "url": "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/",
+          "zh": false,
+          "published_at": "2026-12-24T22:59:00Z"
+        }
+      ],
+      "first_published_at": "2026-12-24T18:42:36Z",
+      "published_at": "2026-12-25T03:26:07Z",
+      "sources_unique": 9,
+      "scores": {
+        "importance": 67.2,
+        "importance_china": 28.4,
+        "china_investor": 2.09,
+        "impact": 3.95,
+        "materiality": 2.1,
+        "durability": 3.14,
+        "market": 1.66,
+        "heat": 53.7,
+        "heat_delta_pct": -25.6,
+        "heat_trend": "down"
+      },
+      "tier": "brief",
+      "first_seen": "2026-12-25T01:00:10Z",
+      "id": 11,
+      "event_key": "2026-12-25T01:00:10Z#12",
+      "status": "ongoing",
+      "severity": "major"
+    },
+    {
+      "title": "财政部：2027年加快政府支出进度",
+      "brief": "中国财政部表示，2027年将加快政府支出进度、提升财政政策效能，并计划扩大支出以支撑经济。此前财政支出偏慢，政府财政已成为拖累经济增长的主要因素之一。",
+      "why": "财政发力的节奏直接影响基建投资、地方财政运转和总需求，也是市场判断明年增长力度的关键变量；若支出提速兑现，稳增长的政策效果才会真正显现。",
+      "cat": "economy",
+      "imp": 7,
+      "place": "北京，中国",
+      "country": "中国",
+      "iso3": "CHN",
+      "lat": 39.9,
+      "lng": 116.41,
+      "region": "asia",
+      "thread": "china-domestic-demand",
+      "is_china": true,
+      "market_reaction": "北京时间12月25日A股收盘，上证指数下跌0.73%至3557.74点，沪深300跌0.68%，深证成指跌1.60%；国有大型银行（涨1.47%）、保险（涨1.38%）板块领涨。两市成交1.23万亿元，较上一交易日放量282亿元。中国10年期国债收益率报1.5497%。",
+      "watch_next": "2027年预算草案与新增地方政府债务限额的具体数字，将在2027年3月全国两会审议时明确；一季度地方债发行节奏与资金形成实物工作量的进度；化债专项债与隐性债务化解的年度安排。",
+      "n": 23,
+      "sources": [
+        {
+          "name": "央视新闻",
+          "title": "2027年更加积极有效的财政政策将着力惠民生增后劲",
+          "url": "https://news.cctv.com/2026/12/25/ARTIzmk9NVf0g063PeveGzxI261225.shtml",
+          "zh": true,
+          "published_at": "2026-12-25T11:56:41Z"
+        },
+        {
+          "name": "华尔街见闻·A股快讯",
+          "title": "全国财政工作会议：2027年财政政策更加积极有效",
+          "url": "https://wallstreetcn.com/livenews/3220701",
+          "zh": true,
+          "published_at": "2026-12-25T03:41:33Z"
+        },
+        {
+          "name": "央视新闻",
+          "title": "2027年财政支出规模只增不减 钱往哪投？",
+          "url": "https://news.cctv.com/2026/12/25/ARTICPtyPlVdGal9TwnqiXWo261225.shtml",
+          "zh": true,
+          "published_at": "2026-12-25T09:13:17Z"
+        },
+        {
+          "name": "中国新闻网",
+          "title": "财政部：明年将强化重点领域民生投入保障",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754666.shtml",
+          "zh": true,
+          "published_at": "2026-12-25T03:43:24Z"
+        },
+        {
+          "name": "第一财经",
+          "title": "财政部：明年优化“国补”支持范围和补贴标准",
+          "url": "https://www.yicai.com/news/103507212.html",
+          "zh": true,
+          "published_at": "2026-12-25T07:35:39Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "财政部：把实施扩大内需战略和就业优先战略摆在更加突出位置，实施更加积极有效的财政政策",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfikvm6549653.d.html",
+          "zh": true,
+          "published_at": "2026-12-25T03:43:51Z"
+        },
+        {
+          "name": "东方财富·7x24",
+          "title": "从“稳”到“进” 2027年政策工具箱有哪些硬招？",
+          "url": "https://finance.eastmoney.com/a/202612253964292394.html",
+          "zh": true,
+          "published_at": "2026-12-25T06:20:00Z"
+        },
+        {
+          "name": "界面新闻",
+          "title": "财政部：2027年要大力提振居民消费和民间投资，优化实施财政金融协同促内需政策",
+          "url": "https://www.jiemian.com/article/15488492.html",
+          "zh": true,
+          "published_at": "2026-12-25T03:42:49Z"
+        }
+      ],
+      "first_published_at": "2026-12-25T03:38:28Z",
+      "published_at": "2026-12-25T11:56:41Z",
+      "sources_unique": 9,
+      "scores": {
+        "importance": 66.8,
+        "importance_china": 89.8,
+        "china_investor": 3.78,
+        "impact": 3.87,
+        "materiality": 2.77,
+        "durability": 3.91,
+        "market": 3.29,
+        "heat": 87.1,
+        "heat_delta_pct": 9.1,
+        "heat_trend": "flat"
+      },
+      "tier": "deep",
+      "first_seen": "2026-12-25T04:00:13Z",
+      "id": 12,
+      "event_key": "2026-12-25T04:00:13Z#17",
+      "status": "developing",
+      "severity": "major"
+    },
+    {
+      "title": "教宗吁圣诞和平 俄乌停火大体维持",
+      "brief": "俄乌自12月24日起执行为期48小时的圣诞停火，目前停火大体维持。教宗12月25日呼吁「圣诞的和平」传向世界，伯利恒的民众也在多年战事后怀着对更好未来的期待庆祝圣诞。",
+      "why": "节日停火为前线平民提供短暂喘息，但停火前的大规模空袭说明双方互信极低；这轮停火能否延续为接触或谈判窗口，是观察战事走向的短期信号。",
+      "cat": "conflict",
+      "imp": 7,
+      "place": "罗马，意大利",
+      "country": "意大利",
+      "iso3": "ITA",
+      "lat": 41.9,
+      "lng": 12.45,
+      "region": "europe",
+      "thread": "russia-ukraine",
+      "is_china": false,
+      "market_reaction": "",
+      "watch_next": "",
+      "n": 3,
+      "sources": [
+        {
+          "name": "WSJ",
+          "title": "Ukraine, Russia Begin Fragile Christmas Truce",
+          "url": "https://www.wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews",
+          "zh": false,
+          "published_at": "2026-12-24T14:58:00Z"
+        },
+        {
+          "name": "BBC World",
+          "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "zh": false,
+          "published_at": "2026-12-25T05:56:40Z"
+        },
+        {
+          "name": "ABC Australia",
+          "title": "Pope hopes 'peace of Christmas' will spread around the world",
+          "url": "https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606",
+          "zh": false,
+          "published_at": "2026-12-25T01:53:12Z"
+        }
+      ],
+      "first_published_at": "2026-12-24T14:58:00Z",
+      "published_at": "2026-12-25T05:56:40Z",
+      "sources_unique": 3,
+      "scores": {
+        "importance": 66.8,
+        "importance_china": 55.8,
+        "china_investor": 2.38,
+        "impact": 3.95,
+        "materiality": 4.01,
+        "durability": 2.53,
+        "market": 1.78,
+        "heat": 46.1,
+        "heat_delta_pct": -9.1,
+        "heat_trend": "flat"
+      },
+      "tier": "brief",
+      "first_seen": "2026-12-25T08:00:44Z",
+      "id": 13,
+      "event_key": "2026-12-25T08:00:44Z#15",
+      "status": "developing",
+      "severity": "major"
+    },
+    {
+      "title": "LME一个月内第四次收紧铝升水上限",
+      "brief": "伦敦金属交易所（LME）12月24日宣布，将铝的明日对次日价差升水上限，以及空头延期交割机制的每日上限，均由标的现货价格的0.5%下调至0.25%，立即生效，并作为临时措施。这是LME一个月内第四次为铝市场出手：此前交易所全球仓库的铝库存降至极低水平，即期交割的铝价一度大幅高于远期合约，令贸易商和制造企业对冲库存的空头展期时承受巨额亏损。",
+      "why": "纸面库存见底、可用于交割的合格货源稀缺，使合约结构持续偏离正常，交易所只能以限价差的方式直接干预定价机制。这既暴露了铝现货流动性的结构性紧张，也抬高了生产商与贸易商的展期成本。",
+      "cat": "economy",
+      "imp": 7,
+      "place": "伦敦，英国",
+      "country": "英国",
+      "iso3": "GBR",
+      "lat": 51.51,
+      "lng": -0.13,
+      "region": "europe",
+      "thread": null,
+      "is_china": false,
+      "market_reaction": "基本金属整体表现偏弱，伦铜（LME期货，北京时间12月25日02:59收盘）跌0.5%至12000.81美元/吨。",
+      "watch_next": "之后关注LME注册库存与现货升水、价差曲线变化，以及特别委员会的审查结论和是否出台进一步措施。",
+      "n": 6,
+      "sources": [
+        {
+          "name": "华尔街见闻·A股快讯",
+          "title": "LME一个月内第四次出手：将继续对LME铝市场保持审查，必要时可能采取进一步行动",
+          "url": "https://wallstreetcn.com/livenews/3220504",
+          "zh": true,
+          "published_at": "2026-12-24T15:02:30Z"
+        },
+        {
+          "name": "第一财经",
+          "title": "伦敦金属交易所：决定将铝的交割延期机制及现货溢价上限下调50%",
+          "url": "https://www.yicai.com/news/103506099.html",
+          "zh": true,
+          "published_at": "2026-12-24T15:13:42Z"
+        },
+        {
+          "name": "东方财富·7x24",
+          "title": "伦铝逼空未了 LME一个月内第四次出手！隔夜升水上限再砍一半",
+          "url": "https://finance.eastmoney.com/a/202612253963731583.html",
+          "zh": true,
+          "published_at": "2026-12-24T22:42:08Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "伦敦金属交易所进一步收紧铝关键价差上限，缓解历史性逼仓",
+          "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfhazu7377479.d.html",
+          "zh": true,
+          "published_at": "2026-12-24T15:28:35Z"
+        },
+        {
+          "name": "东方财富·7x24",
+          "title": "伦敦金属交易所再度下调铝合约升水上限及延期交割机制",
+          "url": "https://finance.eastmoney.com/a/202612243963679392.html",
+          "zh": true,
+          "published_at": "2026-12-24T15:04:39Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "伦敦金属交易所：决定进一步将铝的现货升水上限以及延期交割机制下调 50%",
+          "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfhazz6913507.d.html",
+          "zh": true,
+          "published_at": "2026-12-24T15:01:57Z"
+        }
+      ],
+      "first_published_at": "2026-12-24T15:01:57Z",
+      "published_at": "2026-12-24T22:42:08Z",
+      "sources_unique": 4,
+      "scores": {
+        "importance": 66.1,
+        "importance_china": 79.6,
+        "china_investor": 3.57,
+        "impact": 3.96,
+        "materiality": 4.05,
+        "durability": 3.89,
+        "market": 3.75,
+        "heat": 29.9,
+        "heat_delta_pct": -22.7,
+        "heat_trend": "down"
+      },
+      "tier": "deep",
+      "first_seen": "2026-12-24T16:00:09Z",
+      "id": 14,
+      "event_key": "2026-12-24T16:00:09Z#15",
+      "status": "ongoing",
+      "severity": "major"
+    },
+    {
+      "title": "伊朗称两艘油轮在霍尔木兹海峡触雷起火",
+      "brief": "伊朗伊斯兰革命卫队海军12月25日称，当日凌晨两艘油轮分别在霍尔木兹海峡东部和阿曼盖奈姆岛以北海域触雷爆炸起火，这两艘船当时以船对船方式转运石油，属“违规”船只。革命卫队称霍尔木兹海峡全域处于其情报监控和管控之下，对违规船只的追查不限于海峡之内；伊朗军队海军此前还称，过去两天在海峡以东触雷起火的船只总数已达12艘。船舶数据显示，霍尔木兹海峡近7天日均通行3.7艘，前4周日均2.7艘（截至12月20日）。",
+      "why": "霍尔木兹海峡是全球海运石油的关键通道，伊朗以打击走私、违规转运为由扩大海上执法范围，会抬升过峡油轮的保险与安全成本，也让海湾航行安全成为新的博弈筹码。",
+      "cat": "conflict",
+      "imp": 7,
+      "place": "霍尔木兹海峡附近海域，伊朗",
+      "country": "伊朗",
+      "iso3": "IRN",
+      "lat": 26.57,
+      "lng": 56.25,
+      "region": "mideast",
+      "thread": null,
+      "is_china": false,
+      "market_reaction": "伊朗方面表态前的油价结算偏弱：布伦特原油（ICE期货，北京时间12月25日03:00收盘）跌0.61%至87.908美元/桶，WTI原油（NYMEX期货，北京时间12月25日02:44收盘）跌0.85%至80.599美元/桶。",
+      "watch_next": "关注伊朗方面是否公布涉事船只的名称、船籍与船员情况，以及船旗国与船东的回应；后续观察英国海事贸易行动办公室等机构的航行安全通报、霍尔木兹海峡油轮通行量与战争险费率变化。",
+      "n": 7,
+      "sources": [
+        {
+          "name": "华尔街见闻·全球快讯",
+          "title": "伊朗称两艘油轮在霍尔木兹海峡附近海域发生爆炸",
+          "url": "https://wallstreetcn.com/livenews/3220796",
+          "zh": true,
+          "published_at": "2026-12-25T08:19:01Z"
+        },
+        {
+          "name": "华尔街见闻·全球快讯",
+          "title": "伊朗称过去两天12艘船在霍尔木兹海峡以东触雷起火",
+          "url": "https://wallstreetcn.com/livenews/3220549",
+          "zh": true,
+          "published_at": "2026-12-24T18:23:16Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "伊朗称两艘油轮在霍尔木兹海峡及周边海域触雷爆炸",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfiztf7040923.d.html",
+          "zh": true,
+          "published_at": "2026-12-25T10:57:28Z"
+        },
+        {
+          "name": "东方财富·7x24",
+          "title": "伊朗声称两艘油轮在霍尔木兹海峡附近触雷起火",
+          "url": "https://finance.eastmoney.com/a/202612253964341274.html",
+          "zh": true,
+          "published_at": "2026-12-25T08:07:17Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "伊朗革命卫队海军公共关系部门表示，自今天凌晨以来，两艘违规油轮先后发生爆炸并起火",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfivks0832764.d.html",
+          "zh": true,
+          "published_at": "2026-12-25T07:57:46Z"
+        }
+      ],
+      "first_published_at": "2026-12-24T17:54:52Z",
+      "published_at": "2026-12-25T10:57:28Z",
+      "sources_unique": 3,
+      "scores": {
+        "importance": 65.3,
+        "importance_china": 88.5,
+        "china_investor": 3.78,
+        "impact": 3.93,
+        "materiality": 3.65,
+        "durability": 3.57,
+        "market": 3.81,
+        "heat": 54.4,
+        "heat_trend": "new",
+        "heat_delta_pct": null
+      },
+      "tier": "deep",
+      "first_seen": "2026-12-25T13:00:15Z",
+      "id": 15,
+      "event_key": "2026-12-25T13:00:15Z#15",
+      "status": "new",
+      "severity": "major"
+    },
+    {
+      "title": "关闭12年后利比亚重开的黎波里机场",
+      "brief": "利比亚当局12月25日重新开放的黎波里国际机场。该机场曾是利比亚主要航空枢纽，2014年在卡扎菲倒台后的武装冲突中被毁并关闭，至今已12年。总理德贝巴表示，1号航站楼已具备接待旅客条件，2号航站楼将开工建设。",
+      "why": "机场重启是首都安全形势与基础设施修复的直观检验，也关系到这个石油国家的对外联通与重建环境；在东西部政治分裂未解的背景下，运营能否持续仍取决于当地治理与安全状况。",
+      "cat": "economy",
+      "imp": 6,
+      "place": "的黎波里，利比亚",
+      "country": "利比亚",
+      "iso3": "LBY",
+      "lat": 32.66,
+      "lng": 13.16,
+      "region": "africa",
+      "thread": null,
+      "is_china": false,
+      "market_reaction": "",
+      "watch_next": "",
+      "n": 4,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Libyan authorities reopen Tripoli International Airport after 12 years of closure - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS0dISUpoUk1PN2liSGdFZjgwY3FvQzE3bVlCcHYzX2xwcnZ6RVVBYktrRWdwbllSbVBBWTVoeGtUUFA2ZVlEV2tOVW1qd21vTzFPNEd5bFRXYmJ1ZnBPMHBXZ0wxR0ROMnVERHhFZlFXRUJJTUlDT0c2WTNLYXZQNVh2a3FDeHlQZk9mTG1yN3hmN2ROUmNKcU9DVjhocDVySXZMSWM1a2RBOEhnN1p0SDF2UEVOZWxTejdUNHdyNTB2ckgxQlE?oc=5",
+          "zh": false,
+          "published_at": "2026-12-24T23:03:13Z"
+        },
+        {
+          "name": "DW News",
+          "title": "Libya reopens Tripoli airport after 12-year closure due to conflict",
+          "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-xml-mrss",
+          "zh": false,
+          "published_at": "2026-12-25T00:37:00Z"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Libya reopens Tripoli International Airport after 12 years of closure",
+          "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
+          "zh": false,
+          "published_at": "2026-12-25T01:15:21Z"
+        },
+        {
+          "name": "The National",
+          "title": "Libya reopens Tripoli's main airport after more than a decade of closure",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/25/libya-reopens-tripolis-main-airport-after-more-than-a-decade-of-closure/",
+          "zh": false,
+          "published_at": "2026-12-25T07:08:43Z"
+        }
+      ],
+      "first_published_at": "2026-12-24T23:03:13Z",
+      "published_at": "2026-12-25T07:08:43Z",
+      "sources_unique": 4,
+      "scores": {
+        "importance": 64.8,
+        "importance_china": 44,
+        "china_investor": 1.62,
+        "impact": 3.07,
+        "materiality": 4.62,
+        "durability": 4.78,
+        "market": 1.49,
+        "heat": 58.9,
+        "heat_trend": "new",
+        "heat_delta_pct": null
+      },
+      "tier": "brief",
+      "first_seen": "2026-12-25T13:00:15Z",
+      "id": 16,
+      "event_key": "2026-12-25T13:00:15Z#16",
+      "status": "new",
+      "severity": "normal"
+    },
+    {
+      "title": "韩国海关疑遭AI网攻 86万人数据或泄露",
+      "brief": "韩国关税厅12月25日通报，其旅客携带物品海关申报网站疑遭利用人工智能技术实施的网络攻击，约86万人的个人信息可能泄露。关税厅称12月22日发现异常访问后已采取紧急拦截等安全措施，可能泄露的信息包括姓名、出生日期、部分护照号码、部分海关申报记录、同行家属人数及乘务员身份等，目前正在调查泄露规模与经过。",
+      "why": "AI被点名为攻击工具，使出入境旅客这类高价值集中数据面临新风险；韩国近月接连发生网络攻击，暴露其公共系统防御短板。",
+      "cat": "tech",
+      "imp": 6,
+      "place": "首尔，韩国",
+      "country": "韩国",
+      "iso3": "KOR",
+      "lat": 37.57,
+      "lng": 126.98,
+      "region": "asia",
+      "thread": null,
+      "is_china": false,
+      "market_reaction": "",
+      "watch_next": "",
+      "n": 10,
+      "sources": [
+        {
+          "name": "华尔街见闻·全球快讯",
+          "title": "韩国海关旅客申报网站遭黑客攻击，约86万人个人信息疑似泄露",
+          "url": "https://wallstreetcn.com/livenews/3220744",
+          "zh": true,
+          "published_at": "2026-12-25T06:05:33Z"
+        },
+        {
+          "name": "第一财经",
+          "title": "韩国海关旅客申报网站遭黑客攻击，约86万人个人信息外泄",
+          "url": "https://www.yicai.com/news/103507053.html",
+          "zh": true,
+          "published_at": "2026-12-25T06:03:44Z"
+        },
+        {
+          "name": "东方财富·7x24",
+          "title": "韩国海关疑遭AI网攻 约86万旅客个资或外泄",
+          "url": "https://finance.eastmoney.com/a/202612253964359357.html",
+          "zh": true,
+          "published_at": "2026-12-25T08:32:34Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "韩国海关：因利用人工智能发起的黑客攻击，约86万人的数据遭泄露",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfircm7081622.d.html",
+          "zh": true,
+          "published_at": "2026-12-25T05:53:44Z"
+        },
+        {
+          "name": "Reuters",
+          "title": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+          "zh": false,
+          "published_at": "2026-12-25T06:37:13Z"
+        },
+        {
+          "name": "Yonhap",
+          "title": "(LEAD) Data of 860,000 people may have been exposed in AI-assisted hack of S. Korea customs declaration site",
+          "url": "https://en.yna.co.kr/view/AEN20261225002551320",
+          "zh": false,
+          "published_at": "2026-12-25T07:44:10Z"
+        },
+        {
+          "name": "Straits Times",
+          "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+          "url": "https://www.straitstimes.com/asia/east-asia/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers",
+          "zh": false,
+          "published_at": "2026-12-25T06:38:22Z"
+        },
+        {
+          "name": "SCMP",
+          "title": "South Korea flags suspected AI hack that exposed data of 860,000 travellers",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+          "zh": false,
+          "published_at": "2026-12-25T07:14:47Z"
+        }
+      ],
+      "first_published_at": "2026-12-25T05:53:44Z",
+      "published_at": "2026-12-25T08:32:34Z",
+      "sources_unique": 7,
+      "scores": {
+        "importance": 58.1,
+        "importance_china": 17.3,
+        "china_investor": 1.21,
+        "impact": 2.87,
+        "materiality": 2.76,
+        "durability": 3.45,
+        "market": 1.22,
+        "heat": 77.8,
+        "heat_trend": "new",
+        "heat_delta_pct": null
+      },
+      "tier": "brief",
+      "first_seen": "2026-12-25T13:00:15Z",
+      "id": 17,
+      "event_key": "2026-12-25T13:00:15Z#17",
+      "status": "new",
+      "severity": "normal"
+    },
+    {
+      "title": "新加坡拟起诉云企Megaspeed",
+      "brief": "新加坡法院文件显示，检方将于12月28日对云计算公司Megaspeed提起刑事指控，涉及反洗钱相关法律。该公司曾是英伟达客户，上月被列入美国贸易黑名单；新加坡本周已将调查范围扩大至更多公司，并任命检查员审查其事务。",
+      "why": "案件触及高端芯片经由第三地流向受管制市场的争议，也牵涉英伟达创始人的相关风波；新加坡作为区域数据中心与转口枢纽，其执法尺度将影响东南亚算力贸易的合规成本。",
+      "cat": "tech",
+      "imp": 6,
+      "place": "新加坡，新加坡",
+      "country": "马来西亚",
+      "iso3": "MYS",
+      "lat": 1.35,
+      "lng": 103.82,
+      "region": "asia",
+      "thread": null,
+      "is_china": false,
+      "market_reaction": "",
+      "watch_next": "",
+      "n": 7,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5",
+          "zh": false,
+          "published_at": "2026-12-24T17:06:54Z"
+        },
+        {
+          "name": "NYT Business",
+          "title": "Singapore to Bring Criminal Charges Against Megaspeed",
+          "url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
+          "zh": false,
+          "published_at": "2026-12-24T16:45:13Z"
+        },
+        {
+          "name": "SCMP",
+          "title": "Singapore files charges against Megaspeed, deepening firm’s woes amid Jensen Huang affair",
+          "url": "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair",
+          "zh": false,
+          "published_at": "2026-12-25T05:30:06Z"
+        },
+        {
+          "name": "Semafor",
+          "title": "Singapore set to charge Megaspeed over chip diversion",
+          "url": "https://www.semafor.com/article/12/25/2026/singapore-set-to-charge-megaspeed-over-chip-diversion",
+          "zh": false,
+          "published_at": "2026-12-25T11:13:21Z"
+        },
+        {
+          "name": "CBS News",
+          "title": "Megaspeed to face criminal charges in Singapore",
+          "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/",
+          "zh": false,
+          "published_at": "2026-12-24T21:32:15Z"
+        },
+        {
+          "name": "Jerusalem Post",
+          "title": "Singapore to launch criminal charges against former Nvidia partner Megaspeed",
+          "url": "https://www.jpost.com/international/article-919346",
+          "zh": false,
+          "published_at": "2026-12-25T04:29:38Z"
+        },
+        {
+          "name": "CBS News",
+          "title": "Megaspeed to face charges in Singapore",
+          "url": "https://www.cbsnews.com/video/megaspeed-to-face-charges-in-singapore/",
+          "zh": false,
+          "published_at": "2026-12-24T18:46:15Z"
+        }
+      ],
+      "first_published_at": "2026-12-24T16:45:13Z",
+      "published_at": "2026-12-25T11:13:21Z",
+      "sources_unique": 6,
+      "scores": {
+        "importance": 57.7,
+        "importance_china": 45.5,
+        "china_investor": 2.22,
+        "impact": 2.72,
+        "materiality": 3,
+        "durability": 3.73,
+        "market": 2.2,
+        "heat": 71.9,
+        "heat_trend": "new",
+        "heat_delta_pct": null
+      },
+      "tier": "brief",
+      "first_seen": "2026-12-25T13:00:15Z",
+      "id": 18,
+      "event_key": "2026-12-25T13:00:15Z#18",
+      "status": "new",
+      "severity": "normal"
+    },
+    {
+      "title": "刚果（金）首都洪灾致至少115人死亡",
+      "brief": "刚果（金）卫生部门报告显示，首都金沙萨连日强降雨引发洪水、山体滑坡等灾害，已造成至少115人死亡、12人失踪，至少5600户家庭受影响。部分遇难者溺水，另有人员触电或死于建筑倒塌。",
+      "why": "金沙萨排水系统薄弱、城市化快速扩张，使强降雨迅速转化为人员伤亡；灾后疾病传播与安置压力将进一步考验当地应急能力。",
+      "cat": "disaster",
+      "imp": 5,
+      "place": "金沙萨，刚果（金）",
+      "country": "刚果（金）",
+      "iso3": "COD",
+      "lat": -4.33,
+      "lng": 15.32,
+      "region": "africa",
+      "thread": null,
+      "is_china": false,
+      "market_reaction": "",
+      "watch_next": "",
+      "n": 11,
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "title": "刚果（金）首都强降雨致至少115人死亡",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754491.shtml",
+          "zh": true,
+          "published_at": "2026-12-25T00:03:30Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "刚果（金）首都洪灾致115人死亡",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhprh1044837.d.html",
+          "zh": true,
+          "published_at": "2026-12-24T19:14:10Z"
+        },
+        {
+          "name": "Reuters",
+          "title": "Floods kill 115 in Congo's capital this week, health ministry report shows - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1docGdVS0pPU3VRamM0SFRWUmxVMzVMVTF2RG9QV2tSNUQ3aTN2NnQwSnJNRXNNSVoyLTRCOEFaSEdmSjdzbDZoRElxRVlBdjIxVlpwVlc0ZWxvbDNYLVNuMHN2LXc3MXU3SzZDamRGY19SYVhtNzlRV3QtdFZfaV95UTQxSkFwOExWOTNTWGRQclNLdzE5TGY0LTVmc1piZ2JnbGlZLWxqSXhSWDVvN0l3YWszSGh3VHc?oc=5",
+          "zh": false,
+          "published_at": "2026-12-25T07:47:41Z"
+        },
+        {
+          "name": "AP News",
+          "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa - AP News",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
+          "zh": false,
+          "published_at": "2026-12-24T22:21:00Z"
+        },
+        {
+          "name": "BBC Africa",
+          "title": "DR Congo floods kill at least 115 in Kinshasa",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+          "zh": false,
+          "published_at": "2026-12-24T23:14:26Z"
+        },
+        {
+          "name": "ABC Australia",
+          "title": "At least 115 people killed in Congo during days of flooding",
+          "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
+          "zh": false,
+          "published_at": "2026-12-24T20:34:38Z"
+        },
+        {
+          "name": "France 24 Africa",
+          "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+          "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
+          "zh": false,
+          "published_at": "2026-12-25T10:38:01Z"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+          "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+          "zh": false,
+          "published_at": "2026-12-25T03:31:33Z"
+        }
+      ],
+      "first_published_at": "2026-12-24T19:14:10Z",
+      "published_at": "2026-12-25T10:38:01Z",
+      "sources_unique": 11,
+      "scores": {
+        "importance": 54.5,
+        "importance_china": 17.5,
+        "china_investor": 1.07,
+        "impact": 2.41,
+        "materiality": 3.2,
+        "durability": 2.76,
+        "market": 1.07,
+        "heat": 90.9,
+        "heat_trend": "new",
+        "heat_delta_pct": null
+      },
+      "tier": "brief",
+      "first_seen": "2026-12-25T13:00:15Z",
+      "id": 19,
+      "event_key": "2026-12-25T13:00:15Z#19",
+      "status": "new",
+      "severity": "normal"
+    },
+    {
+      "title": "荷兰法院裁定禁售Meta智能眼镜",
+      "brief": "12月24日，阿姆斯特丹一家法院裁定立即禁止在荷兰销售Meta智能眼镜，认为这款带摄像头和麦克风的AI眼镜对他人的隐私构成威胁，并同时禁止Meta使用荷兰居民的录音训练AI模型。Meta表示将上诉，称裁决基于对其产品与隐私保护“不正确的评估”。",
+      "why": "这是欧洲司法对可穿戴摄像设备与AI训练数据的一次罕有禁令；若上诉后维持，将直接改变Meta硬件在欧洲的销售与数据收集方式，也为监管如何约束AI训练数据提供判例。",
+      "cat": "tech",
+      "imp": 5,
+      "place": "阿姆斯特丹，荷兰",
+      "country": "荷兰",
+      "iso3": "NLD",
+      "lat": 52.37,
+      "lng": 4.9,
+      "region": "europe",
+      "thread": null,
+      "is_china": false,
+      "market_reaction": "",
+      "watch_next": "",
+      "n": 14,
+      "sources": [
+        {
+          "name": "东方财富·7x24",
+          "title": "偷拍侵犯隐私 荷兰一法院裁决禁售Meta智能眼镜",
+          "url": "https://finance.eastmoney.com/a/202612253964328469.html",
+          "zh": true,
+          "published_at": "2026-12-25T07:43:01Z"
+        },
+        {
+          "name": "Reuters",
+          "title": "Meta ordered to halt sales of smart glasses in the Netherlands - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
+          "zh": false,
+          "published_at": "2026-12-25T00:17:18Z"
+        },
+        {
+          "name": "AP News",
+          "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns - AP News",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5",
+          "zh": false,
+          "published_at": "2026-12-24T15:31:00Z"
+        },
+        {
+          "name": "BBC World",
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+          "zh": false,
+          "published_at": "2026-12-24T16:40:54Z"
+        },
+        {
+          "name": "Bloomberg",
+          "title": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM0J3UnlaWjBDbk02Q3M4RWxRNjJIYzVCcVNkRktBSndmUG5HVExQQU9hb0tPaDAxZmE1akhYQVROWXNxRFQtTGRJXzM0eHhwbThJT3ZxbmRxZEtOUVlYWFljaWpYWGtldGJuVG5tdFZRLXRTVVFsd09KYUV5QlBGTXFCY2RaVl9SUktOUzJTeW1DNkktemhIM0VTUTJMRHVLdVl2VU0tNXdkWHFGdF9rSkdzSGhIVVVsZ2xvLTBsQQ?oc=5",
+          "zh": false,
+          "published_at": "2026-12-24T16:12:56Z"
+        },
+        {
+          "name": "WSJ",
+          "title": "Meta to Appeal Dutch Ban on Smartglasses Sale",
+          "url": "https://www.wsj.com/tech/meta-to-appeal-dutch-ban-on-smartglasses-sale-d8ea6c95?mod=pls_whats_news_us_business_f",
+          "zh": false,
+          "published_at": "2026-12-24T14:52:00Z"
+        },
+        {
+          "name": "Guardian World",
+          "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+          "zh": false,
+          "published_at": "2026-12-24T14:01:14Z"
+        },
+        {
+          "name": "PBS NewsHour",
+          "title": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns",
+          "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+          "zh": false,
+          "published_at": "2026-12-24T19:21:07Z"
+        }
+      ],
+      "first_published_at": "2026-12-24T14:01:14Z",
+      "published_at": "2026-12-25T07:43:01Z",
+      "sources_unique": 13,
+      "scores": {
+        "importance": 54.1,
+        "importance_china": 31.7,
+        "china_investor": 1.49,
+        "impact": 2.54,
+        "materiality": 4.09,
+        "durability": 3.99,
+        "market": 1.94,
+        "heat": 74.5,
+        "heat_delta_pct": -25.2,
+        "heat_trend": "down"
+      },
+      "tier": "brief",
+      "first_seen": "2026-12-24T16:00:09Z",
+      "id": 20,
+      "event_key": "2026-12-24T16:00:09Z#17",
+      "status": "ongoing",
+      "severity": "normal"
+    },
+    {
+      "title": "宽基指数ETF累计净流入突破1万亿元",
+      "brief": "截至12月24日，宽基指数ETF自9月28日以来累计净流入规模达10019.28亿元，正式突破万亿元。其中沪深300指数ETF净流入4219.11亿元，科创50指数ETF、创业板指ETF分别净流入1587.64亿元、1416.48亿元，中证1000、中证500、上证50等指数ETF净流入均在500亿元以上。净流入超百亿元的10只产品合计吸金9776.77亿元，占宽基指数ETF净流入总规模的97.58%。",
+      "why": "近三个月的万亿级净流入集中在十只头部宽基产品上，说明被动工具和大资金已成为A股最主要的增量与稳盘力量，其申赎节奏会直接影响指数权重股的资金面。",
+      "cat": "economy",
+      "imp": 5,
+      "place": "上海，中国",
+      "country": "中国",
+      "iso3": "CHN",
+      "lat": 31.23,
+      "lng": 121.47,
+      "region": "asia",
+      "thread": "a-share-selloff",
+      "is_china": true,
+      "market_reaction": "12月25日A股主要指数收跌：上证指数跌0.73%至3557.74点（北京时间12月25日15:00收盘），沪深300跌0.68%，创业板指跌2.18%，科创50跌2.25%；两市成交1.23万亿元，较上一交易日放量282亿元，下跌个股达4450家，银行、保险等权重板块逆势走强。",
+      "watch_next": "关注跨年时点（12月31日至1月初）ETF份额与规模数据的公布，以判断净流入是否延续；同时跟踪沪深300ETF等头部产品的单日申购赎回变化，以及监管层在稳市机制方面的后续表态与安排。",
+      "n": 2,
+      "sources": [
+        {
+          "name": "华尔街见闻·A股快讯",
+          "title": "宽基指数ETF自9月28日以来累计净流入规模正式突破万亿元",
+          "url": "https://wallstreetcn.com/livenews/3220862",
+          "zh": true,
+          "published_at": "2026-12-25T09:50:45Z"
+        },
+        {
+          "name": "东方财富·7x24",
+          "title": "10019.28亿元！宽基指数ETF净流入正式突破万亿元",
+          "url": "https://finance.eastmoney.com/a/202612253964412593.html",
+          "zh": true,
+          "published_at": "2026-12-25T09:46:57Z"
+        }
+      ],
+      "first_published_at": "2026-12-25T09:46:57Z",
+      "published_at": "2026-12-25T09:50:45Z",
+      "sources_unique": 2,
+      "scores": {
+        "importance": 53.3,
+        "importance_china": 91.4,
+        "china_investor": 3.2,
+        "impact": 3.19,
+        "materiality": 4.21,
+        "durability": 3.63,
+        "market": 3.05,
+        "heat": 40.2,
+        "heat_trend": "new",
+        "heat_delta_pct": null
+      },
+      "tier": "deep",
+      "first_seen": "2026-12-25T13:00:15Z",
+      "id": 21,
+      "event_key": "2026-12-25T13:00:15Z#21",
+      "status": "new",
+      "severity": "normal"
+    },
+    {
+      "title": "商品期货多数收跌 集运欧线跌超6%",
+      "brief": "12月25日国内商品期货收盘多数下跌，集运指数欧线期货领跌、主力合约跌超6%，氢氧化锂跌近6%，低硫燃料油、碳酸锂跌超5%，棉花跌超4%。丁二烯橡胶涨超4%，丙烯涨超2%，沪铜、沪银、玉米涨超1%。",
+      "why": "航运运价、锂盐与棉花同步走弱，下跌集中在供给宽松或需求偏弱的品种，成本端回落将重新分配新能源与纺织产业链的利润。",
+      "cat": "economy",
+      "imp": 5,
+      "place": "上海，中国",
+      "country": "中国",
+      "iso3": "CHN",
+      "lat": 31.23,
+      "lng": 121.47,
+      "region": "asia",
+      "thread": null,
+      "is_china": true,
+      "market_reaction": "",
+      "watch_next": "",
+      "n": 8,
+      "sources": [
+        {
+          "name": "华尔街见闻·A股快讯",
+          "title": "商品期货收盘，集运欧线主力合约跌超6%，氢氧化锂、碳酸锂、LU燃油跌超5%，棉花跌超4%",
+          "url": "https://wallstreetcn.com/livenews/3220759",
+          "zh": true,
+          "published_at": "2026-12-25T07:00:29Z"
+        },
+        {
+          "name": "华尔街见闻·A股快讯",
+          "title": "国际铜夜盘收跌0.02%，沪铜收涨0.49%，沪铝收跌1.42%，沪锌收涨0.75%，沪铅收涨0.36%，沪镍收跌0.02%，沪锡收涨1.04%",
+          "url": "https://wallstreetcn.com/livenews/3220530",
+          "zh": true,
+          "published_at": "2026-12-24T17:07:18Z"
+        },
+        {
+          "name": "东方财富·7x24",
+          "title": "国内商品期货收盘 主力合约多数下跌",
+          "url": "https://finance.eastmoney.com/a/202612253964307647.html",
+          "zh": true,
+          "published_at": "2026-12-25T07:00:05Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "商品期货收盘",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfircm7121594.d.html",
+          "zh": true,
+          "published_at": "2026-12-25T07:00:03Z"
+        },
+        {
+          "name": "东方财富·7x24",
+          "title": "国内商品期货早盘开盘 主力合约跌多涨少",
+          "url": "https://finance.eastmoney.com/a/202612253964024844.html",
+          "zh": true,
+          "published_at": "2026-12-25T01:00:01Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "商品期货早盘收盘",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfikvp7117490.d.html",
+          "zh": true,
+          "published_at": "2026-12-25T03:30:03Z"
+        }
+      ],
+      "first_published_at": "2026-12-24T17:00:03Z",
+      "published_at": "2026-12-25T07:00:29Z",
+      "sources_unique": 3,
+      "scores": {
+        "importance": 51.6,
+        "importance_china": 70,
+        "china_investor": 3.03,
+        "impact": 3.28,
+        "materiality": 3.94,
+        "durability": 1.85,
+        "market": 3.66,
+        "heat": 43,
+        "heat_delta_pct": -23.5,
+        "heat_trend": "down"
+      },
+      "tier": "brief",
+      "first_seen": "2026-12-25T08:00:44Z",
+      "id": 22,
+      "event_key": "2026-12-25T08:00:44Z#22",
+      "status": "ongoing",
+      "severity": "normal"
+    },
+    {
+      "title": "证监会拟建评级机构动态退出机制",
+      "brief": "12月25日，中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见，共十七条、四个附件。征求意见稿拟明确首次备案、重大事项备案和年度备案要求，并建立动态退出机制：评级结果虚高、区分度不足或未及时揭示信用风险，情节严重且经责令改正仍存在的，将注销其证券评级业务备案；首次备案后连续一个自然年度未从事评级业务的，同样注销备案。",
+      "why": "评级机构是债市定价的看门人，退出机制让虚高评级从执业瑕疵变为可能丧失业务资格，倒逼评级独立性与风险揭示质量。",
+      "cat": "economy",
+      "imp": 5,
+      "place": "北京，中国",
+      "country": "中国",
+      "iso3": "CHN",
+      "lat": 39.9,
+      "lng": 116.41,
+      "region": "asia",
+      "thread": "a-share-selloff",
+      "is_china": true,
+      "market_reaction": "",
+      "watch_next": "",
+      "n": 5,
+      "sources": [
+        {
+          "name": "华尔街见闻·A股快讯",
+          "title": "证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
+          "url": "https://wallstreetcn.com/livenews/3220898",
+          "zh": true,
+          "published_at": "2026-12-25T10:32:23Z"
+        },
+        {
+          "name": "华尔街见闻·全球快讯",
+          "title": "证监会：虚高评级可注销备案",
+          "url": "https://wallstreetcn.com/livenews/3220929",
+          "zh": true,
+          "published_at": "2026-12-25T11:04:50Z"
+        },
+        {
+          "name": "第一财经",
+          "title": "11类情形将注销！证监会强化评级监管，建立证券评级机构退出机制",
+          "url": "https://www.yicai.com/news/103507620.html",
+          "zh": true,
+          "published_at": "2026-12-25T11:31:20Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "证监会拟建立证券评级机构动态退出机制 评级虚高等情形严重或被注销备案",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfiztf7025561.d.html",
+          "zh": true,
+          "published_at": "2026-12-25T10:40:01Z"
+        }
+      ],
+      "first_published_at": "2026-12-25T10:31:46Z",
+      "published_at": "2026-12-25T11:31:20Z",
+      "sources_unique": 3,
+      "scores": {
+        "importance": 47.8,
+        "importance_china": 69,
+        "china_investor": 2.94,
+        "impact": 2.98,
+        "materiality": 2.92,
+        "durability": 4.02,
+        "market": 2.53,
+        "heat": 52.9,
+        "heat_trend": "new",
+        "heat_delta_pct": null
+      },
+      "tier": "brief",
+      "first_seen": "2026-12-25T13:00:15Z",
+      "id": 23,
+      "event_key": "2026-12-25T13:00:15Z#23",
+      "status": "new",
+      "severity": "normal"
+    },
+    {
+      "title": "七部门30项举措法治护航民营经济",
+      "brief": "12月24日，国家发展改革委、最高人民法院等七部门针对民营企业日常经营中的实际问题推出30项务实举措，实施“法治护航民营经济”行动，落实民营经济促进法，内容涉及从市场准入放开到机会均等，并对促进民间投资作出新部署。",
+      "why": "民营经济是就业和投资的重要支柱，产权保护与公平竞争的制度化安排直接决定民间投资意愿；在一系列稳预期政策之后，这类法治举措能否转化为实际投资扩张，是观察内需修复的关键。",
+      "cat": "economy",
+      "imp": 5,
+      "place": "北京，中国",
+      "country": "中国",
+      "iso3": "CHN",
+      "lat": 39.9,
+      "lng": 116.41,
+      "region": "asia",
+      "thread": "china-domestic-demand",
+      "is_china": true,
+      "market_reaction": "12月25日A股收盘时，上证指数下跌0.73%、深证成指下跌1.6%、创业板指下跌2.18%、科创50下跌2.25%，两市成交1.23万亿元、较上一交易日放量282亿元；全市场712只上涨、4450只下跌、94只跌停，领涨的是国有大型银行（+1.47%）、保险（+1.38%）等权重防御板块，民企与中小盘的风险偏好未见改善。人民币汇率基本稳定，美元兑人民币上涨0.04%至6.681。",
+      "watch_next": "接下来关注国家统计局1月中旬发布的2026年全年固定资产投资数据，其中的民间投资分项是关键检验；同时要跟踪七部门配套落实细则、最高法涉企产权保护相关司法解释的出台时间，以及地方两会期间的具体承接举措。",
+      "n": 3,
+      "sources": [
+        {
+          "name": "央视新闻",
+          "title": "国家推出30项举措促进民营经济高质量发展",
+          "url": "https://news.cctv.com/2026/12/25/ARTI245PJs7WthlKNj1a7IGK261225.shtml",
+          "zh": true,
+          "published_at": "2026-12-25T11:56:48Z"
+        },
+        {
+          "name": "央视新闻",
+          "title": "从准入放开到机会均等 30项硬举措给民企吃下“定心丸”",
+          "url": "https://news.cctv.com/2026/12/25/ARTIdU62jFLFDX4rIgYlgRuE261225.shtml",
+          "zh": true,
+          "published_at": "2026-12-25T03:22:03Z"
+        },
+        {
+          "name": "第一财经",
+          "title": "30项举措护航民营经济，促进民间投资又有新部署",
+          "url": "https://www.yicai.com/news/103506771.html",
+          "zh": true,
+          "published_at": "2026-12-25T03:26:57Z"
+        }
+      ],
+      "first_published_at": "2026-12-25T03:22:03Z",
+      "published_at": "2026-12-25T11:56:48Z",
+      "sources_unique": 2,
+      "scores": {
+        "importance": 47.8,
+        "importance_china": 80,
+        "china_investor": 3.2,
+        "impact": 3.01,
+        "materiality": 3.27,
+        "durability": 4.01,
+        "market": 2.88,
+        "heat": 41.7,
+        "heat_trend": "new",
+        "heat_delta_pct": null
+      },
+      "tier": "deep",
+      "first_seen": "2026-12-25T13:00:15Z",
+      "id": 24,
+      "event_key": "2026-12-25T13:00:15Z#24",
+      "status": "new",
+      "severity": "normal"
+    },
+    {
+      "title": "工行农行定增落地合计募资2600亿元",
+      "brief": "12月24日晚间，工商银行与农业银行双双公告完成A股定向增发，合计募资2600亿元，其中工商银行1000亿元、农业银行1600亿元，财政部合计认购2000亿元（工行700亿元、农行1300亿元）。这是继2025年中行、建行、交行、邮储行完成资本补充后，国有大行启动的第二轮增资，六家国有大行至此均完成资本补充。",
+      "why": "六家国有大行接连完成资本补充，意味着财政注资从方案进入资金到账与扩表阶段，银行体系支持信贷投放和化解风险的能力增强，但发行价高于市价也带来股东权益被稀释的定价问题。",
+      "cat": "economy",
+      "imp": 5,
+      "place": "北京，中国",
+      "country": "中国",
+      "iso3": "CHN",
+      "lat": 39.9,
+      "lng": 116.41,
+      "region": "asia",
+      "thread": "a-share-selloff",
+      "is_china": true,
+      "market_reaction": "12月25日银行板块逆市走强，中证银行指数（北京时间12月25日11:06盘中）上涨1.03%，农业银行盘中涨2.26%、工商银行涨1.70%、中国银行涨1.45%、邮储银行涨1.39%；当日上证指数（15:00收盘）下跌0.73%至3557.74点，深证成指跌1.6%，创业板指跌2.18%。",
+      "watch_next": "其余中央金融企业注资的落地时点；2027年1月信贷投放数据与2027年3月银行年报中的核心一级资本充足率；高溢价发行对中小股东摊薄和分红方案的实际影响。",
+      "n": 4,
+      "sources": [
+        {
+          "name": "第一财经",
+          "title": "2600亿到账！工商银行、农业银行成功定向增发，财政部注资2000亿",
+          "url": "https://www.yicai.com/news/103506425.html",
+          "zh": true,
+          "published_at": "2026-12-25T01:28:48Z"
+        },
+        {
+          "name": "东方财富·7x24",
+          "title": "六大行集体走强 农业银行涨超2%",
+          "url": "https://finance.eastmoney.com/a/202612253964290750.html",
+          "zh": true,
+          "published_at": "2026-12-25T06:08:27Z"
+        },
+        {
+          "name": "界面新闻",
+          "title": "工行、农行定向增发落地，合计募资2600亿元，中证银行指数逆市涨超1%",
+          "url": "https://www.jiemian.com/article/15488395.html",
+          "zh": true,
+          "published_at": "2026-12-25T03:39:46Z"
+        },
+        {
+          "name": "东方财富·7x24",
+          "title": "工行、农行合计2600亿元定增落地 发行价双双高于市价",
+          "url": "https://finance.eastmoney.com/a/202612243963683855.html",
+          "zh": true,
+          "published_at": "2026-12-24T23:00:59Z"
+        }
+      ],
+      "first_published_at": "2026-12-24T23:00:59Z",
+      "published_at": "2026-12-25T06:08:27Z",
+      "sources_unique": 3,
+      "scores": {
+        "importance": 46,
+        "importance_china": 79,
+        "china_investor": 2.97,
+        "impact": 3.02,
+        "materiality": 4.72,
+        "durability": 3.75,
+        "market": 3.02,
+        "heat": 36.9,
+        "heat_delta_pct": -26.2,
+        "heat_trend": "down"
+      },
+      "tier": "deep",
+      "first_seen": "2026-12-24T13:00:09Z",
+      "id": 25,
+      "event_key": "2026-12-24T13:00:09Z#24",
+      "status": "ongoing",
+      "severity": "normal"
+    },
+    {
+      "title": "科创50ETF广发成交近90亿创历史天量",
+      "brief": "12月25日午后，多只宽基ETF成交显著放量：科创50ETF广发（588060）全天成交近90亿元，创历史天量，较上一日增超11.6倍，全天换手率近100%；沪深300ETF华夏（510330）成交83.5亿元，较上一日增超13.7倍。当日A股震荡调整，上证指数下跌0.73%至3557.74点（北京时间12月25日15:00收盘），科创50指数下跌2.25%，两市成交1.23万亿元，较上一交易日放量282亿元。",
+      "why": "指数回落之际宽基ETF逆势爆量，反映大资金在低位承接，其持续性决定增量资金能否托住市场信心；单日接近满换手也意味着短线筹码博弈明显加剧。",
+      "cat": "economy",
+      "imp": 4,
+      "place": "上海，中国",
+      "country": "中国",
+      "iso3": "CHN",
+      "lat": 31.23,
+      "lng": 121.47,
+      "region": "asia",
+      "thread": "a-share-selloff",
+      "is_china": true,
+      "market_reaction": "",
+      "watch_next": "",
+      "n": 32,
+      "sources": [
+        {
+          "name": "华尔街见闻·A股快讯",
+          "title": "科创50ETF广发（588060）全天成交近90亿，创历史天量，较上一日激增超11.6倍，全天换手率达99.6%；沪深300ETF华夏（510330）成交83.",
+          "url": "https://wallstreetcn.com/livenews/3220764",
+          "zh": true,
+          "published_at": "2026-12-25T07:03:38Z"
+        },
+        {
+          "name": "华尔街见闻·A股快讯",
+          "title": "部分宽基ETF午后成交激增，最近15分钟内，科创50ETF广发（588060）成交近40亿，沪深300ETF华夏（510330）成交超15亿，创业板ETF易方达",
+          "url": "https://wallstreetcn.com/livenews/3220750",
+          "zh": true,
+          "published_at": "2026-12-25T06:33:18Z"
+        },
+        {
+          "name": "东方财富·7x24",
+          "title": "市场震荡调整！大资金依旧出手ETF 何时否极泰来？",
+          "url": "https://finance.eastmoney.com/a/202612253964335051.html",
+          "zh": true,
+          "published_at": "2026-12-25T07:49:00Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "科创50ETF广发（588060）成交近90亿创历史天量 较上一日激增超11倍",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfircm7125522.d.html",
+          "zh": true,
+          "published_at": "2026-12-25T07:03:31Z"
+        },
+        {
+          "name": "界面新闻",
+          "title": "午间涨跌停股分析：26只涨停股、37只跌停股，稀土永磁概念走强，盛和资源、华宏科技等涨停",
+          "url": "https://www.jiemian.com/article/15488455.html",
+          "zh": true,
+          "published_at": "2026-12-25T03:37:44Z"
+        },
+        {
+          "name": "东方财富·7x24",
+          "title": "科创50ETF广发成交近90亿创历史天量 较上一日激增超11.6倍",
+          "url": "https://finance.eastmoney.com/a/202612253964311449.html",
+          "zh": true,
+          "published_at": "2026-12-25T07:03:02Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "科创50ETF广发今日爆量",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfirau0883524.d.html",
+          "zh": true,
+          "published_at": "2026-12-25T06:33:23Z"
+        }
+      ],
+      "first_published_at": "2026-12-24T14:30:51Z",
+      "published_at": "2026-12-25T07:49:00Z",
+      "sources_unique": 4,
+      "scores": {
+        "importance": 42.8,
+        "importance_china": 78.5,
+        "china_investor": 3.14,
+        "impact": 2.88,
+        "materiality": 4.14,
+        "durability": 2.59,
+        "market": 2.81,
+        "heat": 53.9,
+        "heat_delta_pct": -5.6,
+        "heat_trend": "flat"
+      },
+      "tier": "brief",
+      "first_seen": "2026-12-25T08:00:44Z",
+      "id": 26,
+      "event_key": "2026-12-25T08:00:44Z#25",
+      "status": "ongoing",
+      "severity": "normal"
+    },
+    {
+      "title": "央行开展180亿元隔夜逆回购",
+      "brief": "12月25日，中国人民银行以固定利率、数量招标方式开展180亿元隔夜逆回购操作，操作利率1.25%，全额满足一级交易商需求。当日公开市场净回笼405亿元。",
+      "why": "180亿元隔夜逆回购全额满足需求，利率维持1.25%；当日净回笼405亿元说明到期量高于投放量。年末财政支出与跨年资金需求叠加，央行公开市场操作的量和价成为观察短端流动性的关键窗口。",
+      "cat": "economy",
+      "imp": 3,
+      "place": "北京，中国",
+      "country": "中国",
+      "iso3": "CHN",
+      "lat": 39.9,
+      "lng": 116.41,
+      "region": "asia",
+      "thread": "a-share-selloff",
+      "is_china": true,
+      "market_reaction": "",
+      "watch_next": "",
+      "n": 5,
+      "sources": [
+        {
+          "name": "华尔街见闻·A股快讯",
+          "title": "中国央行公开市场今日开展180亿元人民币隔夜逆回购操作，操作利率1.25%",
+          "url": "https://wallstreetcn.com/livenews/3220650",
+          "zh": true,
+          "published_at": "2026-12-25T01:22:40Z"
+        },
+        {
+          "name": "中国新闻网",
+          "title": "12月25日央行开展180亿元隔夜逆回购操作",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754548.shtml",
+          "zh": true,
+          "published_at": "2026-12-25T01:39:32Z"
+        },
+        {
+          "name": "第一财经",
+          "title": "央行今日开展180亿元隔夜逆回购操作",
+          "url": "https://www.yicai.com/news/103506324.html",
+          "zh": true,
+          "published_at": "2026-12-25T01:22:45Z"
+        },
+        {
+          "name": "新浪财经·7x24",
+          "title": "央行进行 180 亿元人民币隔夜逆回购操作 操作利率 1.25%",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfiepr7140985.d.html",
+          "zh": true,
+          "published_at": "2026-12-25T01:22:09Z"
+        },
+        {
+          "name": "东方财富·7x24",
+          "title": "央行今日进行180亿元人民币隔夜逆回购操作",
+          "url": "https://finance.eastmoney.com/a/202612253964172918.html",
+          "zh": true,
+          "published_at": "2026-12-25T01:21:58Z"
+        }
+      ],
+      "first_published_at": "2026-12-25T01:21:58Z",
+      "published_at": "2026-12-25T01:39:32Z",
+      "sources_unique": 5,
+      "scores": {
+        "importance": 34.7,
+        "importance_china": 66.3,
+        "china_investor": 3.14,
+        "impact": 2.68,
+        "materiality": 3.55,
+        "durability": 1.48,
+        "market": 2.55,
+        "heat": 51.2,
+        "heat_delta_pct": -21.8,
+        "heat_trend": "down"
+      },
+      "tier": "brief",
+      "first_seen": "2026-12-25T08:00:44Z",
+      "id": 27,
+      "event_key": "2026-12-25T08:00:44Z#28",
+      "status": "ongoing",
+      "severity": "normal"
+    }
+  ],
+  "threads": [
+    {
+      "id": "us-china-trade-truce",
+      "name": "中美休战与芯片",
+      "note": "12月24日中美确认休战延长至2027年7月10日；中方12月25日敦促美方勿使芯片出口管制法案生效并警告反制，特朗普则表示将签署该法案、不行使否决权。",
+      "story_ids": [
+        0,
+        7,
+        8
+      ],
+      "history": [
+        {
+          "edition": "2026-12-25-16",
+          "note": "12月24日中国商务部确认吉隆坡经贸安排延期半年，美方随后宣布休战延长至2027年7月10日；媒体指美芯片禁令实为新瓶装旧酒；特朗普其后表示将签署对华人工智能芯片管制法案，中方警告反制。"
+        },
+        {
+          "edition": "2026-12-25-12",
+          "note": "中美经贸团队12月24日同意将休战延长六个月至2027年7月10日；随后媒体指出国会已通过《2026年出口管制现代化法案》打包三项对华芯片管制；12月25日特朗普称将签署限制中国获取先进人工智能芯片及制造设备的法案，中方警告坚决反制。"
+        },
+        {
+          "edition": "2026-12-25-09",
+          "note": "12月24日商务部宣布《中美吉隆坡经贸磋商联合安排》相关安排延长至2027年7月10日，随后美中同意把贸易休战延长六个月至2027年7月、放松稀土出口限制；美国会近日打包通过三项对华芯片管制法案，特朗普表示将签署限制中国获取先进人工智能芯片及制造设备的法案，北京警告将采取反制。"
+        },
+        {
+          "edition": "2026-12-25-06",
+          "note": "美国参众两院此前通过《2026年出口管制现代化法案》，整合人工智能监管、芯片安全等条款并加强先进芯片出口国会监管；12月24日商务部宣布将《中美吉隆坡经贸磋商联合安排》相关安排延长至2027年7月10日；随后美方称美中同意把贸易休战再延长六个月至7月；特朗普表示将签署限制中国获取先进人工智能芯片的法案，北京警告将采取反制措施。"
+        },
+        {
+          "edition": "2026-12-25-00",
+          "note": "美国会参众两院先后通过《2026年出口管制现代化法案》，强化先进芯片出口的国会监管并推动盟友协同管制；美方12月23日宣布美中同意把贸易休战再延长六个月至明年7月；12月24日商务部宣布将《中美吉隆坡经贸磋商联合安排》相关安排由2027年1月10日延长至2027年7月10日。"
+        },
+        {
+          "edition": "2026-12-24-21",
+          "note": "美两院通过《2026年出口管制现代化法案》；中美休战提振节前股市情绪，标普500（北京时间12月24日05:00收盘）涨0.82%、纳指涨1.14%；随后拟将对华芯片销售限制扩至盟友的法案待特朗普签署，而美中同意把贸易休战再延长六个月至明年7月。"
+        }
+      ]
+    },
+    {
+      "id": "japan-fiscal-defense",
+      "name": "日本财政与防卫",
+      "note": "日本内阁12月25日批准2027财年151.7万亿日元创纪录预算；其中防卫费13.3891万亿日元创新高、较本财年增长近五成；随后政府宣布2027至2031财年驻日美军经费约1.66万亿日元，比上一个五年增逾五成。",
+      "story_ids": [
+        1,
+        3,
+        5
+      ],
+      "history": []
+    },
+    {
+      "id": "russia-ukraine",
+      "name": "俄乌停火与军援",
+      "note": "俄乌48小时圣诞停火大体维持，教宗呼吁圣诞和平；特朗普表示将通过北约向乌提供爱国者拦截弹、费用由北约承担；芬兰称击落的飞行物很可能是俄导弹；随后乌克兰与欧盟提议将停火延长两周，克宫称未收到提案。",
+      "story_ids": [
+        4,
+        9,
+        10,
+        13
+      ],
+      "history": [
+        {
+          "edition": "2026-12-25-16",
+          "note": "12月24日特朗普表示经北约向乌提供爱国者拦截弹；教宗同日在圣诞夜弥撒呼吁世界和平；普京称停火存在轻微违反、乌总统任期仅五年不可延长；美国斡旋的48小时圣诞停火仍现零星违反。"
+        },
+        {
+          "edition": "2026-12-25-12",
+          "note": "太空探索技术公司证实10月对乌星链限速；随后泽连斯基提出第三阶段停火结束后不再重启战事；特朗普表示经北约向乌提供爱国者拦截弹；美斡旋的48小时圣诞停火已于12月24日生效，协议安排三轮48小时停火。"
+        },
+        {
+          "edition": "2026-12-25-09",
+          "note": "SpaceX于12月24日表示，因乌克兰方面存在未经授权的无人机用途，已于10月对乌克兰星链卫星互联网实施速度限制，称相关使用违反和平用途条款。俄乌自12月24日起进入为期48小时的圣诞停火。泽连斯基12月24日表示，已提出在第三阶段停火结束后不再重启战事，并称大部分前线仍保持平静，但已记录到俄方违反停火协议的情况，将请求美国确保与俄方进行适当沟通；普京称停火协议整体上得到遵守、轻微违规并不严重，但表示尚未收到延长停火的提议。"
+        },
+        {
+          "edition": "2026-12-25-06",
+          "note": "芬兰12月24日通报在领空击落一个疑似无人机或导弹的飞行物；SpaceX公开确认2026年10月对乌克兰使用的星链及星盾服务施加速度限制，称线路被广泛用于未经授权的无人机作战；由特朗普斡旋的48小时圣诞停火随后于12月24日生效，停火生效前俄军导弹与无人机袭击造成至少20人死亡；停火期间俄乌互指违反停火，泽连斯基提出两周圣诞停火方案，乌方及盟友呼吁延长至1月。"
+        },
+        {
+          "edition": "2026-12-25-00",
+          "note": "芬兰12月23日通报在领空击落一个疑似无人机或导弹的飞行物；SpaceX随后公开确认10月对乌克兰使用的星链服务施加限速，称线路被广泛用于未经授权无人机作战；由特朗普斡旋的48小时圣诞停火于12月23日深夜生效，泽连斯基呼吁延长为不间断的节日停火。"
+        },
+        {
+          "edition": "2026-12-24-21",
+          "note": "芬兰12月23日在东部边境领空击落不明飞行物；SpaceX承认10月中旬对乌星链限速；停火开始执行后泽连斯基呼吁延长至两周，SpaceX再度确认限速涉及无人机作战。"
+        }
+      ]
+    },
+    {
+      "id": "a-share-selloff",
+      "name": "股市与资金面",
+      "note": "12月25日央行开展180亿元隔夜逆回购、当日净回笼405亿元；工行、农行合计募资2600亿元定增落地；当日A股收盘上证跌0.73%、创业板指跌2.18%，科创50ETF广发成交近90亿元创历史天量；宽基指数ETF自9月28日以来累计净流入突破1万亿元；证监会随后就加强评级机构备案管理征求意见，拟建立动态退出机制。",
+      "story_ids": [
+        21,
+        23,
+        25,
+        26,
+        27
+      ],
+      "history": [
+        {
+          "edition": "2026-12-25-16",
+          "note": "12月25日央行开展180亿元隔夜逆回购、净回笼405亿元；北京时间12月25日15:00收盘，沪深股市震荡收跌，创业板指跌2.18%，广发科创50指数基金成交近90亿元创历史天量。"
+        },
+        {
+          "edition": "2026-12-25-12",
+          "note": "12月24日，潘功胜与吴清举行会谈，提出优化中央汇金类“平准基金”功能、完善资本市场稳市机制；北京时间12月25日12:00盘中，创业板指跌1.52%。"
+        },
+        {
+          "edition": "2026-12-24-12",
+          "note": "北京时间12月24日12:00盘中，上证指数下跌0.1%至3574.93点。"
+        }
+      ]
+    },
+    {
+      "id": "china-domestic-demand",
+      "name": "财政加力与稳投资",
+      "note": "七部门12月24日推出30项举措法治护航民营经济；财政部12月25日表示2027年将加快政府支出进度、提升财政政策效能。",
+      "story_ids": [
+        12,
+        24
+      ],
+      "history": [
+        {
+          "edition": "2026-12-25-16",
+          "note": "中央企业负责人会议12月23日至24日提出2027年“两增一控三提升”；上交所12月24日发布优化不动产投资信托基金发行交易机制通知；全国财政工作会议12月24日至25日定调2027年扩大支出规模、提振居民消费。"
+        },
+        {
+          "edition": "2026-12-25-12",
+          "note": "前11月谈判药医保支付达1321亿元；随后住建部会议明确2027年努力稳住房地产市场、推动发展新模式基础制度平稳落地；上交所优化不动产投资信托基金发行交易机制；全国财政工作会议定调2027年财政政策更加积极有效，提振居民消费和民间投资。"
+        },
+        {
+          "edition": "2026-12-25-09",
+          "note": "全国住房城乡建设工作会议12月23日至24日在北京召开，明确2027年推动房地产发展新模式基础制度平稳落地、努力稳住房地产市场并完善住房保障体系；上交所随后发布通知，围绕资产评估、发行定价、询价配售、二级交易优化不动产投资信托基金发行交易机制。"
+        },
+        {
+          "edition": "2026-12-25-06",
+          "note": "全国住房城乡建设工作会议12月23日至24日在北京召开，部署有力有序推进现房销售、加快城市更新与智能建造；上交所随后发布通知，围绕资产评估、发行定价、询价配售、二级交易等优化不动产投资信托基金发行交易机制。"
+        },
+        {
+          "edition": "2026-12-24-21",
+          "note": "上交所优化不动产投资信托基金发行交易机制，鼓励长期投资者参与网下询价；随后全国住房城乡建设工作会议部署有力有序推进现房销售、加快发展智能建造。"
+        },
+        {
+          "edition": "2026-12-24-18",
+          "note": "国家发展改革委将数字家庭列入标志性重大应用场景清单，在深圳、青岛、宁波、合肥、东莞、金华6城先行落地；随后全国住房城乡建设工作会议部署有力有序推进现房销售、加快发展智能建造。"
+        }
+      ]
+    },
+    {
+      "id": "turkey-s400",
+      "name": "土耳其防空转向",
+      "note": "土耳其国防部12月24日称已启动放弃俄制S-400进程，称移交完成后有望为美方解除制裁、消除其采购F-35的法律障碍。",
+      "story_ids": [
+        6
+      ],
+      "history": [
+        {
+          "edition": "2026-12-25-16",
+          "note": "土耳其国防部12月24日称已启动放弃俄制S-400进程；随后消息人士称土耳其即将向印尼转让数套S-400，为恢复采购F-35铺路。"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "quakes": [
+      {
+        "lat": 5.6923,
+        "lng": 126.344,
+        "mag": 5.3,
+        "place": "76 km SSE of Pondaguitan, Philippines",
+        "place_zh": "菲律宾蓬达吉坦东南偏南76公里",
+        "time": "2026-12-24T14:37:12.397000Z",
+        "depth": 114.9
+      },
+      {
+        "lat": -2.1893,
+        "lng": 98.8987,
+        "mag": 5.2,
+        "place": "78 km WSW of Tuapejat, Indonesia",
+        "place_zh": "印度尼西亚图阿佩贾特西南偏西78公里",
+        "time": "2026-12-24T14:22:39.831000Z",
+        "depth": 10
+      },
+      {
+        "lat": -8.9773,
+        "lng": 158.1527,
+        "mag": 5.1,
+        "place": "173 km ESE of Gizo, Solomon Islands",
+        "place_zh": "所罗门群岛吉佐东南偏东173公里",
+        "time": "2026-12-25T09:16:36.739000Z",
+        "depth": 10
+      },
+      {
+        "lat": -5.5214,
+        "lng": 152.1982,
+        "mag": 5.1,
+        "place": "130 km S of Kokopo, Papua New Guinea",
+        "place_zh": "巴布亚新几内亚科科波以南130公里",
+        "time": "2026-12-24T16:59:57.192000Z",
+        "depth": 10
+      },
+      {
+        "lat": -56.0527,
+        "lng": -27.7758,
+        "mag": 5,
+        "place": "South Sandwich Islands region",
+        "place_zh": "南桑威奇群岛地区",
+        "time": "2026-12-25T11:45:56.417000Z",
+        "depth": 114.6
+      },
+      {
+        "lat": -31.2808,
+        "lng": 58.4175,
+        "mag": 5,
+        "place": "Southwest Indian Ridge",
+        "place_zh": "西南印度洋海岭",
+        "time": "2026-12-24T17:35:11.036000Z",
+        "depth": 10
+      },
+      {
+        "lat": 32.3667,
+        "lng": 76.39,
+        "mag": 5,
+        "place": "17 km NNE of Dharamsala, India",
+        "place_zh": "印度达兰萨拉东北偏北17公里",
+        "time": "2026-12-24T16:23:53.844000Z",
+        "depth": 10
+      },
+      {
+        "lat": -27.0567,
+        "lng": 26.5181,
+        "mag": 4.8,
+        "place": "17 km WSW of Orkney, South Africa",
+        "place_zh": "南非奥克尼西南偏西17公里",
+        "time": "2026-12-25T02:47:09.136000Z",
+        "depth": 10
+      },
+      {
+        "lat": 35.4465,
+        "lng": 139.4503,
+        "mag": 4.8,
+        "place": "2 km S of Yamato, Japan",
+        "place_zh": "日本大和以南2公里",
+        "time": "2026-12-24T23:00:23.005000Z",
+        "depth": 106.9
+      },
+      {
+        "lat": -21.6658,
+        "lng": -66.6767,
+        "mag": 4.5,
+        "place": "93 km SSW of Atocha, Bolivia",
+        "place_zh": "玻利维亚阿托查西南偏南93公里",
+        "time": "2026-12-25T03:29:13.181000Z",
+        "depth": 236.4
+      },
+      {
+        "lat": -49.758,
+        "lng": 125.5391,
+        "mag": 4.5,
+        "place": "western Indian-Antarctic Ridge",
+        "place_zh": "印度洋-南极海岭西部",
+        "time": "2026-12-24T15:25:17.666000Z",
+        "depth": 10
+      },
+      {
+        "lat": -35.4832,
+        "lng": -71.3057,
+        "mag": 4.5,
+        "place": "17 km ENE of San Clemente, Chile",
+        "place_zh": "智利圣克莱门特东北偏东17公里",
+        "time": "2026-12-24T14:41:51.035000Z",
+        "depth": 93.2
+      }
+    ],
+    "chokepoints": [
+      {
+        "name": "Suez Canal",
+        "name_zh": "苏伊士运河",
+        "lat": 30.59334599,
+        "lng": 32.43688221,
+        "week": 43,
+        "base": 44.5,
+        "tanker": 14.3,
+        "container": 14.9,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Panama Canal",
+        "name_zh": "巴拿马运河",
+        "lat": 9.120512367,
+        "lng": -79.76723825,
+        "week": 27.6,
+        "base": 27.7,
+        "tanker": 12.6,
+        "container": 8,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Bosporus Strait",
+        "name_zh": "博斯普鲁斯海峡",
+        "lat": 41.16928167,
+        "lng": 29.09150126,
+        "week": 51.9,
+        "base": 44.4,
+        "tanker": 15.7,
+        "container": 5.4,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Bab el-Mandeb Strait",
+        "name_zh": "曼德海峡",
+        "lat": 12.78859715,
+        "lng": 43.34954476,
+        "week": 28.6,
+        "base": 27.2,
+        "tanker": 6.7,
+        "container": 5,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Malacca Strait",
+        "name_zh": "马六甲海峡",
+        "lat": 1.516954817,
+        "lng": 102.6651061,
+        "week": 213.1,
+        "base": 220.7,
+        "tanker": 71.9,
+        "container": 61.7,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Strait of Hormuz",
+        "name_zh": "霍尔木兹海峡",
+        "lat": 26.29685349,
+        "lng": 56.85984844,
+        "week": 3.7,
+        "base": 2.7,
+        "tanker": 0.6,
+        "container": 0.6,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Cape of Good Hope",
+        "name_zh": "好望角",
+        "lat": -34.92728556,
+        "lng": 20.88273666,
+        "week": 72.3,
+        "base": 70.4,
+        "tanker": 13.9,
+        "container": 12,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Gibraltar Strait",
+        "name_zh": "直布罗陀海峡",
+        "lat": 35.94227416,
+        "lng": -5.754895722,
+        "week": 109.9,
+        "base": 132.5,
+        "tanker": 34.4,
+        "container": 26.4,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Dover Strait",
+        "name_zh": "多佛尔海峡",
+        "lat": 51.03022414,
+        "lng": 1.505839717,
+        "week": 157.9,
+        "base": 166.2,
+        "tanker": 51.3,
+        "container": 35.1,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Oresund Strait",
+        "name_zh": "厄勒海峡",
+        "lat": 55.50784043,
+        "lng": 12.85079477,
+        "week": 38.7,
+        "base": 40.5,
+        "tanker": 10,
+        "container": 4.6,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Taiwan Strait",
+        "name_zh": "台湾海峡",
+        "lat": 24.72350972,
+        "lng": 119.8313644,
+        "week": 205.4,
+        "base": 222.2,
+        "tanker": 43.1,
+        "container": 79.1,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Korea Strait",
+        "name_zh": "朝鲜海峡",
+        "lat": 34.13076811,
+        "lng": 129.209206,
+        "week": 190.1,
+        "base": 191.3,
+        "tanker": 52.7,
+        "container": 49.4,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Tsugaru Strait",
+        "name_zh": "津轻海峡",
+        "lat": 41.32803599,
+        "lng": 140.3532743,
+        "week": 29.4,
+        "base": 31.6,
+        "tanker": 10.3,
+        "container": 5.6,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Luzon Strait",
+        "name_zh": "吕宋海峡",
+        "lat": 20.488890710794,
+        "lng": 121.352295045579,
+        "week": 98.6,
+        "base": 100.2,
+        "tanker": 34.9,
+        "container": 13.1,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Lombok Strait",
+        "name_zh": "龙目海峡",
+        "lat": -8.41914514129252,
+        "lng": 115.801433044024,
+        "week": 36.9,
+        "base": 38.4,
+        "tanker": 6.4,
+        "container": 0.3,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Ombai Strait",
+        "name_zh": "翁拜海峡",
+        "lat": -8.39854120024364,
+        "lng": 125.090981399512,
+        "week": 6.7,
+        "base": 8.4,
+        "tanker": 3,
+        "container": 0.4,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Bohai Strait",
+        "name_zh": "渤海海峡",
+        "lat": 38.373044249766,
+        "lng": 120.900049176636,
+        "week": 156.3,
+        "base": 153.4,
+        "tanker": 38.4,
+        "container": 17.7,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Torres Strait",
+        "name_zh": "托雷斯海峡",
+        "lat": -9.86253413199954,
+        "lng": 142.247528743501,
+        "week": 6.6,
+        "base": 8.6,
+        "tanker": 1.7,
+        "container": 0.6,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Sunda Strait",
+        "name_zh": "巽他海峡",
+        "lat": -5.96684057041462,
+        "lng": 105.775219888066,
+        "week": 33.9,
+        "base": 32,
+        "tanker": 12.4,
+        "container": 4.3,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Makassar Strait",
+        "name_zh": "望加锡海峡",
+        "lat": 0.352280586988657,
+        "lng": 119.257065444388,
+        "week": 57,
+        "base": 54,
+        "tanker": 7.6,
+        "container": 2.4,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Magellan Strait",
+        "name_zh": "麦哲伦海峡",
+        "lat": -52.6403396677892,
+        "lng": -69.5948324606974,
+        "week": 3.6,
+        "base": 3.9,
+        "tanker": 0.9,
+        "container": 0.4,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Yucatan Channel",
+        "name_zh": "尤卡坦海峡",
+        "lat": 21.8152541926988,
+        "lng": -85.6472792223515,
+        "week": 48.6,
+        "base": 49,
+        "tanker": 27.1,
+        "container": 8.3,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Windward Passage",
+        "name_zh": "向风海峡",
+        "lat": 19.9861871932071,
+        "lng": -73.6975398964955,
+        "week": 15.7,
+        "base": 14.4,
+        "tanker": 1.6,
+        "container": 8.3,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Mona Passage",
+        "name_zh": "莫纳海峡",
+        "lat": 18.4487355684237,
+        "lng": -67.7113544869163,
+        "week": 8.3,
+        "base": 11.6,
+        "tanker": 2,
+        "container": 2.7,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Balabac Strait",
+        "name_zh": "巴拉巴克海峡",
+        "lat": 7.413614993177675,
+        "lng": 117.11462168266297,
+        "week": 14,
+        "base": 12.9,
+        "tanker": 4.4,
+        "container": 1,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Bering Strait",
+        "name_zh": "白令海峡",
+        "lat": 65.96648859155934,
+        "lng": -165.54982861145731,
+        "week": 0.1,
+        "base": 0.5,
+        "tanker": 0,
+        "container": 0.1,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Mindoro Strait",
+        "name_zh": "民都洛海峡",
+        "lat": 12.468315371959248,
+        "lng": 120.40342787801248,
+        "week": 55.6,
+        "base": 53.9,
+        "tanker": 5.3,
+        "container": 3.3,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      },
+      {
+        "name": "Kerch Strait",
+        "name_zh": "刻赤海峡",
+        "lat": 45.26676309041701,
+        "lng": 36.54390169965004,
+        "week": 1,
+        "base": 0.3,
+        "tanker": 0.7,
+        "container": 0.1,
+        "asof": "2026-12-20",
+        "lag_days": 5
+      }
+    ],
+    "fx": {
+      "from": "2026-12-16",
+      "to": "2026-12-24",
+      "rate": {
+        "AUD": 1.5345,
+        "BRL": 5.6492,
+        "CAD": 1.4364,
+        "CHF": 0.8648,
+        "CNY": 6.6791,
+        "CZK": 22.901,
+        "DKK": 6.9891,
+        "EUR": 0.93502,
+        "GBP": 0.78278,
+        "HKD": 7.8378,
+        "HUF": 341.82,
+        "IDR": 18429,
+        "ILS": 3.3028,
+        "INR": 92.89,
+        "ISK": 126.98,
+        "JPY": 161.95,
+        "KRW": 1334.75,
+        "MXN": 19.9364,
+        "MYR": 4.159,
+        "NOK": 9.971,
+        "NZD": 1.8565,
+        "PHP": 64.105,
+        "PLN": 4.1368,
+        "RON": 5.0013,
+        "SEK": 10.5077,
+        "SGD": 1.2991,
+        "THB": 33.91,
+        "TRY": 51.604,
+        "ZAR": 17.7504
+      },
+      "cny_rates": {
+        "USD": 6.6791,
+        "EUR": 7.1433,
+        "HKD": 0.8522,
+        "GBP": 8.5325,
+        "JPY100": 4.1242
+      },
+      "change": {
+        "AUD": 1.81,
+        "BRL": 1.85,
+        "CAD": 0.56,
+        "CHF": 0.75,
+        "CNY": 0.49,
+        "CZK": 0.02,
+        "DKK": -0.07,
+        "EUR": -0.08,
+        "GBP": 0.11,
+        "HKD": -0.04,
+        "HUF": 0.44,
+        "IDR": -0.09,
+        "ILS": 2.3,
+        "INR": -0.85,
+        "ISK": 0.5,
+        "JPY": 0.04,
+        "KRW": 1.25,
+        "MXN": -0.36,
+        "MYR": 0.53,
+        "NOK": 1.53,
+        "NZD": 0.94,
+        "PHP": -0.11,
+        "PLN": 0.91,
+        "RON": -0.12,
+        "SEK": 1.08,
+        "SGD": 0.28,
+        "THB": 0.24,
+        "TRY": -0.62,
+        "ZAR": -0.43
+      },
+      "usd": [
+        {
+          "code": "CNY",
+          "name": "在岸人民币",
+          "unit": "元",
+          "rate": 6.681,
+          "change_pct": 0.04,
+          "date": "2026-12-25"
+        },
+        {
+          "code": "CNH",
+          "name": "离岸人民币",
+          "unit": "元",
+          "rate": 6.6842,
+          "change_pct": 0.07,
+          "date": "2026-12-25"
+        },
+        {
+          "code": "JPY",
+          "name": "日元",
+          "unit": "日元",
+          "rate": 161.87,
+          "change_pct": -0.04,
+          "date": "2026-12-25"
+        },
+        {
+          "code": "EUR",
+          "name": "欧元",
+          "unit": "欧元",
+          "rate": 0.9349,
+          "change_pct": 0.07,
+          "date": "2026-12-25"
+        },
+        {
+          "code": "GBP",
+          "name": "英镑",
+          "unit": "英镑",
+          "rate": 0.7813,
+          "change_pct": -0.07,
+          "date": "2026-12-25"
+        },
+        {
+          "code": "HKD",
+          "name": "港币",
+          "unit": "港元",
+          "rate": 7.8377,
+          "change_pct": 0,
+          "date": "2026-12-25"
+        },
+        {
+          "code": "KRW",
+          "name": "韩元",
+          "unit": "韩元",
+          "rate": 1342.15,
+          "change_pct": 0.65,
+          "date": "2026-12-25"
+        }
+      ],
+      "cny": [
+        {
+          "code": "USD",
+          "name": "美元",
+          "per": 1,
+          "rate": 6.681,
+          "change_pct": 0.04
+        },
+        {
+          "code": "EUR",
+          "name": "欧元",
+          "per": 1,
+          "rate": 7.1462,
+          "change_pct": -0.03
+        },
+        {
+          "code": "JPY",
+          "name": "日元",
+          "per": 100,
+          "rate": 4.13,
+          "change_pct": 0.08
+        },
+        {
+          "code": "GBP",
+          "name": "英镑",
+          "per": 1,
+          "rate": 8.5511,
+          "change_pct": 0.11
+        },
+        {
+          "code": "HKD",
+          "name": "港币",
+          "per": 1,
+          "rate": 0.8524,
+          "change_pct": 0.04
+        },
+        {
+          "code": "KRW",
+          "name": "韩元",
+          "per": 100,
+          "rate": 0.5,
+          "change_pct": -0.61
+        }
+      ],
+      "pairs": [
+        {
+          "pair": "EUR/USD",
+          "name": "欧元兑美元",
+          "rate": 1.0696,
+          "change_pct": -0.07
+        },
+        {
+          "pair": "GBP/USD",
+          "name": "英镑兑美元",
+          "rate": 1.2799,
+          "change_pct": 0.07
+        },
+        {
+          "pair": "USD/JPY",
+          "name": "美元兑日元",
+          "rate": 161.87,
+          "change_pct": -0.04
+        },
+        {
+          "pair": "USD/CNY",
+          "name": "美元兑人民币",
+          "rate": 6.681,
+          "change_pct": 0.04
+        }
+      ],
+      "asof": "2026-12-25T13:00:17Z"
+    },
+    "markets": {
+      "asof": "2026-12-25T13:00:17Z",
+      "commodities": [
+        {
+          "id": "brent",
+          "name": "布伦特原油",
+          "price": 87.908,
+          "unit": "美元/桶",
+          "change_pct": -0.61,
+          "trade_date": "2026-12-25",
+          "bj_time": "2026-12-25 03:00",
+          "session": "close",
+          "prev_close": 88.45,
+          "instrument": "期货",
+          "venue": "ICE"
+        },
+        {
+          "id": "wti",
+          "name": "WTI原油",
+          "price": 80.599,
+          "unit": "美元/桶",
+          "change_pct": -0.85,
+          "trade_date": "2026-12-25",
+          "bj_time": "2026-12-25 02:44",
+          "session": "close",
+          "prev_close": 81.29,
+          "instrument": "期货",
+          "venue": "NYMEX"
+        },
+        {
+          "id": "gold",
+          "name": "黄金",
+          "price": 3653.849,
+          "unit": "美元/盎司",
+          "change_pct": 0.97,
+          "trade_date": "2026-12-25",
+          "bj_time": "2026-12-25 02:44",
+          "session": "close",
+          "prev_close": 3618.6,
+          "instrument": "期货",
+          "venue": "COMEX"
+        },
+        {
+          "id": "gold_cny",
+          "name": "上海黄金",
+          "price": 781.52,
+          "unit": "元/克",
+          "change_pct": -0.09,
+          "trade_date": "2026-12-25",
+          "bj_time": "2026-12-25 20:59",
+          "session": "intraday",
+          "prev_close": 782.25,
+          "instrument": "现货",
+          "venue": "上金所 Au99.99"
+        },
+        {
+          "id": "silver",
+          "name": "白银",
+          "price": 42.83,
+          "unit": "美元/盎司",
+          "change_pct": 2.45,
+          "trade_date": "2026-12-25",
+          "bj_time": "2026-12-25 02:44",
+          "session": "close",
+          "prev_close": 41.807,
+          "instrument": "期货",
+          "venue": "COMEX"
+        },
+        {
+          "id": "natgas",
+          "name": "美国天然气 (Henry Hub)",
+          "price": 2.338,
+          "unit": "美元/百万英热",
+          "change_pct": -1.35,
+          "trade_date": "2026-12-25",
+          "bj_time": "2026-12-25 02:44",
+          "session": "close",
+          "prev_close": 2.37,
+          "instrument": "期货",
+          "venue": "NYMEX"
+        },
+        {
+          "id": "copper",
+          "name": "伦铜",
+          "price": 12000.81,
+          "unit": "美元/吨",
+          "change_pct": -0.5,
+          "trade_date": "2026-12-25",
+          "bj_time": "2026-12-25 02:59",
+          "session": "close",
+          "prev_close": 12061,
+          "instrument": "期货",
+          "venue": "LME"
+        }
+      ],
+      "indices": [
+        {
+          "id": "spx",
+          "name": "标普500",
+          "region": "americas",
+          "iso": "USA",
+          "price": 7430.93,
+          "change_pct": 0.71,
+          "trade_date": "2026-12-24",
+          "session": "close",
+          "bj_time": "2026-12-25 05:00"
+        },
+        {
+          "id": "ndx",
+          "name": "纳斯达克",
+          "region": "americas",
+          "iso": "USA",
+          "price": 25187.15,
+          "change_pct": 0.63,
+          "trade_date": "2026-12-24",
+          "session": "close",
+          "bj_time": "2026-12-25 05:00"
+        },
+        {
+          "id": "dji",
+          "name": "道琼斯",
+          "region": "americas",
+          "iso": "USA",
+          "price": 50539.15,
+          "change_pct": 0.86,
+          "trade_date": "2026-12-24",
+          "session": "close",
+          "bj_time": "2026-12-25 05:00"
+        },
+        {
+          "id": "sse",
+          "name": "上证指数",
+          "region": "asia",
+          "iso": "CHN",
+          "price": 3557.74,
+          "change_pct": -0.73,
+          "trade_date": "2026-12-25",
+          "session": "close",
+          "bj_time": "2026-12-25 15:00"
+        },
+        {
+          "id": "hsi",
+          "name": "恒生指数",
+          "region": "asia",
+          "iso": "HKG",
+          "price": 22697.41,
+          "change_pct": 0.46,
+          "trade_date": "2026-12-25",
+          "session": "close",
+          "bj_time": "2026-12-25 16:00"
+        },
+        {
+          "id": "n225",
+          "name": "日经225",
+          "region": "asia",
+          "iso": "JPN",
+          "price": 60244.82,
+          "change_pct": -0.61,
+          "trade_date": "2026-12-25",
+          "session": "close",
+          "bj_time": "2026-12-25 14:30"
+        }
+      ],
+      "crypto": [
+        {
+          "id": "btc",
+          "name": "比特币",
+          "price": 50265,
+          "change_pct": 3.72,
+          "unit": "美元"
+        }
+      ],
+      "dxy": {
+        "name": "美元指数",
+        "price": 106.12,
+        "change_pct": 0,
+        "bj_time": "2026-12-25 21:00",
+        "prev_close": 106.1171,
+        "source": "新浪 DINIW"
+      },
+      "world": [
+        {
+          "iso": "CHN",
+          "label": "中",
+          "name": "上证指数",
+          "price": 3557.74,
+          "change_pct": -0.73,
+          "time": "2026-12-25T15:35:57+08:00",
+          "trade_date": "2026-12-25",
+          "session": "close",
+          "bj_time": "2026-12-25 15:00"
+        },
+        {
+          "iso": "HKG",
+          "label": "港",
+          "name": "恒生指数",
+          "price": 22697.41,
+          "change_pct": 0.46,
+          "time": null,
+          "trade_date": "2026-12-25",
+          "session": "close",
+          "bj_time": "2026-12-25 16:00"
+        },
+        {
+          "iso": "USA",
+          "label": "美",
+          "name": "标普500",
+          "price": 7430.93,
+          "change_pct": 0.71,
+          "time": "2026-12-25T02:19:46+08:00",
+          "trade_date": "2026-12-24",
+          "session": "close",
+          "bj_time": "2026-12-25 05:00",
+          "extra": [
+            {
+              "name": "纳斯达克",
+              "price": 25187.15,
+              "change_pct": 0.63,
+              "time": "2026-12-25T06:00:30+08:00",
+              "trade_date": "2026-12-24",
+              "session": "close",
+              "bj_time": "2026-12-25 05:00"
+            },
+            {
+              "name": "道琼斯",
+              "price": 50539.15,
+              "change_pct": 0.86,
+              "time": "2026-12-25T02:19:46+08:00",
+              "trade_date": "2026-12-24",
+              "session": "close",
+              "bj_time": "2026-12-25 05:00"
+            }
+          ]
+        },
+        {
+          "iso": "JPN",
+          "label": "日",
+          "name": "日经225",
+          "price": 60244.82,
+          "change_pct": -0.61,
+          "time": "2026-12-25T14:30:01+08:00",
+          "trade_date": "2026-12-25",
+          "session": "close",
+          "bj_time": "2026-12-25 14:30"
+        },
+        {
+          "iso": "KOR",
+          "label": "韩",
+          "name": "韩国KOSPI",
+          "price": 5246.43,
+          "change_pct": 0.44,
+          "time": "2026-12-24T21:26:42+08:00",
+          "trade_date": "2026-12-24",
+          "session": "close",
+          "bj_time": "2026-12-24 14:30"
+        },
+        {
+          "iso": "IND",
+          "label": "印",
+          "name": "印度SENSEX",
+          "price": 82179.2,
+          "change_pct": -0.95,
+          "time": "2026-12-24T18:12:00+08:00",
+          "trade_date": "2026-12-24",
+          "session": "close",
+          "bj_time": "2026-12-24 18:00"
+        },
+        {
+          "iso": "AUS",
+          "label": "澳",
+          "name": "澳洲标普200",
+          "price": 9026.9,
+          "change_pct": 0.65,
+          "time": "2026-12-24T11:10:45+08:00",
+          "trade_date": "2026-12-24",
+          "session": "close",
+          "bj_time": "2026-12-24 13:00"
+        },
+        {
+          "iso": "SGP",
+          "label": "新",
+          "name": "新加坡海峡时报",
+          "price": 4825.71,
+          "change_pct": 0.41,
+          "time": "2026-12-24T12:20:00+08:00",
+          "trade_date": "2026-12-24",
+          "session": "close",
+          "bj_time": "2026-12-24 17:00"
+        },
+        {
+          "iso": "IDN",
+          "label": "印尼",
+          "name": "印尼综合",
+          "price": 5189.21,
+          "change_pct": -0.04,
+          "time": "2026-12-23T17:14:00+08:00",
+          "trade_date": "2026-12-23",
+          "session": "close",
+          "bj_time": "2026-12-23 17:00"
+        },
+        {
+          "iso": "PAK",
+          "label": "巴基",
+          "name": "巴基斯坦KSE100",
+          "price": 167226.66,
+          "change_pct": -0.15,
+          "time": "2026-12-24T18:30:19+08:00",
+          "trade_date": "2026-12-24",
+          "session": "close",
+          "bj_time": "2026-12-24 19:00"
+        },
+        {
+          "iso": "CAN",
+          "label": "加",
+          "name": "加拿大标普TSX",
+          "price": 35460.25,
+          "change_pct": 0.53,
+          "time": "2026-12-25T04:59:00+08:00",
+          "trade_date": "2026-12-24",
+          "session": "close",
+          "bj_time": "2026-12-25 05:00"
+        },
+        {
+          "iso": "ISR",
+          "label": "以",
+          "name": "以色列TA35",
+          "price": 4232.84,
+          "change_pct": -0.82,
+          "time": "2026-12-25T19:44:29+08:00",
+          "trade_date": "2026-12-25",
+          "session": "intraday",
+          "bj_time": "2026-12-25 21:00"
+        }
+      ]
+    },
+    "fed_rates": {
+      "asof": "2026-12-25T13:00:27Z",
+      "source": "polymarket",
+      "source_label": "Polymarket",
+      "dashboard_url": "https://polymarket.com/zh/dashboards/fed-rates",
+      "current": {
+        "low": 4,
+        "high": 4.25,
+        "effr": 4.14,
+        "asof": "2026-12-23",
+        "source": "nyfed"
+      },
+      "next_meeting": {
+        "id": "2027-01",
+        "date": "2027-01-27",
+        "release_at": "2027-01-27T19:00:00Z",
+        "time_bj": "2027-01-28 03:00",
+        "has_sep": false,
+        "volume_usd": 25022308,
+        "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "outcomes": [
+          {
+            "key": "cut_50p",
+            "bp": -50,
+            "label": "降息 ≥50bp",
+            "prob": 0.5,
+            "delta_1d": 0,
+            "range": [
+              3.5,
+              3.75
+            ]
+          },
+          {
+            "key": "cut_25",
+            "bp": -25,
+            "label": "降息 25bp",
+            "prob": 0.4,
+            "delta_1d": 0,
+            "range": [
+              3.75,
+              4
+            ]
+          },
+          {
+            "key": "hold",
+            "bp": 0,
+            "label": "维持不变",
+            "prob": 10.4,
+            "delta_1d": -1,
+            "range": [
+              4,
+              4.25
+            ]
+          },
+          {
+            "key": "hike_25",
+            "bp": 25,
+            "label": "加息 25bp",
+            "prob": 87.9,
+            "delta_1d": 0,
+            "range": [
+              4.25,
+              4.5
+            ]
+          },
+          {
+            "key": "hike_50p",
+            "bp": 50,
+            "label": "加息 ≥50bp",
+            "prob": 0.8,
+            "delta_1d": -0.1,
+            "range": [
+              4.5,
+              4.75
+            ]
+          }
+        ],
+        "consensus": {
+          "key": "hike_25",
+          "bp": 25,
+          "label": "加息 25bp",
+          "prob": 87.9,
+          "delta_1d": 0,
+          "target_low": 4.25,
+          "target_high": 4.5
+        },
+        "scenarios": {
+          "hawkish": {
+            "prob": 0.8,
+            "label": "加息 ≥50bp",
+            "target_note": "升至 4.50% 以上"
+          },
+          "dovish": {
+            "prob": 11.3,
+            "label": "维持不变或降息",
+            "target_note": "维持 4.00%–4.25% 或更低"
+          }
+        },
+        "kalshi_consensus": {
+          "key": "hike_25",
+          "label": "加息 25bp",
+          "prob": 86.2
+        }
+      },
+      "meetings": [
+        {
+          "id": "2027-01",
+          "date": "2027-01-27",
+          "release_at": "2027-01-27T19:00:00Z",
+          "time_bj": "2027-01-28 03:00",
+          "has_sep": false,
+          "consensus_key": "hike_25",
+          "consensus_label": "加息 25bp",
+          "consensus_prob": 87.9,
+          "hike_prob": 88.7,
+          "hold_prob": 10.4,
+          "cut_prob": 0.9,
+          "delta_1d": 0
+        },
+        {
+          "id": "2027-03",
+          "date": "2027-03-17",
+          "release_at": "2027-03-17T18:00:00Z",
+          "time_bj": "2027-03-18 02:00",
+          "has_sep": true,
+          "consensus_key": "hike_25",
+          "consensus_label": "加息 25bp",
+          "consensus_prob": 61.9,
+          "hike_prob": 62.7,
+          "hold_prob": 33.2,
+          "cut_prob": 4.1,
+          "delta_1d": 0
+        },
+        {
+          "id": "2027-04",
+          "date": "2027-04-28",
+          "release_at": "2027-04-28T18:00:00Z",
+          "time_bj": "2027-04-29 02:00",
+          "has_sep": false,
+          "consensus_key": "hold",
+          "consensus_label": "维持不变",
+          "consensus_prob": 63.8,
+          "hike_prob": 26.2,
+          "hold_prob": 63.8,
+          "cut_prob": 10,
+          "delta_1d": 0
+        },
+        {
+          "id": "2027-06",
+          "date": "2027-06-09",
+          "release_at": "2027-06-09T18:00:00Z",
+          "time_bj": "2027-06-10 02:00",
+          "has_sep": true,
+          "consensus_key": "hold",
+          "consensus_label": "维持不变",
+          "consensus_prob": 64.3,
+          "hike_prob": 30.1,
+          "hold_prob": 64.3,
+          "cut_prob": 5.6,
+          "delta_1d": 1.5
+        }
+      ],
+      "last_decision": {
+        "id": "2026-12",
+        "date": "2026-12-09",
+        "time_bj": "2026-12-10 03:00",
+        "actual_key": "hike_25",
+        "actual_bp": 25,
+        "actual_label": "加息 25bp",
+        "expected_key": "hike_25",
+        "expected_bp": 25,
+        "expected_label": "加息 25bp",
+        "expected_prob": 98,
+        "surprise": "inline",
+        "surprise_zh": "符合预期",
+        "source": "kalshi"
+      },
+      "dot_plot": {
+        "meeting_date": "2026-12-09",
+        "label": "2026年12月",
+        "prev_label": "9月",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+        "participants": 18,
+        "columns": [
+          {
+            "key": "2026",
+            "label": "2026",
+            "median": 4.125,
+            "prev_median": 4.1,
+            "dots": [
+              [
+                4.125,
+                18
+              ]
+            ]
+          },
+          {
+            "key": "2027",
+            "label": "2027",
+            "median": 4.625,
+            "prev_median": 4.1,
+            "dots": [
+              [
+                3.625,
+                1
+              ],
+              [
+                4.625,
+                9
+              ],
+              [
+                4.875,
+                8
+              ]
+            ]
+          },
+          {
+            "key": "2028",
+            "label": "2028",
+            "median": 4.125,
+            "prev_median": 3.9,
+            "dots": [
+              [
+                3.625,
+                1
+              ],
+              [
+                3.875,
+                5
+              ],
+              [
+                4.125,
+                5
+              ],
+              [
+                4.375,
+                2
+              ],
+              [
+                4.625,
+                3
+              ],
+              [
+                4.875,
+                1
+              ]
+            ]
+          },
+          {
+            "key": "2029",
+            "label": "2029",
+            "median": 3.625,
+            "prev_median": 3.6,
+            "dots": [
+              [
+                3.125,
+                2
+              ],
+              [
+                3.375,
+                3
+              ],
+              [
+                3.625,
+                4
+              ],
+              [
+                3.875,
+                6
+              ],
+              [
+                4.125,
+                2
+              ]
+            ]
+          },
+          {
+            "key": "longer_run",
+            "label": "长期",
+            "median": 3.438,
+            "prev_median": 3.2,
+            "dots": [
+              [
+                3,
+                3
+              ],
+              [
+                3.125,
+                1
+              ],
+              [
+                3.25,
+                2
+              ],
+              [
+                3.375,
+                3
+              ],
+              [
+                3.5,
+                3
+              ],
+              [
+                3.625,
+                3
+              ],
+              [
+                3.875,
+                2
+              ],
+              [
+                4,
+                1
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "top_world": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    11,
+    12,
+    14,
+    15,
+    16
+  ],
+  "top_china": [
+    0,
+    21,
+    12,
+    15,
+    14,
+    22,
+    4,
+    5,
+    2,
+    18
+  ],
+  "headline_china": "中方敦促美方勿使芯片管制法案生效；宽基指数ETF累计净流入破1万亿元；北京时间12月25日15:00收盘，上证跌0.73%、创业板指跌2.18%。"
+}

@@ -1,3 +1,6 @@
+import type { OperationAudit } from './audit.ts';
+import type { EditionComparison } from './comparison.ts';
+
 export const OPERATIONS = [
   'get_global_brief',
   'get_macro_calendar',
@@ -134,6 +137,7 @@ export interface NormalizedThread {
 }
 
 export interface NormalizedChokepoint {
+  risk?: 'high' | 'watch' | 'normal' | 'unknown';
   name: string;
   nameZh: string | null;
   coordinates: Coordinates | null;
@@ -163,6 +167,7 @@ export interface EditionDelta {
 }
 
 export interface GlobalBriefResult {
+  audit?: OperationAudit;
   operation: 'get_global_brief';
   asof: string | null;
   summary: string;
@@ -183,6 +188,7 @@ export interface GlobalBriefResult {
       deepStories: number | null;
     };
   };
+  comparison?: EditionComparison;
   editionDelta: EditionDelta;
   fiveBigThings: NormalizedStory[];
   topWorldIds: number[];
@@ -221,6 +227,7 @@ export interface MacroRelease {
 }
 
 export interface MacroCalendarResult {
+  audit?: OperationAudit;
   operation: 'get_macro_calendar';
   asof: string | null;
   summary: string;
@@ -261,6 +268,7 @@ export interface EarningsRelease {
 }
 
 export interface EarningsCalendarResult {
+  audit?: OperationAudit;
   operation: 'get_earnings_calendar';
   asof: string | null;
   summary: string;
@@ -327,6 +335,7 @@ export interface MarketSessionBlock {
 }
 
 export interface MarketPulseResult {
+  audit?: OperationAudit;
   operation: 'get_market_pulse';
   asof: string | null;
   summary: string;
@@ -372,6 +381,7 @@ export interface SearchEventHit extends NormalizedStory {
 }
 
 export interface SearchWorldEventsResult {
+  audit?: OperationAudit;
   operation: 'search_world_events';
   asof: string | null;
   summary: string;
@@ -397,26 +407,32 @@ export type OperationResult =
 
 export interface OperationParams {
   get_global_brief: {
+    includeAudit?: boolean;
     editionId?: string;
+    compareTo?: string;
     category?: string;
     region?: string;
     limit?: number;
   };
   get_macro_calendar: {
+    includeAudit?: boolean;
     country?: string;
     impact?: string;
     upcomingOnly?: boolean;
   };
   get_earnings_calendar: {
+    includeAudit?: boolean;
     ticker?: string;
     symbol?: string;
     upcomingOnly?: boolean;
   };
   get_market_pulse: {
+    includeAudit?: boolean;
     includeSpark?: boolean;
     includeSeries?: boolean;
   };
   search_world_events: {
+    includeAudit?: boolean;
     query: string;
     lookbackEditions?: number;
     region?: string;

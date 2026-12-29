@@ -33,6 +33,24 @@ Instead of maintaining scrapers, normalizing multilingual news feeds, merging di
 
 ---
 
+## Interactive verification
+
+Open `GET /playground` on the Standby server. The page uses the same five REST operations as API clients. Only submitting the query form requests intelligence and triggers the existing PPE flow. Switching tabs, filtering the returned waterways by risk, inspecting sources, and copying JSON-RPC or curl examples run locally.
+
+For offline replay with Node 24+, run `npm run playground` and open `http://127.0.0.1:4380/playground`. The loopback server simulates billing and uses a fixed audit clock of `2026-12-25T20:00:00Z`. Its fetch adapter serves only [fixtures](tests/fixtures). The [playground archive](tests/fixtures/playground) contains the two matching index entries and service fields from `world.acity.me/data/editions/2026-12-25-16.json` and `2026-12-25-21.json`. Both contain 28 PortWatch observations. Calendar and fast market data come from the original live-track fixtures. The map uses a local outline derived from the World Today country geometry.
+
+### Optional operation parameters
+
+- Pass `includeAudit: true` to any operation. `audit.checkedAt` fixes the reference time for the response. Each entry in `audit.sources` reports observation time, age and threshold in seconds, status, completeness, counts and issues. Checks use source rows before user filters. Archived editions are historical. The freshness limits are 12 hours for editions, the index and edition markets, 1 hour for calendars, 15 minutes for live quotes, 72 hours for FX, and reported lag plus 2 days for PortWatch (12 days maximum). Missing, invalid and future timestamps are flagged separately.
+- Pass `compareTo: "previous"` or an earlier edition ID to `get_global_brief` for a full-edition `comparison` under one `global-brief-fetch` event. The closest earlier indexed edition is the default baseline when using `previous`. Story filters and limits apply only to the returned story list. Events match by event key with normalized titles as fallback. A heat change of at least 5 points counts as rising or cooling.
+- Audited waterways carry a traffic risk band. A drop of 10% from baseline triggers watch and a drop of 30% triggers high risk. Comparison reports band transitions and price moves of at least 1% for indices or commodities, 0.5% for FX and 3% for crypto. `comparison.compared` reports how many waterways and quotes had usable observations in both editions.
+
+```sh
+curl -sS 'http://127.0.0.1:4380/v1/get_global_brief?compareTo=previous&includeAudit=true'
+```
+
+Run `npm run check` for type checking and offline tests. The optional browser suite launches its own fixture server. With Playwright and its Chromium binary available, run `node scripts/playground-e2e.mjs`. Append `--screenshots` to regenerate the [desktop and mobile screenshots](docs/screenshots/playground-v1). For a temporary developer install, use `npm install --no-save --package-lock=false playwright` and `npx playwright install chromium`.
+
 ## Pay-Per-Event Pricing
 
 Apify Store automatically applies plan-level discounts (**Bronze -10%**, **Silver -20%**, **Gold -30%**). The Store sidebar *"from $2.10 / 1,000"* reflects the **Gold-tier (-30%)** rate for the primary event (`global-brief-fetch`); standard Free/Starter accounts are billed at the 100% list price below.

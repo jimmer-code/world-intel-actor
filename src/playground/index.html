@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN" data-mode="standby">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light">
+  <title>全球简报 · World Intel</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/playground/style.css">
+  <script type="module" src="/playground/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳至查询</a>
+  <header>
+    <div class="wrap masthead">
+      <div class="brand">
+        <svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true">
+          <circle cx="18" cy="18" r="17" fill="currentColor"/>
+          <g fill="none" stroke="white" stroke-width="1.55" transform="rotate(-26 18 18)">
+            <ellipse cx="18" cy="18" rx="8" ry="15"/>
+            <path d="M3 18h30M6 9q12 5 24 0M6 27q12-5 24 0M18 3v30"/>
+          </g>
+        </svg>
+        World Intel
+      </div>
+      <nav aria-label="情报视图"></nav>
+      <div class="options"><span id="mode"></span><button id="theme"></button></div>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <div class="heading">
+      <div class="title"><h1></h1><div id="meta"></div></div>
+      <div class="actions">
+        <button id="filters" aria-controls="parameters" aria-expanded="false">查询参数</button>
+        <button id="run" class="primary" type="submit" form="parameters">执行查询</button>
+      </div>
+    </div>
+    <form id="parameters" hidden></form>
+    <section class="tools" aria-label="响应工具">
+      <div class="switch">
+        <button id="table" aria-pressed="true">表格</button>
+        <button id="json" aria-pressed="false">JSON</button>
+      </div>
+      <span id="timing"></span>
+      <div class="copies">
+        <button id="mcp" aria-label="复制 MCP Tool JSON">MCP</button>
+        <button id="curl" aria-label="复制 curl">curl</button>
+      </div>
+    </section>
+    <div id="notice" role="status"></div>
+    <div id="output"></div>
+  </main>
+  <dialog aria-labelledby="detailTitle">
+    <div class="section-title"><h2 id="detailTitle"></h2><button id="close" aria-label="关闭"></button></div>
+    <div id="detail"></div>
+  </dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>

@@ -15,6 +15,7 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "test": "node --test tests/*.test.ts",
+    "playground": "node scripts/playground.ts",
     "start": "node src/apify-main.ts",
     "smoke:live": "node scripts/live-smoke.ts",
     "check": "npm run typecheck && npm test"

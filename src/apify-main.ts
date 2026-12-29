@@ -1,3 +1,4 @@
+import { readFile } from 'node:fs/promises';
 import { createServer, type IncomingMessage, type Server, type ServerResponse } from 'node:http';
 import { pathToFileURL } from 'node:url';
 import { WorldDataClient } from './client.ts';
@@ -32,6 +33,7 @@ export interface RunApifyActorOptions {
   mode?: 'auto' | 'batch' | 'standby';
   input?: unknown;
   simulate?: boolean;
+  fixtureMode?: boolean;
   runtime?: ApifyActorRuntime;
   client?: WorldDataClient;
   now?: () => Date;
@@ -105,6 +107,15 @@ export function resolveStandbyPort(env: NodeJS.ProcessEnv, explicitPort?: number
   return 4380;
 }
 
+const playgroundFiles = new Map<string, readonly [string, string]>([
+  ['/playground', ['index.html', 'text/html']],
+  ['/playground/app.js', ['app.js', 'text/javascript']],
+  ['/playground/views.js', ['views.js', 'text/javascript']],
+  ['/playground/style.css', ['style.css', 'text/css']],
+  ['/playground/land.svg', ['land.svg', 'image/svg+xml']],
+] as const);
+
+const auditOption = { type: 'boolean', default: false, description: 'Include source freshness and completeness checks.' };
 const MCP_TOOLS = [
   {
     name: 'get_global_brief',
@@ -113,6 +124,8 @@ const MCP_TOOLS = [
     inputSchema: {
       type: 'object',
       properties: {
+        includeAudit: auditOption,
+        compareTo: { type: 'string', pattern: '^(previous|[0-9]{4}-[0-9]{2}-[0-9]{2}-[0-9]{2})$', description: 'Compare full editions against previous or an earlier edition ID. One brief event.' },
         editionId: { type: 'string', pattern: '^\\d{4}-\\d{2}-\\d{2}-\\d{2}$', description: 'Optional edition ID (e.g. 2026-12-25-21). Omit for latest.' },
         category: { type: 'string', enum: ['economy', 'tech', 'politics', 'conflict', 'disaster'] },
         region: { type: 'string', description: 'Optional region (asia, americas, europe, mideast, africa), ISO-3 code, or country name.' },
@@ -127,6 +140,7 @@ const MCP_TOOLS = [
     inputSchema: {
       type: 'object',
       properties: {
+        includeAudit: auditOption,
         country: { type: 'string', description: 'ISO-2/ISO-3 country code (e.g. US, CN, EU, JP).' },
         impact: { type: 'string', enum: ['high', 'medium', 'low'] },
         upcomingOnly: { type: 'boolean', default: false },
@@ -140,6 +154,7 @@ const MCP_TOOLS = [
     inputSchema: {
       type: 'object',
       properties: {
+        includeAudit: auditOption,
         ticker: { type: 'string', description: 'Stock ticker symbol (e.g. NVDA, AAPL, MSFT).' },
         symbol: { type: 'string', description: 'Alias for ticker.' },
         upcomingOnly: { type: 'boolean', default: false },
@@ -153,6 +168,7 @@ const MCP_TOOLS = [
     inputSchema: {
       type: 'object',
       properties: {
+        includeAudit: auditOption,
         includeSpark: { type: 'boolean', default: false, description: 'Include intraday sparkline arrays for CN/US indices.' },
         includeSeries: { type: 'boolean', default: false, description: 'Include A-share unusual-flow time series.' },
       },
@@ -166,6 +182,7 @@ const MCP_TOOLS = [
       type: 'object',
       required: ['query'],
       properties: {
+        includeAudit: auditOption,
         query: { type: 'string', minLength: 1, maxLength: 160 },
         lookbackEditions: { type: 'integer', minimum: 1, maximum: 20, default: 4 },
         region: { type: 'string', description: 'Optional region, ISO-3 code, or country name filter.' },
@@ -182,6 +199,7 @@ const LLMS_TXT = `# Global Macro Brief Intel (${SERVICE_NAME})
 ## Endpoints
 
 - \`GET /\` — JSON API discovery metadata (also serves Apify Standby readiness probe)
+- \`GET /playground\` — Interactive console. Set includeAudit=true on any operation or compareTo=previous on get_global_brief.
 - \`GET /healthz\` — Health status
 - \`GET /llms.txt\` — Agent discovery document (this file)
 - \`POST /mcp\` — Streamable HTTP MCP JSON-RPC 2.0 (\`initialize\`, \`tools/list\`, \`tools/call\`)
@@ -491,11 +509,25 @@ export async function runApifyActor(options: RunApifyActorOptions = {}): Promise
               endpoints: {
                 discovery: '/',
                 health: '/healthz',
+                playground: '/playground',
                 llms: '/llms.txt',
                 mcp: '/mcp',
                 rest: OPERATIONS.map(op => `/v1/${op}`),
               },
               ppeEvents: PPE_EVENT_PRICES_USD,
+            });
+            return;
+          }
+
+          const asset = playgroundFiles.get(url.pathname);
+          if (method === 'GET' && asset) {
+            const [filename, mime] = asset;
+            let body = await readFile(new URL('./playground/' + filename, import.meta.url), 'utf8');
+            if (filename === 'index.html' && simulated && options.fixtureMode) {
+              body = body.replace('data-mode="standby"', 'data-mode="fixtures"');
+            }
+            sendText(res, 200, mime + '; charset=utf-8', body, {
+              'content-security-policy': "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; frame-ancestors 'none'; form-action 'none'",
             });
             return;
           }
